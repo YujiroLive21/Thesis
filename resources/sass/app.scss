@@ -1,0 +1,18 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import '~bootstrap/scss/bootstrap';
+@import "Login.scss";
+@import "Admin/dashboard.scss";
+@import "Admin/applicantManagement.scss";
+@import "Admin/questionManagement.scss";
+@import "Admin/examResults.scss";
+@import "Admin/proctorAssignment.scss";
+@import "sidebar.scss";
+@import "Admin/reportAnalytics.scss";
+@import "Admin/SystemSettings.scss";
+@import "applicationForm.scss";

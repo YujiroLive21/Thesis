@@ -1,0 +1,209 @@
+@font-face {
+  font-family: 'University';
+  src: url('/fonts/University.woff2') format('woff2'),
+       url('/fonts/University.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.application-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: #001B60;
+  padding: 24px;
+  font-family: 'Roboto', sans-serif;
+
+  .logo-container {
+    align-self: flex-start;
+    margin-bottom: 24px;
+
+    .logo {
+      width: 150px;
+      height: 150px;
+    }
+  }
+
+  h1 {
+    color: #fff;
+    font-family: 'University', sans-serif;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 40px;
+    width: 100%;
+  }
+
+  .form-wrapper {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+
+    .application-form {
+      width: 100%;
+
+      .ant-form-item-label > label {
+        font-size: 14px;
+        color: #fff;
+        font-family: 'Roboto', sans-serif;
+      }
+
+      .ant-input,
+      .ant-select-selector {
+        background: #fff;
+        color: #000;
+        font-family: 'Roboto', sans-serif;
+        border-radius: 4px;
+      }
+
+      .ant-select-item-option-content {
+        font-family: 'Roboto', sans-serif;
+      }
+
+      .exam-schedule {
+        .ant-form-item-control {
+          display: flex;
+          justify-content: flex-start;
+        }
+
+        .exam-datepicker {
+          width: 300px;
+          background: #fff;
+          border-radius: 4px;
+          border: none;
+
+          .ant-picker-input {
+            display: none;
+          }
+
+          .ant-picker-panel-container {
+            background: #fff;
+            box-shadow: none;
+          }
+
+          .ant-picker-date-panel {
+            .ant-picker-cell {
+              .ant-picker-cell-inner {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+                height: 100%;
+                border-radius: 4px;
+
+                &.available {
+                  background: #52c41a;
+                  color: #fff;
+
+                  &:hover {
+                    background: #73d13d !important;
+                  }
+                }
+
+                &.full {
+                  background: #ff4d4f;
+                  color: #fff;
+                  cursor: not-allowed;
+                }
+              }
+
+              &.ant-picker-cell-disabled .ant-picker-cell-inner {
+                background: transparent;
+                color: #d0d0d0;
+                cursor: not-allowed;
+              }
+            }
+          }
+        }
+      }
+
+      .legend {
+        display: flex;
+        gap: 16px;
+        margin-top: 8px;
+        margin-bottom: 16px;
+
+        .available-text {
+          color: #52c41a;
+          font-family: 'Roboto', sans-serif;
+        }
+
+        .full-text {
+          color: #ff4d4f;
+          font-family: 'Roboto', sans-serif;
+        }
+      }
+
+      .submit-button-wrapper {
+        display: flex;
+        justify-content: center;
+      }
+
+      .submit-button {
+        background: #fff;
+        color: #001B60;
+        border: none;
+        font-family: 'Roboto', sans-serif;
+        width: 200px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+        &:hover {
+          background: #e6f7ff !important;
+          color: #001B60 !important;
+          box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+      }
+    }
+  }
+
+  .time-modal {
+    .ant-modal-content {
+      background: #001B60;
+      border-radius: 4px;
+    }
+
+    .ant-modal-header {
+      background: #001B60;
+      color: #fff;
+      border-bottom: none;
+
+      .ant-modal-title {
+        color: #fff;
+        font-family: 'Roboto', sans-serif;
+        font-weight: 500;
+      }
+    }
+
+    .ant-modal-body {
+      .time-button {
+        font-family: 'Roboto', sans-serif;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px;
+
+        &.available {
+          background: #52c41a;
+          border: none;
+          color: #fff;
+
+          &:hover {
+            background: #73d13d !important;
+            color: #fff !important;
+          }
+        }
+
+        &.full {
+          background: #ff4d4f;
+          border: none;
+          color: #fff;
+          cursor: not-allowed;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+.system-settings-container {
+  padding: 24px;
+  background: #f0f2f5;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto', sans-serif;
+
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+
+    h1 {
+      color: #fff;
+      background: #001B60;
+      padding: 16px;
+      margin: 0;
+      border-radius: 4px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+    }
+  }
+
+  .settings-card {
+    background: #fff;
+    border-radius: 4px;
+
+    .ant-card-head {
+      background: #001B60;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+    }
+
+    .avatar-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+
+      .ant-avatar {
+        border: 2px solid #e8e8e8;
+        cursor: pointer;
+      }
+
+      .save-logo-button {
+        background-color: #001B60;
+        border: none;
+        color: #fff;
+        font-family: 'Roboto', sans-serif;
+
+        &:hover {
+          background-color: #003087 !important;
+          color: #fff !important;
+        }
+      }
+    }
+
+    .form-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+
+      .ant-typography {
+        font-size: 14px;
+        color: #333;
+        font-family: 'Roboto', sans-serif;
+      }
+
+      .ant-input,
+      .ant-input-number,
+      .ant-btn {
+        font-family: 'Roboto', sans-serif;
+      }
+
+      .ant-switch {
+        &.ant-switch-checked {
+          background-color: #52c41a; // Green for enabled
+        }
+        &:not(.ant-switch-checked) {
+          background-color: #ff4d4f; // Red for disabled
+        }
+      }
+
+      .ant-switch-checked .ant-switch-inner,
+      .ant-switch-unchecked .ant-switch-inner {
+        color: #fff;
+      }
+    }
+
+    .edit-button {
+      background-color: #1890ff;
+      border: none;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+
+      &:hover {
+        background-color: #40a9ff !important;
+        color: #fff !important;
+      }
+    }
+
+    .save-button {
+      background-color: #001B60;
+      border: none;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+
+      &:hover {
+        background-color: #003087 !important;
+        color: #fff !important;
+      }
+    }
+  }
+
+  .ant-modal {
+    .ant-modal-header {
+      background: #001B60;
+      color: #fff;
+
+      .ant-modal-title {
+        color: #fff;
+        font-family: 'Roboto', sans-serif;
+        font-weight: 500;
+      }
+    }
+
+    .ant-table {
+      font-family: 'Roboto', sans-serif;
+
+      .ant-table-thead > tr > th {
+        background: #001B60;
+        color: #fff;
+        font-weight: 500;
+      }
+
+      .ant-table-tbody > tr > td {
+        background: #fff;
+        color: #333;
+      }
+    }
+
+    .add-subject-button {
+      background-color: #1890ff;
+      border: none;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+
+      &:hover {
+        background-color: #40a9ff !important;
+        color: #fff !important;
+      }
+    }
+
+    .modal-save-button {
+      background-color: #1890ff;
+      border: none;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+
+      &:hover {
+        background-color: #40a9ff !important;
+        color: #fff !important;
+      }
+    }
+
+    .modal-cancel-button {
+      background-color: #ff4d4f;
+      border: none;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+
+      &:hover {
+        background-color: #d9363e !important;
+        color: #fff !important;
+      }
+    }
+  }
+}
