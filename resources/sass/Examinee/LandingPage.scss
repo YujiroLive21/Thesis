@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Roboto:wght@400;500&family=Open+Sans:wght@400;700&display=swap');
+
+.landing-page-container {
+  padding: 24px;
+  background: #001B60;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+
+  .university-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 32px;
+
+    .university-logo {
+      width: 80px;
+      height: 80px;
+      margin-right: 16px;
+    }
+
+    .centered-title {
+      color: #fff;
+      font-family: 'University', serif;
+      font-weight: 500;
+      margin: 0;
+      font-size: 32px;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+  }
+
+  .exam-card {
+    background: #ffffff;
+    border-radius: 12px;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+    border-left: 4px solid #fff;
+
+    .ant-card-head {
+      background: #001B60;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+      text-align: center;
+      border-radius: 8px 8px 0 0;
+      padding: 12px;
+    }
+
+    .welcome-text {
+      font-size: 24px;
+      color: #001B60;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .instructions-header {
+      font-size: 20px;
+      color: #333;
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #fff;
+      padding-bottom: 4px;
+      display: inline-block;
+    }
+
+    .instructions-list {
+      font-size: 16px;
+      color: #555;
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 400;
+      margin: 0;
+      padding-left: 20px;
+      line-height: 1.8;
+
+      li {
+        margin-bottom: 10px;
+        position: relative;
+        padding-left: 10px;
+
+        &:before {
+          content: '•';
+          color: #fff;
+          font-weight: bold;
+          position: absolute;
+          left: -10px;
+        }
+      }
+    }
+
+    .start-exam-button {
+      background-color: #fff;
+      border: 2px solid #001B60;
+      color: #001B60;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      width: 180px;
+      height: 48px;
+      border-radius: 24px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0, 27, 96, 0.3);
+        background-color: #001B60;
+        color: #fff;
+      }
+    }
+  }
+}
