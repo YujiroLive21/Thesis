@@ -1,6 +1,10 @@
 @import url(https://fonts.googleapis.com/css?family=Nunito);
 @import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap);
 @import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=University&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Roboto:wght@400;500&family=Open+Sans:wght@400;700&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);
 @charset "UTF-8";
 /*!
  * Bootstrap  v5.3.7 (https://getbootstrap.com/)
@@ -12687,170 +12691,809 @@ h3, .h3 {
   color: #fff !important;
 }
 
-@font-face {
-  font-family: "University";
-  src: url("/fonts/University.woff2") format("woff2"), url("/fonts/University.woff") format("woff");
-  font-weight: normal;
-  font-style: normal;
-}
 .application-form-container {
+  padding: 24px;
+  background: #001B60;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-height: 100vh;
-  background: #001B60;
-  padding: 24px;
   font-family: "Roboto", sans-serif;
-}
-.application-form-container .logo-container {
-  align-self: flex-start;
-  margin-bottom: 24px;
-}
-.application-form-container .logo-container .logo {
-  width: 150px;
-  height: 150px;
-}
-.application-form-container h1, .application-form-container .h1 {
   color: #fff;
-  font-family: "University", sans-serif;
-  font-size: 28px;
-  text-align: center;
-  margin-bottom: 40px;
-  width: 100%;
 }
-.application-form-container .form-wrapper {
-  width: 100%;
-  max-width: 600px;
+.application-form-container .header-container {
   display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  background: #001B60;
+  padding: 16px;
   justify-content: center;
 }
-.application-form-container .form-wrapper .application-form {
-  width: 100%;
+.application-form-container .header-container .logo {
+  width: 80px;
+  height: 80px;
+  margin-right: 16px;
 }
-.application-form-container .form-wrapper .application-form .ant-form-item-label > label {
-  font-size: 14px;
+.application-form-container .header-container .centered-title {
+  color: #fff;
+  font-family: "University", serif;
+  font-weight: 500;
+  margin: 0;
+  font-size: 28px;
+  text-align: center;
+}
+.application-form-container .form-card {
+  background: #ffffff;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for formality */
+}
+.application-form-container .form-card .ant-card-head {
+  background: #001B60;
   color: #fff;
   font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  text-align: center;
+  border-radius: 4px 4px 0 0;
 }
-.application-form-container .form-wrapper .application-form .ant-input,
-.application-form-container .form-wrapper .application-form .ant-select-selector {
-  background: #fff;
-  color: #000;
-  font-family: "Roboto", sans-serif;
-  border-radius: 4px;
-}
-.application-form-container .form-wrapper .application-form .ant-select-item-option-content {
-  font-family: "Roboto", sans-serif;
-}
-.application-form-container .form-wrapper .application-form .exam-schedule .ant-form-item-control {
+.application-form-container .form-card .form-item {
   display: flex;
-  justify-content: flex-start;
+  flex-direction: column;
+  gap: 8px;
 }
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker {
-  width: 300px;
-  background: #fff;
+.application-form-container .form-card .form-item .ant-typography {
+  font-size: 14px;
+  color: #333;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+.application-form-container .form-card .form-item .ant-input,
+.application-form-container .form-card .form-item .ant-select,
+.application-form-container .form-card .form-item .ant-picker {
+  font-family: "Roboto", sans-serif;
+  color: #333;
+  height: 40px;
+  border: 1px solid #d9d9d9;
   border-radius: 4px;
-  border: none;
 }
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-input {
-  display: none;
+.application-form-container .form-card .custom-calendar {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  font-size: 14px;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  background: #ffffff;
 }
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-panel-container {
-  background: #fff;
-  box-shadow: none;
+.application-form-container .form-card .custom-calendar .react-calendar__navigation {
+  background: #f0f0f0;
+  padding: 10px;
+  border-bottom: 1px solid #e8e8e8;
 }
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-date-panel .ant-picker-cell .ant-picker-cell-inner {
+.application-form-container .form-card .custom-calendar .react-calendar__month-view__days {
+  padding: 10px;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile {
+  width: 100%;
+  height: 40px;
+  line-height: 40px;
+  font-size: 14px;
+  text-align: center;
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
-  height: 100%;
+  border: 1px solid #e8e8e8;
+  margin: 2px 0;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.available {
+  background-color: #52c41a;
+  color: #fff;
+  border-color: #52c41a;
+  cursor: pointer;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.available:hover {
+  background-color: #73d13d;
+  border-color: #73d13d;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.unavailable {
+  background-color: #ff4d4f;
+  color: #fff;
+  border-color: #ff4d4f;
+  cursor: not-allowed;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.unavailable:hover {
+  background-color: #d9363e;
+  border-color: #d9363e;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--now {
+  border: 2px solid #1890ff;
+  background-color: #e6f7ff;
+  color: #1890ff;
+  font-weight: 500;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--weekend {
+  color: #666;
+}
+.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__month-view__days__day--neighboringMonth {
+  color: #999;
+  background: #f9f9f9;
+}
+.application-form-container .form-card .availability-legend {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 12px;
+  padding: 8px;
+  background: #f9f9f9;
   border-radius: 4px;
 }
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-date-panel .ant-picker-cell .ant-picker-cell-inner.available {
-  background: #52c41a;
-  color: #fff;
-}
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-date-panel .ant-picker-cell .ant-picker-cell-inner.available:hover {
-  background: #73d13d !important;
-}
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-date-panel .ant-picker-cell .ant-picker-cell-inner.full {
-  background: #ff4d4f;
-  color: #fff;
-  cursor: not-allowed;
-}
-.application-form-container .form-wrapper .application-form .exam-schedule .exam-datepicker .ant-picker-date-panel .ant-picker-cell.ant-picker-cell-disabled .ant-picker-cell-inner {
-  background: transparent;
-  color: #d0d0d0;
-  cursor: not-allowed;
-}
-.application-form-container .form-wrapper .application-form .legend {
+.application-form-container .form-card .availability-legend .ant-typography {
   display: flex;
-  gap: 16px;
-  margin-top: 8px;
-  margin-bottom: 16px;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  font-size: 12px;
+  font-weight: 500;
 }
-.application-form-container .form-wrapper .application-form .legend .available-text {
-  color: #52c41a;
-  font-family: "Roboto", sans-serif;
+.application-form-container .form-card .availability-legend .legend-indicator {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  border-radius: 2px;
 }
-.application-form-container .form-wrapper .application-form .legend .full-text {
-  color: #ff4d4f;
-  font-family: "Roboto", sans-serif;
+.application-form-container .form-card .availability-legend .legend-indicator.available {
+  background-color: #52c41a;
 }
-.application-form-container .form-wrapper .application-form .submit-button-wrapper {
-  display: flex;
-  justify-content: center;
+.application-form-container .form-card .availability-legend .legend-indicator.unavailable {
+  background-color: #ff4d4f;
 }
-.application-form-container .form-wrapper .application-form .submit-button {
-  background: #fff;
-  color: #001B60;
+.application-form-container .form-card .submit-button {
+  background-color: #001B60;
   border: none;
+  color: #fff;
   font-family: "Roboto", sans-serif;
+  font-weight: 500;
   width: 200px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-.application-form-container .form-wrapper .application-form .submit-button:hover {
-  background: #e6f7ff !important;
-  color: #001B60 !important;
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
-}
-.application-form-container .time-modal .ant-modal-content {
-  background: #001B60;
+  height: 40px;
   border-radius: 4px;
 }
-.application-form-container .time-modal .ant-modal-header {
+.application-form-container .form-card .submit-button:hover {
+  background-color: #003087;
+  color: #fff;
+}
+.application-form-container .ant-modal .ant-modal-header {
   background: #001B60;
   color: #fff;
-  border-bottom: none;
 }
-.application-form-container .time-modal .ant-modal-header .ant-modal-title {
+.application-form-container .ant-modal .ant-modal-header .ant-modal-title {
   color: #fff;
   font-family: "Roboto", sans-serif;
   font-weight: 500;
 }
-.application-form-container .time-modal .ant-modal-body .time-button {
+.application-form-container .ant-modal .ant-modal-content {
+  border-radius: 8px;
+}
+.application-form-container .ant-modal .ant-radio-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.application-form-container .ant-modal .ant-radio-wrapper .ant-radio {
+  margin-right: 8px;
+}
+.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner {
+  border-color: #d9d9d9;
+  width: 16px;
+  height: 16px;
+}
+.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner:after {
+  background-color: #52c41a;
+}
+.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-checked .ant-radio-inner {
+  border-color: #52c41a;
+}
+.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-inner {
+  border-color: #ff4d4f;
+}
+.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-input:focus + .ant-radio-inner {
+  box-shadow: none;
+}
+
+.landing-page-container {
+  padding: 24px;
+  background: #001B60;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+.landing-page-container .university-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.landing-page-container .university-header .university-logo {
+  width: 80px;
+  height: 80px;
+  margin-right: 16px;
+}
+.landing-page-container .university-header .centered-title {
+  color: #fff;
+  font-family: "University", serif;
+  font-weight: 500;
+  margin: 0;
+  font-size: 32px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.landing-page-container .exam-card {
+  background: #ffffff;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+  border-left: 4px solid #fff;
+}
+.landing-page-container .exam-card .ant-card-head {
+  background: #001B60;
+  color: #fff;
   font-family: "Roboto", sans-serif;
-  border-radius: 50%;
-  width: 60px;
+  font-weight: 500;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+  padding: 12px;
+}
+.landing-page-container .exam-card .welcome-text {
+  font-size: 24px;
+  color: #001B60;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+.landing-page-container .exam-card .instructions-header {
+  font-size: 20px;
+  color: #333;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 4px;
+  display: inline-block;
+}
+.landing-page-container .exam-card .instructions-list {
+  font-size: 16px;
+  color: #555;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+.landing-page-container .exam-card .instructions-list li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 10px;
+}
+.landing-page-container .exam-card .instructions-list li:before {
+  content: "•";
+  color: #fff;
+  font-weight: bold;
+  position: absolute;
+  left: -10px;
+}
+.landing-page-container .exam-card .start-exam-button {
+  background-color: #fff;
+  border: 2px solid #001B60;
+  color: #001B60;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  width: 180px;
+  height: 48px;
+  border-radius: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.landing-page-container .exam-card .start-exam-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 27, 96, 0.3);
+  background-color: #001B60;
+  color: #fff;
+}
+
+.exam-selection-modal .ant-modal-content {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 12px;
+}
+.exam-selection-modal .subject-card {
+  background: #f0f4f8;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  border: 2px solid #003087;
+  box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);
+}
+.exam-selection-modal .modal-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #001B60;
+  margin-bottom: 12px;
+}
+.exam-selection-modal .modal-instruction-text {
+  font-size: 16px;
+  color: #2c3e50;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  margin-bottom: 25px;
+  display: block;
+}
+.exam-selection-modal .subject-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+.exam-selection-modal .subject-option {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
   height: 60px;
+  border-radius: 8px;
+  background: #003087;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: none;
+}
+.exam-selection-modal .subject-option.selected {
+  background: #001B60;
+}
+.exam-selection-modal .subject-option:hover:not(.ant-btn-disabled) {
+  background: #001B60;
+  transform: translateY(-3px);
+}
+.exam-selection-modal .subject-option.ant-btn-disabled {
+  background: #d3d3d3;
+  color: #7f8c8d;
+  cursor: not-allowed;
+}
+.exam-selection-modal .modal-footer-buttons {
+  display: flex;
+  justify-content: center; /* Centers the buttons */
+  align-items: center;
+  gap: 20px; /* Space between the two buttons */
+  margin-top: 20px;
+}
+.exam-selection-modal .modal-footer-buttons .modal-cancel-button,
+.exam-selection-modal .modal-footer-buttons .modal-confirm-button {
+  background-color: #fff;
+  border: 2px solid #001B60;
+  color: #001B60;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  width: 140px;
+  height: 45px;
+  border-radius: 22px;
+  transition: 0.3s ease;
+}
+.exam-selection-modal .modal-footer-buttons .modal-cancel-button:hover,
+.exam-selection-modal .modal-footer-buttons .modal-confirm-button:hover {
+  background-color: #001B60;
+  color: #fff;
+  box-shadow: 0 5px 12px rgba(0, 27, 96, 0.2);
+}
+
+.exam-page {
+  background: url("/images/Background design.svg") no-repeat center center;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  color: #001B60;
+  padding: 0;
+  margin: 0;
+}
+
+.exam-header {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 14px;
-}
-.application-form-container .time-modal .ant-modal-body .time-button.available {
-  background: #52c41a;
-  border: none;
+  padding: 15px 40px;
+  background-color: #001B60;
   color: #fff;
+  position: relative;
 }
-.application-form-container .time-modal .ant-modal-body .time-button.available:hover {
-  background: #73d13d !important;
-  color: #fff !important;
-}
-.application-form-container .time-modal .ant-modal-body .time-button.full {
-  background: #ff4d4f;
-  border: none;
+.exam-header .exam-title {
+  font-family: "University", serif;
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: uppercase;
   color: #fff;
+  text-align: center;
+  flex-grow: 1;
+}
+.exam-header .exam-logo {
+  position: absolute;
+  right: 40px;
+  width: 60px;
+  height: 60px;
+}
+
+.time-remaining {
+  text-align: right;
+  font-size: 18px;
+  font-weight: 700;
+  color: red;
+  margin: 10px 40px 20px 0;
+}
+
+.exam-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.exam-content .subject-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #001B60;
+  margin-bottom: 20px;
+}
+.exam-content .progress-bar {
+  height: 12px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+.exam-content .question-card {
+  background: #fff;
+  padding: 60px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 600px;
+}
+.exam-content .question-card .question-number {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #666;
+}
+.exam-content .question-card .question-text {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #001B60;
+  word-wrap: break-word;
+}
+.exam-content .question-card .choices {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-grow: 1;
+}
+.exam-content .question-card .choices .choice {
+  background: #f8f9fc;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 20px;
+}
+.exam-content .question-card .choices .choice .choice-left {
+  width: 10px;
+  height: 100%;
+  background: transparent;
+  border-radius: 4px;
+  margin-right: 15px;
+}
+.exam-content .question-card .choices .choice .choice-text {
+  flex: 1;
+  text-transform: uppercase;
+}
+.exam-content .question-card .choices .choice .choice-circle {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #001B60;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.exam-content .question-card .choices .choice .choice-circle .circle-filled {
+  width: 12px;
+  height: 12px;
+  background: #001B60;
+  border-radius: 50%;
+}
+.exam-content .question-card .choices .choice.selected {
+  border-color: #001B60;
+}
+.exam-content .question-card .choices .choice.selected .choice-left {
+  background: #001B60;
+}
+.exam-content .question-card .choices .choice:hover {
+  background: #e8f0fe;
+}
+.exam-content .question-card .fill-in-blank-input,
+.exam-content .question-card .essay-input,
+.exam-content .question-card .problem-solving-input {
+  margin-top: 20px;
+  width: 100%;
+  font-size: 16px;
+}
+.exam-content .question-card .exam-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  max-width: 800px;
+  margin: 20px auto;
+}
+.exam-content .question-card .exam-navigation .nav-button {
+  background: #001B60;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+.exam-content .question-card .exam-navigation .nav-button:hover {
+  background: #003087;
+}
+.exam-content .question-card .exam-navigation .nav-button.prev:disabled, .exam-content .question-card .exam-navigation .nav-button.next:disabled {
+  background: #ccc;
   cursor: not-allowed;
+}
+.exam-content .question-card .exam-navigation .nav-button.proceed {
+  margin-top: 20px;
+}
+
+.modal-button.review {
+  background: #001B60 !important;
+  color: #fff !important;
+  border-radius: 25px !important;
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 500 !important;
+  padding: 8px 24px !important;
+  transition: 0.3s ease !important;
+}
+.modal-button.review:hover {
+  background: #003087 !important;
+}
+.modal-button.cancel {
+  background: #fff !important;
+  color: #001B60 !important;
+  border: 2px solid #001B60 !important;
+  border-radius: 25px !important;
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 500 !important;
+  padding: 8px 24px !important;
+  transition: 0.3s ease !important;
+}
+.modal-button.cancel:hover {
+  background: #e8f0fe !important;
+}
+
+/* New styles for modal button layout */
+.ant-modal-footer {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* Spacing between buttons */
+  padding: 16px;
+}
+
+.review-page {
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  color: #001B60;
+  padding: 0;
+  margin: 0;
+}
+
+.exam-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #001B60;
+  color: #fff;
+  position: relative;
+}
+.exam-header .exam-title {
+  font-family: "University", serif;
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+  text-align: center;
+  flex-grow: 1;
+}
+.exam-header .exam-logo {
+  position: absolute;
+  right: 40px;
+  width: 60px;
+  height: 60px;
+}
+
+.review-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 0;
+}
+.review-content .time-remaining {
+  text-align: right;
+  font-size: 18px;
+  font-weight: 700;
+  color: red;
+  margin: 10px 40px 20px 0;
+}
+.review-content .subject-box {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  padding: 15px;
+  border: 2px solid #001B60;
+  border-radius: 8px;
+  text-align: center;
+}
+.review-content .subject-box .subject-title-box {
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: #001B60;
+  margin: 0;
+}
+.review-content .warning-message {
+  color: red;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.review-content .review-table-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);
+  overflow-x: auto;
+}
+.review-content .review-table-card .review-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  width: 100%;
+}
+.review-content .review-table-card .review-row:last-child {
+  border-bottom: none;
+}
+.review-content .review-table-card .review-row .review-question {
+  flex: 1;
+  max-width: 70%;
+  text-align: left;
+}
+.review-content .review-table-card .review-row .review-question .question-number {
+  font-size: 18px;
+  font-weight: 500;
+  color: #666;
+  display: inline;
+}
+.review-content .review-table-card .review-row .review-question .question-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #001B60;
+  margin-left: 5px;
+  display: inline;
+  word-wrap: break-word;
+}
+.review-content .review-table-card .review-row .review-question .answer-section {
+  margin-top: 10px;
+}
+.review-content .review-table-card .review-row .review-question .answer-section .answer-text {
+  font-size: 16px;
+  color: #333;
+}
+.review-content .review-table-card .review-row .review-question .answer-section .answer-text strong {
+  font-weight: 700;
+  word-wrap: break-word;
+  display: block;
+  max-width: 100%;
+}
+.review-content .review-table-card .review-row .review-question .answer-section .warning-icon {
+  color: red;
+  font-size: 16px;
+  margin-left: 10px;
+}
+.review-content .review-table-card .review-row .edit-button {
+  background: #003087;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  transition: 0.3s ease;
+  margin-left: 15px;
+  min-width: 80px;
+}
+.review-content .review-table-card .review-row .edit-button:hover {
+  background: #001B60;
+}
+.review-content .review-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+.review-content .review-navigation .nav-button {
+  background: #fff;
+  border: 2px solid #001B60;
+  color: #001B60;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  min-width: 180px;
+  height: 45px;
+  border-radius: 22px;
+  transition: 0.3s ease;
+  white-space: normal;
+  text-align: center;
+  padding: 8px 16px;
+}
+.review-content .review-navigation .nav-button:hover {
+  background: #001B60;
+  color: #fff;
+  box-shadow: 0 5px 12px rgba(0, 27, 96, 0.2);
+}
+.review-content .review-navigation .nav-button.proceed {
+  min-width: 220px;
 }

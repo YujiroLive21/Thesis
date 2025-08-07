@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap');
+
+.review-page {
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  color: #001B60;
+  padding: 0;
+  margin: 0;
+}
+
+.exam-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #001B60;
+  color: #fff;
+  position: relative;
+
+  .exam-title {
+    font-family: 'University', serif;
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+    text-align: center;
+    flex-grow: 1;
+  }
+
+  .exam-logo {
+    position: absolute;
+    right: 40px;
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.review-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 0;
+
+  .time-remaining {
+    text-align: right;
+    font-size: 18px;
+    font-weight: 700;
+    color: red;
+    margin: 10px 40px 20px 0;
+  }
+
+  .subject-box {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    padding: 15px;
+    border: 2px solid #001B60;
+    border-radius: 8px;
+    text-align: center;
+
+    .subject-title-box {
+      font-family: 'Poppins', sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #001B60;
+      margin: 0;
+    }
+  }
+
+  .warning-message {
+    color: red;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .review-table-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 1200px; // Wide for landscape
+    margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);
+    overflow-x: auto; // Allow horizontal scrolling if needed
+
+    .review-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+      width: 100%; // Full width of card
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .review-question {
+        flex: 1;
+        max-width: 70%; // Most space for question and answer
+        text-align: left;
+
+        .question-number {
+          font-size: 18px;
+          font-weight: 500;
+          color: #666;
+          display: inline;
+        }
+
+        .question-text {
+          font-size: 18px;
+          font-weight: 600;
+          color: #001B60;
+          margin-left: 5px;
+          display: inline;
+          word-wrap: break-word; // Wrap long questions
+        }
+
+        .answer-section {
+          margin-top: 10px;
+
+          .answer-text {
+            font-size: 16px;
+            color: #333;
+
+            strong {
+              font-weight: 700;
+              word-wrap: break-word; // Wrap long answers
+              display: block; // Ensure it takes full width
+              max-width: 100%; // Prevent overflow
+            }
+          }
+
+          .warning-icon {
+            color: red;
+            font-size: 16px;
+            margin-left: 10px;
+          }
+        }
+      }
+
+      .edit-button {
+        background: #003087;
+        color: #fff;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 25px;
+        font-size: 14px;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 500;
+        transition: 0.3s ease;
+        margin-left: 15px; // Space from text
+        min-width: 80px; // Minimum width for button
+
+        &:hover {
+          background: #001B60;
+        }
+      }
+    }
+  }
+
+  .review-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+
+    .nav-button {
+      background: #fff;
+      border: 2px solid #001B60;
+      color: #001B60;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      min-width: 180px;
+      height: 45px;
+      border-radius: 22px;
+      transition: 0.3s ease;
+      white-space: normal;
+      text-align: center;
+      padding: 8px 16px;
+
+      &:hover {
+        background: #001B60;
+        color: #fff;
+        box-shadow: 0 5px 12px rgba(0, 27, 96, 0.2);
+      }
+
+      &.proceed {
+        min-width: 220px;
+      }
+    }
+  }
+}

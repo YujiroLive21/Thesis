@@ -9,7 +9,8 @@ import ProctorAssignment from "./Admin/ProctorAssignment";
 import ReportAnalytics from "./Admin/ReportAnalytics";
 import SystemSettings from "./Admin/SystemSettings";
 import ApplicationForm from "./ApplicationForm";
-
+import LandingPage from "./Examinee/LandingPage";
+import ExamPage from "./Examinee/ExamPage";
 export default function Routers() {
   return (
     <Router>
@@ -23,6 +24,10 @@ export default function Routers() {
         <Route path="/admin/proctors" element={<ProctorAssignment />} />
         <Route path="/admin/reports" element={<ReportAnalytics />} />
         <Route path="/admin/settings" element={<SystemSettings />} />
+
+        // Examinee routes
+        <Route path="/examinee/landing" element={<LandingPage />} />
+        <Route path="/examinee/exam" element={<ExamPage />} />
       </Routes>
     </Router>
   );
