@@ -1,11 +1,11 @@
 // Fonts
-@import url('https://fonts.googleapis.com/css?family=Nunito');
+@import url("https://fonts.googleapis.com/css?family=Nunito");
 
 // Variables
-@import 'variables';
+@import "variables";
 
 // Bootstrap
-@import '~bootstrap/scss/bootstrap';
+@import "~bootstrap/scss/bootstrap";
 @import "Login.scss";
 @import "Admin/dashboard.scss";
 @import "Admin/applicantManagement.scss";
@@ -21,5 +21,6 @@
 
 @import "Examinee/LandingPage.scss";
 @import "Examinee/ExamSelectionModal.scss";
-@import "Examinee/ExamPage.scss";   
+@import "Examinee/ExamPage.scss";
 @import "Examinee/ReviewPage.scss";
+@import "Examinee/ResultPage.scss";

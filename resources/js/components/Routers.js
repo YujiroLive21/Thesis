@@ -11,28 +11,35 @@ import SystemSettings from "./Admin/SystemSettings";
 import ApplicationForm from "./ApplicationForm";
 import LandingPage from "./Examinee/LandingPage";
 import ExamPage from "./Examinee/ExamPage";
+import ResultPage from "./Examinee/ResultPage";
 export default function Routers() {
-  return (
-    <Router>
-      <Routes>
-        <Route path="/apply" element={<ApplicationForm />} />
-        <Route path="/admin/login" element={<Login />} />
-        <Route path="/admin/dashboard" element={<Dashboard />} />
-        <Route path="/admin/applicants" element={<ApplicantManagement />} />
-        <Route path="/admin/questions" element={<QuestionManagement />} />
-        <Route path="/admin/results" element={<ExamResults />} />
-        <Route path="/admin/proctors" element={<ProctorAssignment />} />
-        <Route path="/admin/reports" element={<ReportAnalytics />} />
-        <Route path="/admin/settings" element={<SystemSettings />} />
-
-        // Examinee routes
-        <Route path="/examinee/landing" element={<LandingPage />} />
-        <Route path="/examinee/exam" element={<ExamPage />} />
-      </Routes>
-    </Router>
-  );
+    return (
+        <Router>
+            <Routes>
+                <Route path="/apply" element={<ApplicationForm />} />
+                <Route path="/admin/login" element={<Login />} />
+                <Route path="/admin/dashboard" element={<Dashboard />} />
+                <Route
+                    path="/admin/applicants"
+                    element={<ApplicantManagement />}
+                />
+                <Route
+                    path="/admin/questions"
+                    element={<QuestionManagement />}
+                />
+                <Route path="/admin/results" element={<ExamResults />} />
+                <Route path="/admin/proctors" element={<ProctorAssignment />} />
+                <Route path="/admin/reports" element={<ReportAnalytics />} />
+                <Route path="/admin/settings" element={<SystemSettings />} />
+                // Examinee routes
+                <Route path="/examinee/landing" element={<LandingPage />} />
+                <Route path="/examinee/exam" element={<ExamPage />} />
+                <Route path="/examinee/ResultPage" element={<ResultPage />} />
+            </Routes>
+        </Router>
+    );
 }
 
 if (document.getElementById("root")) {
-  ReactDOM.render(<Routers />, document.getElementById("root"));
+    ReactDOM.render(<Routers />, document.getElementById("root"));
 }

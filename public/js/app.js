@@ -102003,6 +102003,31 @@ ___CSS_LOADER_EXPORT___.push([module.id, "@charset \"UTF-8\";\n.landing-page-con
 
 /***/ }),
 
+/***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Examinee/ResultPage.scss":
+/*!***************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Examinee/ResultPage.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************/
+/***/ ((module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../node_modules/css-loader/dist/runtime/api.js */ "./node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__);
+// Imports
+
+var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
+___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);"]);
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, ".result-page {\n  background: #ffffff;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n}\n.result-page .exam-header {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 15px 40px;\n  background-color: #001b60;\n  color: #ffffff;\n  position: relative;\n}\n.result-page .exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 28px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #ffffff;\n  text-align: center;\n  flex-grow: 1;\n}\n.result-page .exam-header .exam-logo {\n  position: absolute;\n  right: 40px;\n  width: 60px;\n  height: 60px;\n}\n.result-page .loading-content {\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  background: #001b60;\n}\n.result-page .loading-content .loading-circle {\n  width: 60px;\n  height: 60px;\n  border: 6px solid #ffffff;\n  border-top: 6px solid #800080;\n  border-radius: 50%;\n  animation: spin 1s linear infinite;\n  margin-bottom: 20px;\n}\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.result-page .result-content {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 40px;\n  flex-grow: 1;\n}\n.result-page .result-content .summary-title {\n  font-size: 24px;\n  font-weight: 600;\n  color: #001b60;\n  text-align: center;\n  margin-bottom: 20px;\n}\n.result-page .result-content .summary-section {\n  margin-bottom: 30px;\n}\n.result-page .result-content .summary-section .summary-table {\n  border: 2px solid #001b60;\n  border-radius: 8px;\n  overflow: hidden;\n}\n.result-page .result-content .summary-section .summary-table .ant-table-thead > tr > th {\n  background: #001b60;\n  color: #ffffff;\n  font-weight: 600;\n  border-bottom: 2px solid #ffffff;\n  text-align: left;\n}\n.result-page .result-content .summary-section .summary-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n}\n.result-page .result-content .result-section .result-box {\n  background: #ffffff;\n  padding: 20px;\n  border-radius: 8px;\n  margin-bottom: 20px;\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);\n  border: 1px solid #e8ecef;\n}\n.result-page .result-content .result-section .result-box .box-header {\n  background-color: #001b60;\n  color: #ffffff;\n  padding: 10px;\n  margin: -20px -20px 20px -20px;\n  border-radius: 8px 8px 0 0;\n  font-size: 18px;\n  font-weight: 600;\n}\n.result-page .result-content .result-section .result-box .data-table {\n  border: 1px solid #e8ecef;\n  border-radius: 8px;\n  overflow: hidden;\n}\n.result-page .result-content .result-section .result-box .data-table .ant-table-thead > tr > th {\n  background: #f5f6fa;\n  font-weight: 600;\n  border-bottom: 2px solid #e8ecef;\n  text-align: left;\n}\n.result-page .result-content .result-section .result-box .data-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n}\n.result-page .progress-text {\n  color: #001b60 !important;\n}", ""]);
+// Exports
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
+
+
+/***/ }),
+
 /***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Examinee/ReviewPage.scss":
 /*!***************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Examinee/ReviewPage.scss ***!
@@ -102019,9 +102044,9 @@ __webpack_require__.r(__webpack_exports__);
 // Imports
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);"]);
+___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".review-page {\n  background: #fff;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001B60;\n  padding: 0;\n  margin: 0;\n}\n\n.exam-header {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 15px 40px;\n  background-color: #001B60;\n  color: #fff;\n  position: relative;\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 28px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  flex-grow: 1;\n}\n.exam-header .exam-logo {\n  position: absolute;\n  right: 40px;\n  width: 60px;\n  height: 60px;\n}\n\n.review-content {\n  max-width: 1400px;\n  margin: 0 auto;\n  text-align: center;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  padding: 40px 0;\n}\n.review-content .time-remaining {\n  text-align: right;\n  font-size: 18px;\n  font-weight: 700;\n  color: red;\n  margin: 10px 40px 20px 0;\n}\n.review-content .subject-box {\n  max-width: 600px;\n  margin: 0 auto 20px;\n  padding: 15px;\n  border: 2px solid #001B60;\n  border-radius: 8px;\n  text-align: center;\n}\n.review-content .subject-box .subject-title-box {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 32px;\n  font-weight: 600;\n  color: #001B60;\n  margin: 0;\n}\n.review-content .warning-message {\n  color: red;\n  font-size: 18px;\n  font-weight: 600;\n  margin-bottom: 20px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  gap: 10px;\n  max-width: 600px;\n  margin-left: auto;\n  margin-right: auto;\n}\n.review-content .review-table-card {\n  background: #fff;\n  padding: 20px;\n  border-radius: 8px;\n  max-width: 1200px;\n  margin: 0 auto;\n  box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);\n  overflow-x: auto;\n}\n.review-content .review-table-card .review-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  padding: 15px 0;\n  border-bottom: 1px solid #eee;\n  width: 100%;\n}\n.review-content .review-table-card .review-row:last-child {\n  border-bottom: none;\n}\n.review-content .review-table-card .review-row .review-question {\n  flex: 1;\n  max-width: 70%;\n  text-align: left;\n}\n.review-content .review-table-card .review-row .review-question .question-number {\n  font-size: 18px;\n  font-weight: 500;\n  color: #666;\n  display: inline;\n}\n.review-content .review-table-card .review-row .review-question .question-text {\n  font-size: 18px;\n  font-weight: 600;\n  color: #001B60;\n  margin-left: 5px;\n  display: inline;\n  word-wrap: break-word;\n}\n.review-content .review-table-card .review-row .review-question .answer-section {\n  margin-top: 10px;\n}\n.review-content .review-table-card .review-row .review-question .answer-section .answer-text {\n  font-size: 16px;\n  color: #333;\n}\n.review-content .review-table-card .review-row .review-question .answer-section .answer-text strong {\n  font-weight: 700;\n  word-wrap: break-word;\n  display: block;\n  max-width: 100%;\n}\n.review-content .review-table-card .review-row .review-question .answer-section .warning-icon {\n  color: red;\n  font-size: 16px;\n  margin-left: 10px;\n}\n.review-content .review-table-card .review-row .edit-button {\n  background: #003087;\n  color: #fff;\n  border: none;\n  padding: 8px 16px;\n  border-radius: 25px;\n  font-size: 14px;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  transition: 0.3s ease;\n  margin-left: 15px;\n  min-width: 80px;\n}\n.review-content .review-table-card .review-row .edit-button:hover {\n  background: #001B60;\n}\n.review-content .review-navigation {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 30px;\n  margin-top: 20px;\n}\n.review-content .review-navigation .nav-button {\n  background: #fff;\n  border: 2px solid #001B60;\n  color: #001B60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  min-width: 180px;\n  height: 45px;\n  border-radius: 22px;\n  transition: 0.3s ease;\n  white-space: normal;\n  text-align: center;\n  padding: 8px 16px;\n}\n.review-content .review-navigation .nav-button:hover {\n  background: #001B60;\n  color: #fff;\n  box-shadow: 0 5px 12px rgba(0, 27, 96, 0.2);\n}\n.review-content .review-navigation .nav-button.proceed {\n  min-width: 220px;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".review-page {\n  background: url(\"/images/Background design.svg\") no-repeat center center;\n  background-size: cover;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n}\n.review-page .exam-header {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 15px 40px;\n  background-color: #001b60;\n  color: #fff;\n  position: relative;\n}\n.review-page .exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 28px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  flex-grow: 1;\n}\n.review-page .exam-header .exam-logo {\n  position: absolute;\n  right: 40px;\n  width: 60px;\n  height: 60px;\n}\n.review-page .time-remaining {\n  text-align: right;\n  font-size: 18px;\n  font-weight: 700;\n  color: red;\n  margin: 10px 40px 20px 0;\n}\n.review-page .review-content {\n  max-width: 1200px;\n  margin: 0 auto;\n  text-align: center;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n}\n.review-page .review-content .final-review-instruction {\n  margin: 20px 0;\n  font-family: \"Poppins\", sans-serif;\n  font-size: 18px;\n  color: #001b60;\n  text-align: center;\n}\n.review-page .review-content .subject-box {\n  margin-bottom: 20px;\n}\n.review-page .review-content .subject-box .subject-title-box {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 48px;\n  font-weight: 700;\n  color: #001b60;\n}\n.review-page .review-content .subject-box .subject-selector .ant-select-selector {\n  height: 40px;\n  border-radius: 8px;\n  border: 2px solid #001b60;\n  font-family: \"Poppins\", sans-serif;\n  font-size: 16px;\n  font-weight: 500;\n  color: #001b60;\n  background: #f8f9fc;\n}\n.review-page .review-content .subject-box .subject-selector .ant-select-selector:hover {\n  border-color: #003087;\n}\n.review-page .review-content .subject-box .subject-selector .ant-select-arrow {\n  color: #001b60;\n}\n.review-page .review-content .warning-message {\n  font-size: 16px;\n  color: #e74c3c;\n  margin-bottom: 20px;\n  font-weight: 500;\n}\n.review-page .review-content .warning-message .warning-icon {\n  margin-right: 8px;\n}\n.review-page .review-content .review-table-card {\n  background: #fff;\n  padding: 40px;\n  border-radius: 12px;\n  text-align: left;\n  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);\n  margin-bottom: 40px;\n  max-width: 1000px;\n  margin-left: auto;\n  margin-right: auto;\n}\n.review-page .review-content .review-table-card .review-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 20px 0;\n  border-bottom: 1px solid #ddd;\n}\n.review-page .review-content .review-table-card .review-row:last-child {\n  border-bottom: none;\n}\n.review-page .review-content .review-table-card .review-row .review-question {\n  flex: 1;\n}\n.review-page .review-content .review-table-card .review-row .review-question .question-number {\n  font-size: 18px;\n  font-weight: 500;\n  color: #666;\n}\n.review-page .review-content .review-table-card .review-row .review-question .question-text {\n  font-size: 20px;\n  font-weight: 600;\n  color: #001b60;\n  margin: 10px 0;\n}\n.review-page .review-content .review-table-card .review-row .review-question .answer-section {\n  font-size: 16px;\n  color: #333;\n}\n.review-page .review-content .review-table-card .review-row .review-question .answer-section .answer-text {\n  font-family: \"Open Sans\", sans-serif;\n}\n.review-page .review-content .review-table-card .review-row .review-question .answer-section .warning-icon {\n  color: #e74c3c;\n  font-weight: 500;\n}\n.review-page .review-content .review-table-card .review-row .edit-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 8px 20px;\n  font-size: 14px;\n  border-radius: 20px;\n  font-weight: 500;\n  transition: 0.3s ease;\n}\n.review-page .review-content .review-table-card .review-row .edit-button:hover {\n  background: #003087;\n}\n.review-page .review-content .review-navigation {\n  display: flex;\n  justify-content: center;\n  gap: 40px;\n  max-width: 800px;\n  margin: 20px auto;\n}\n.review-page .review-content .review-navigation .nav-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 12px 24px;\n  font-size: 16px;\n  border-radius: 25px;\n  font-weight: 500;\n  transition: 0.3s ease;\n}\n.review-page .review-content .review-navigation .nav-button:hover {\n  background: #003087;\n}\n.review-page .review-content .review-navigation .nav-button.back {\n  background: #fff;\n  color: #001b60;\n  border: 2px solid #001b60;\n}\n.review-page .review-content .review-navigation .nav-button.back:hover {\n  background: #e8f0fe;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -225525,23 +225550,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/radio/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/upload/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/UploadOutlined.js");
-/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
-/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var _sass_Admin_questionManagement_scss__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../../../sass/Admin/questionManagement.scss */ "./resources/sass/Admin/questionManagement.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/radio/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/upload/index.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/UploadOutlined.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var _sass_Admin_questionManagement_scss__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../../../sass/Admin/questionManagement.scss */ "./resources/sass/Admin/questionManagement.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -225569,96 +225595,66 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 var Header = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Header,
   Sider = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Sider,
   Content = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Content;
-var Text = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Text;
-var Option = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Option;
+var Text = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Text;
+var Option = antd__WEBPACK_IMPORTED_MODULE_10__["default"].Option;
 var TextArea = antd__WEBPACK_IMPORTED_MODULE_5__["default"].TextArea;
 
-// Fake data
+// Initial questions
 var initialQuestions = [{
-  key: '1',
-  subject: 'Math',
-  type: 'Multiple Choice',
-  questionText: 'What is 2 + 2?',
+  key: "1",
+  subject: "Math",
+  type: "Multiple Choice",
+  questionText: "What is 2 + 2?",
   valid: true,
-  correctAnswer: '4',
-  choices: ['2', '3', '4', '5'],
-  includeImage: 'No',
+  correctAnswer: "4",
+  choices: ["2", "3", "4", "5"],
+  includeImage: "No",
   selected: false
 }, {
-  key: '2',
-  subject: 'Science',
-  type: 'Fill in the Blank',
-  questionText: 'The chemical symbol for water is _.',
+  key: "2",
+  subject: "Science",
+  type: "Fill in the Blank",
+  questionText: "The chemical symbol for water is _.",
   valid: true,
-  correctAnswer: 'H2O',
-  includeImage: 'No',
-  selected: false
-}, {
-  key: '3',
-  subject: 'English',
-  type: 'Essay',
-  questionText: 'Write about the importance of education.',
-  valid: true,
-  correctAnswer: 'N/A',
-  description: 'Discuss its impact on society.',
-  includeImage: 'No',
-  selected: false
-}, {
-  key: '4',
-  subject: 'Math',
-  type: 'Problem Solving',
-  questionText: 'Solve: x^2 - 4 = 0',
-  valid: true,
-  correctAnswer: 'x = 2, -2',
-  correctFormula: 'x^2 = 4',
-  includeImage: 'No',
+  correctAnswer: "H2O",
+  includeImage: "No",
   selected: false
 }];
 
-// Simulated parsed questions for successful upload
+// Simulated parsed questions for successful upload (matches .docx sample)
 var parsedQuestionsSuccess = [{
-  key: 'parsed1',
-  subject: 'Math',
-  type: 'Multiple Choice',
-  questionText: 'What is 3 + 5?',
+  key: "parsed1",
+  subject: "English",
+  type: "Multiple Choice",
+  questionText: "What is big?",
   valid: true,
-  correctAnswer: '8',
-  choices: ['6', '7', '8', '9'],
-  includeImage: 'No',
+  correctAnswer: "big",
+  choices: ["ball", "small", "big", "dog"],
+  includeImage: "No",
   selected: false
 }, {
-  key: 'parsed2',
-  subject: 'Science',
-  type: 'Fill in the Blank',
-  questionText: 'The planet closest to the sun is _.',
+  key: "parsed2",
+  subject: "Math",
+  type: "Multiple Choice",
+  questionText: "What is big?",
   valid: true,
-  correctAnswer: 'Mercury',
-  includeImage: 'No',
+  correctAnswer: "big",
+  choices: ["ball", "small", "big", "dog"],
+  includeImage: "No",
   selected: false
 }];
 
-// Simulated parsed questions with errors for failed upload
+// Simulated parsed questions with errors (matches .docx sample)
 var parsedQuestionsError = [{
-  key: 'error1',
-  subject: 'Math',
-  type: 'Multiple Choice',
-  questionText: 'What is 4 + 4?',
-  // Error: Missing one choice
+  key: "error1",
+  subject: "History",
+  type: "Multiple Choice",
+  questionText: "Who discovered America?",
   valid: false,
-  correctAnswer: '8',
-  choices: ['6', '7', '8'],
-  includeImage: 'No',
-  errors: ['Missing one choice (requires 4)']
-}, {
-  key: 'error2',
-  subject: 'Science',
-  type: 'Fill in the Blank',
-  questionText: 'The chemical symbol for oxygen is.',
-  // Error: No blank, no answer
-  valid: false,
-  correctAnswer: '',
-  includeImage: 'No',
-  errors: ['Question missing blank (_)', 'Correct answer missing']
+  correctAnswer: "ferdinand magellan",
+  choices: ["christopher columbus", "leif eriksson", "ferdinand magellan"],
+  includeImage: "No",
+  errors: ["Missing one choice (requires 4)"]
 }];
 var QuestionManagement = function QuestionManagement() {
   var _uploadErrors$find;
@@ -225702,52 +225698,64 @@ var QuestionManagement = function QuestionManagement() {
     _useState18 = _slicedToArray(_useState17, 2),
     uploadErrors = _useState18[0],
     setUploadErrors = _useState18[1];
-  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState20 = _slicedToArray(_useState19, 2),
     uploadFilename = _useState20[0],
     setUploadFilename = _useState20[1];
+  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState22 = _slicedToArray(_useState21, 2),
+    fileList = _useState22[0],
+    setFileList = _useState22[1];
+  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState24 = _slicedToArray(_useState23, 2),
+    uploading = _useState24[0],
+    setUploading = _useState24[1];
   var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useForm(),
     _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
     form = _Form$useForm2[0];
-  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)('Multiple Choice'),
-    _useState22 = _slicedToArray(_useState21, 2),
-    questionType = _useState22[0],
-    setQuestionType = _useState22[1];
-  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(['']),
-    _useState24 = _slicedToArray(_useState23, 2),
-    choices = _useState24[0],
-    setChoices = _useState24[1];
-  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Multiple Choice"),
     _useState26 = _slicedToArray(_useState25, 2),
-    searchText = _useState26[0],
-    setSearchText = _useState26[1];
-  var _useState27 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)('All'),
+    questionType = _useState26[0],
+    setQuestionType = _useState26[1];
+  var _useState27 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([""]),
     _useState28 = _slicedToArray(_useState27, 2),
-    subjectFilter = _useState28[0],
-    setSubjectFilter = _useState28[1];
-  var _useState29 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)('All'),
+    choices = _useState28[0],
+    setChoices = _useState28[1];
+  var _useState29 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState30 = _slicedToArray(_useState29, 2),
-    typeFilter = _useState30[0],
-    setTypeFilter = _useState30[1];
-  var fileInputRef = (0,react__WEBPACK_IMPORTED_MODULE_0__.useRef)(null);
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
+    searchText = _useState30[0],
+    setSearchText = _useState30[1];
+  var _useState31 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
+    _useState32 = _slicedToArray(_useState31, 2),
+    subjectFilter = _useState32[0],
+    setSubjectFilter = _useState32[1];
+  var _useState33 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
+    _useState34 = _slicedToArray(_useState33, 2),
+    typeFilter = _useState34[0],
+    setTypeFilter = _useState34[1];
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_13__["default"].useToken(),
     _theme$useToken$token = _theme$useToken.token,
     colorBgContainer = _theme$useToken$token.colorBgContainer,
     borderRadiusLG = _theme$useToken$token.borderRadiusLG;
 
+  // Generate unique key
+  var generateUniqueKey = function generateUniqueKey() {
+    return Date.now().toString() + Math.random().toString(36).substr(2, 9);
+  };
+
   // Handle modal visibility
   var showAddModal = function showAddModal() {
     setIsAddModalVisible(true);
-    setChoices(['']);
+    setChoices([""]);
     form.resetFields();
   };
   var showEditModal = function showEditModal(question) {
     setEditingQuestion(question);
     setIsEditModalVisible(true);
     setQuestionType(question.type);
-    setChoices(question.choices || ['']);
+    setChoices(question.choices || [""]);
     form.setFieldsValue(_objectSpread(_objectSpread({}, question), {}, {
-      correctAnswer: question.correctAnswer === 'N/A' ? undefined : question.correctAnswer
+      correctAnswer: question.correctAnswer === "N/A" ? undefined : question.correctAnswer
     }));
   };
   var showArchiveModal = function showArchiveModal() {
@@ -225759,13 +225767,13 @@ var QuestionManagement = function QuestionManagement() {
   var handleAddCancel = function handleAddCancel() {
     setIsAddModalVisible(false);
     form.resetFields();
-    setChoices(['']);
+    setChoices([""]);
   };
   var handleEditCancel = function handleEditCancel() {
     setIsEditModalVisible(false);
     setEditingQuestion(null);
     form.resetFields();
-    setChoices(['']);
+    setChoices([""]);
   };
   var handleArchiveCancel = function handleArchiveCancel() {
     setIsArchiveModalVisible(false);
@@ -225776,45 +225784,60 @@ var QuestionManagement = function QuestionManagement() {
   var handleUploadErrorCancel = function handleUploadErrorCancel() {
     setIsUploadErrorModalVisible(false);
     setUploadErrors([]);
-    setUploadFilename('');
+    setUploadFilename("");
+    setFileList([]);
     form.resetFields();
-    setChoices(['']);
-    if (fileInputRef.current) {
-      fileInputRef.current.value = ''; // Reset file input
+    setChoices([""]);
+  };
+  var handleUploadSkipErrors = function handleUploadSkipErrors() {
+    if (parsedQuestionsSuccess.length > 0) {
+      var newQuestions = parsedQuestionsSuccess.map(function (q) {
+        return _objectSpread(_objectSpread({}, q), {}, {
+          key: generateUniqueKey()
+        });
+      });
+      setQuestions([].concat(_toConsumableArray(questions), _toConsumableArray(newQuestions)));
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Successfully added ".concat(newQuestions.length, " valid question(s) from ").concat(uploadFilename, "!"), 3);
     }
+    setIsUploadErrorModalVisible(false);
+    setUploadErrors([]);
+    setUploadFilename("");
+    setFileList([]);
+    form.resetFields();
+    setChoices([""]);
   };
 
   // Handle form submission
   var handleAddConfirm = function handleAddConfirm(values) {
     var newQuestion = _objectSpread(_objectSpread({
-      key: (questions.length + archivedQuestions.length + 1).toString()
+      key: generateUniqueKey()
     }, values), {}, {
-      choices: questionType === 'Multiple Choice' ? choices : undefined,
+      choices: questionType === "Multiple Choice" ? choices : undefined,
       valid: true,
       selected: false
     });
     setQuestions([].concat(_toConsumableArray(questions), [newQuestion]));
     setIsAddModalVisible(false);
     form.resetFields();
-    setChoices(['']);
+    setChoices([""]);
   };
   var handleEditConfirm = function handleEditConfirm(values) {
     var updatedQuestions = questions.map(function (q) {
       return q.key === editingQuestion.key ? _objectSpread(_objectSpread(_objectSpread({}, q), values), {}, {
-        choices: questionType === 'Multiple Choice' ? choices : undefined
+        choices: questionType === "Multiple Choice" ? choices : undefined
       }) : q;
     });
     setQuestions(updatedQuestions);
     setIsEditModalVisible(false);
     setEditingQuestion(null);
     form.resetFields();
-    setChoices(['']);
+    setChoices([""]);
   };
 
   // Handle choices for Multiple Choice
   var handleAddChoice = function handleAddChoice() {
     if (choices.length < 4) {
-      setChoices([].concat(_toConsumableArray(choices), ['']));
+      setChoices([].concat(_toConsumableArray(choices), [""]));
     }
   };
   var handleChoiceChange = function handleChoiceChange(index, value) {
@@ -225882,86 +225905,113 @@ var QuestionManagement = function QuestionManagement() {
   };
 
   // Handle upload
-  var handleUpload = function handleUpload(file) {
-    // Simulate Word/PDF parsing (50% success rate for demo)
-    var isSuccess = Math.random() > 0.5;
-    setUploadFilename(file.name || 'uploaded_file.docx');
-    if (isSuccess) {
-      var newQuestions = parsedQuestionsSuccess.map(function (q) {
-        return _objectSpread(_objectSpread({}, q), {}, {
-          key: (questions.length + archivedQuestions.length + parseInt(q.key.replace('parsed', ''))).toString()
-        });
-      });
-      setQuestions([].concat(_toConsumableArray(questions), _toConsumableArray(newQuestions)));
-    } else {
-      setUploadErrors(parsedQuestionsError.map(function (q) {
-        return _objectSpread(_objectSpread({}, q), {}, {
-          key: (questions.length + archivedQuestions.length + parseInt(q.key.replace('error', ''))).toString()
-        });
-      }));
-      setIsUploadErrorModalVisible(true);
+  var handleUpload = function handleUpload(_ref) {
+    var file = _ref.file,
+      fileList = _ref.fileList;
+    // Validate file type
+    var allowedTypes = [".doc", ".docx", ".pdf"];
+    var fileExtension = file.name.slice(file.name.lastIndexOf(".")).toLowerCase();
+    if (!allowedTypes.includes(fileExtension)) {
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Please upload a .doc, .docx, or .pdf file.", 3);
+      setFileList([]);
+      return;
     }
-    return false; // Prevent default upload behavior
+    setUploading(true);
+    setFileList(fileList);
+    setUploadFilename(file.name || "uploaded_file.docx");
+
+    // Simulate parsing with a delay
+    setTimeout(function () {
+      // Check for empty file (simulated)
+      if (!file.size) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Uploaded file is empty.", 3);
+        setFileList([]);
+        setUploading(false);
+        return;
+      }
+      var isSuccess = Math.random() > 0.5; // 50% success rate for demo
+      if (isSuccess && parsedQuestionsSuccess.length > 0) {
+        var newQuestions = parsedQuestionsSuccess.map(function (q) {
+          return _objectSpread(_objectSpread({}, q), {}, {
+            key: generateUniqueKey()
+          });
+        });
+        setQuestions([].concat(_toConsumableArray(questions), _toConsumableArray(newQuestions)));
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Successfully uploaded ".concat(newQuestions.length, " question(s) from ").concat(file.name, "!"), 3);
+        setFileList([]);
+      } else {
+        var errorQuestions = parsedQuestionsError.map(function (q) {
+          return _objectSpread(_objectSpread({}, q), {}, {
+            key: generateUniqueKey()
+          });
+        });
+        setUploadErrors(errorQuestions);
+        setIsUploadErrorModalVisible(true);
+        if (errorQuestions.length > 0) {
+          setQuestionType(errorQuestions[0].type);
+          setChoices(errorQuestions[0].choices || [""]);
+          form.setFieldsValue(_objectSpread(_objectSpread({}, errorQuestions[0]), {}, {
+            correctAnswer: errorQuestions[0].correctAnswer === "N/A" ? undefined : errorQuestions[0].correctAnswer
+          }));
+        }
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Upload failed due to errors in ".concat(file.name, ". Please correct the issues."), 3);
+      }
+      setUploading(false);
+    }, 1000);
   };
 
   // Handle upload error correction
   var handleUploadErrorConfirm = function handleUploadErrorConfirm(values) {
     var correctedQuestion = _objectSpread(_objectSpread({
-      key: (questions.length + archivedQuestions.length + 1).toString()
+      key: generateUniqueKey()
     }, values), {}, {
-      choices: questionType === 'Multiple Choice' ? choices : undefined,
+      choices: questionType === "Multiple Choice" ? choices : undefined,
       valid: true,
       selected: false
     });
     setQuestions([].concat(_toConsumableArray(questions), [correctedQuestion]));
-    setUploadErrors(uploadErrors.filter(function (e) {
-      return e.key !== form.getFieldValue('key');
-    }));
+    var remainingErrors = uploadErrors.filter(function (e) {
+      return e.key !== form.getFieldValue("key");
+    });
+    setUploadErrors(remainingErrors);
     form.resetFields();
-    setChoices(['']);
-    if (uploadErrors.length === 1) {
+    setChoices([""]);
+    if (remainingErrors.length === 0) {
       setIsUploadErrorModalVisible(false);
-      setUploadFilename('');
-      if (fileInputRef.current) {
-        fileInputRef.current.value = ''; // Reset file input
-      }
+      setUploadFilename("");
+      setFileList([]);
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("All errors corrected and questions added!", 3);
     } else {
-      var nextError = uploadErrors.find(function (e) {
-        return e.key !== form.getFieldValue('key');
-      });
-      if (nextError) {
-        setQuestionType(nextError.type);
-        setChoices(nextError.choices || ['']);
-        form.setFieldsValue(_objectSpread(_objectSpread({}, nextError), {}, {
-          correctAnswer: nextError.correctAnswer === 'N/A' ? undefined : nextError.correctAnswer
-        }));
-      }
+      var nextError = remainingErrors[0];
+      setQuestionType(nextError.type);
+      setChoices(nextError.choices || [""]);
+      form.setFieldsValue(_objectSpread(_objectSpread({}, nextError), {}, {
+        correctAnswer: nextError.correctAnswer === "N/A" ? undefined : nextError.correctAnswer
+      }));
     }
   };
 
   // Filter and search
   var filteredQuestions = questions.filter(function (q) {
     var matchesSearch = q.questionText.toLowerCase().includes(searchText.toLowerCase());
-    var matchesSubject = subjectFilter === 'All' || q.subject === subjectFilter;
-    var matchesType = typeFilter === 'All' || q.type === typeFilter;
+    var matchesSubject = subjectFilter === "All" || q.subject === subjectFilter;
+    var matchesType = typeFilter === "All" || q.type === typeFilter;
     return matchesSearch && matchesSubject && matchesType;
   });
-
-  // Check if any questions are selected
   var hasSelected = questions.some(function (q) {
     return q.selected;
   });
 
   // Table columns
   var columns = [{
-    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
       onChange: function onChange(e) {
         return handleCheckAll(e.target.checked);
       }
     }),
-    key: 'select',
+    key: "select",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
         checked: record.selected,
         onChange: function onChange(e) {
           return handleCheckboxChange(record.key, e.target.checked);
@@ -225970,30 +226020,30 @@ var QuestionManagement = function QuestionManagement() {
     },
     width: 50
   }, {
-    title: 'Actions',
-    key: 'actions',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faEye
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faEye
           }),
           onClick: function onClick() {
             return alert("View ".concat(record.questionText));
           }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faTrash
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faTrash
           }),
           onClick: function onClick() {
             return handleArchive(record);
           }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faEdit
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faEdit
           }),
           onClick: function onClick() {
             return showEditModal(record);
@@ -226003,41 +226053,39 @@ var QuestionManagement = function QuestionManagement() {
     },
     width: 120
   }, {
-    title: 'Subject',
-    dataIndex: 'subject',
-    key: 'subject'
+    title: "Subject",
+    dataIndex: "subject",
+    key: "subject"
   }, {
-    title: 'Type',
-    dataIndex: 'type',
-    key: 'type'
+    title: "Type",
+    dataIndex: "type",
+    key: "type"
   }, {
-    title: 'Question Text',
-    dataIndex: 'questionText',
-    key: 'questionText'
+    title: "Question Text",
+    dataIndex: "questionText",
+    key: "questionText"
   }, {
-    title: 'Valid',
-    dataIndex: 'valid',
-    key: 'valid',
+    title: "Valid",
+    dataIndex: "valid",
+    key: "valid",
     render: function render(valid) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Text, {
-        children: valid ? 'Yes' : 'No'
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+        children: valid ? "Yes" : "No"
       });
     }
   }, {
-    title: 'Correct Answer',
-    dataIndex: 'correctAnswer',
-    key: 'correctAnswer'
+    title: "Correct Answer",
+    dataIndex: "correctAnswer",
+    key: "correctAnswer"
   }];
-
-  // Archive table columns
   var archiveColumns = [{
-    title: 'Actions',
-    key: 'actions',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
         type: "link",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
-          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faUndo
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faUndo
         }),
         onClick: function onClick() {
           return handleRestore(record);
@@ -226046,138 +226094,141 @@ var QuestionManagement = function QuestionManagement() {
     },
     width: 100
   }, {
-    title: 'Subject',
-    dataIndex: 'subject',
-    key: 'subject'
+    title: "Subject",
+    dataIndex: "subject",
+    key: "subject"
   }, {
-    title: 'Type',
-    dataIndex: 'type',
-    key: 'type'
+    title: "Type",
+    dataIndex: "type",
+    key: "type"
   }, {
-    title: 'Question Text',
-    dataIndex: 'questionText',
-    key: 'questionText'
+    title: "Question Text",
+    dataIndex: "questionText",
+    key: "questionText"
   }, {
-    title: 'Valid',
-    dataIndex: 'valid',
-    key: 'valid',
+    title: "Valid",
+    dataIndex: "valid",
+    key: "valid",
     render: function render(valid) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Text, {
-        children: valid ? 'Yes' : 'No'
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+        children: valid ? "Yes" : "No"
       });
     }
   }, {
-    title: 'Correct Answer',
-    dataIndex: 'correctAnswer',
-    key: 'correctAnswer'
+    title: "Correct Answer",
+    dataIndex: "correctAnswer",
+    key: "correctAnswer"
   }];
 
   // Common form for Add/Edit/Upload Error
   var renderQuestionForm = function renderQuestionForm(onFinish, title) {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
       form: form,
       layout: "vertical",
       onFinish: onFinish,
-      children: [title === 'Upload Error' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      children: [title === "Upload Error" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "key",
         hidden: true,
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "subject",
         label: "Subject",
         rules: [{
           required: true,
-          message: 'Please select a subject'
+          message: "Please select a subject"
         }],
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
           placeholder: "Select subject",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Math",
             children: "Math"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Science",
             children: "Science"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "English",
             children: "English"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+            value: "History",
+            children: "History"
           })]
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "type",
         label: "Question Type",
         rules: [{
           required: true,
-          message: 'Please select a question type'
+          message: "Please select a question type"
         }],
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
           placeholder: "Select question type",
           onChange: function onChange(value) {
             setQuestionType(value);
-            setChoices(['']);
+            setChoices([""]);
             form.setFieldsValue({
               correctAnswer: undefined
             });
           },
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Multiple Choice",
             children: "Multiple Choice"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Fill in the Blank",
             children: "Fill in the Blank"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Problem Solving",
             children: "Problem Solving"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Essay",
             children: "Essay"
           })]
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "includeImage",
         label: "Include Image",
         rules: [{
           required: true,
-          message: 'Please select an option'
+          message: "Please select an option"
         }],
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"].Group, {
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"].Group, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
             value: "Yes",
             children: "Yes"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
             value: "No",
             children: "No"
           })]
         })
-      }), form.getFieldValue('includeImage') === 'Yes' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      }), form.getFieldValue("includeImage") === "Yes" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "dashed",
           onClick: function onClick() {
-            return alert('Upload image (placeholder)');
+            return alert("Upload image (placeholder)");
           },
           children: "Attach Image"
         })
-      }), questionType === 'Multiple Choice' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      }), questionType === "Multiple Choice" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.Fragment, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "questionText",
           label: "Question",
           rules: [{
             required: true,
-            message: 'Please enter the question'
+            message: "Please enter the question"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(TextArea, {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TextArea, {
             rows: 3,
             placeholder: "Enter question"
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           label: "Choices",
           children: [choices.map(function (choice, index) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
               style: {
                 marginBottom: 8,
-                display: 'flex'
+                display: "flex"
               },
               className: "choice-input",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
                 value: choice,
                 onChange: function onChange(e) {
                   return handleChoiceChange(index, e.target.value);
@@ -226186,7 +226237,7 @@ var QuestionManagement = function QuestionManagement() {
                 style: {
                   width: 300
                 }
-              }), choices.length > 1 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              }), choices.length > 1 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "link",
                 onClick: function onClick() {
                   return handleRemoveChoice(index);
@@ -226194,22 +226245,22 @@ var QuestionManagement = function QuestionManagement() {
                 children: "Remove"
               })]
             }, index);
-          }), choices.length < 4 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          }), choices.length < 4 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             type: "dashed",
             onClick: handleAddChoice,
             children: "+ Add Choice"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "correctAnswer",
           label: "Correct Answer",
           rules: [{
             required: true,
-            message: 'Please select the correct answer'
+            message: "Please select the correct answer"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
             placeholder: "Select correct answer",
             children: choices.map(function (choice, index) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                 value: choice,
                 disabled: !choice,
                 children: choice || "Choice ".concat(index + 1)
@@ -226217,144 +226268,146 @@ var QuestionManagement = function QuestionManagement() {
             })
           })
         })]
-      }), questionType === 'Fill in the Blank' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      }), questionType === "Fill in the Blank" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.Fragment, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "questionText",
           label: "Question (Use _ for blank)",
           rules: [{
             required: true,
-            message: 'Please enter the question with _ for blank'
+            message: "Please enter the question with _ for blank"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(TextArea, {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TextArea, {
             rows: 3,
             placeholder: "Enter question with _ for blank"
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "correctAnswer",
           label: "Correct Answer",
           rules: [{
             required: true,
-            message: 'Please enter the correct answer'
+            message: "Please enter the correct answer"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
             placeholder: "Enter correct answer"
           })
         })]
-      }), questionType === 'Problem Solving' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      }), questionType === "Problem Solving" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.Fragment, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "questionText",
           label: "Problem Statement",
           rules: [{
             required: true,
-            message: 'Please enter the problem statement'
+            message: "Please enter the problem statement"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(TextArea, {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TextArea, {
             rows: 3,
             placeholder: "Enter problem statement"
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "correctFormula",
           label: "Correct Formula",
           rules: [{
             required: true,
-            message: 'Please enter the correct formula'
+            message: "Please enter the correct formula"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
             placeholder: "Enter correct formula"
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "correctAnswer",
           label: "Correct Answer",
           rules: [{
             required: true,
-            message: 'Please enter the correct answer'
+            message: "Please enter the correct answer"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
             placeholder: "Enter correct answer"
           })
         })]
-      }), questionType === 'Essay' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+      }), questionType === "Essay" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.Fragment, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "questionText",
           label: "Question",
           rules: [{
             required: true,
-            message: 'Please enter the question'
+            message: "Please enter the question"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(TextArea, {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TextArea, {
             rows: 3,
             placeholder: "Enter essay question"
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "description",
           label: "Description (Optional)",
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(TextArea, {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TextArea, {
             rows: 3,
             placeholder: "Enter optional description"
           })
         })]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             type: "primary",
             htmlType: "submit",
             children: "Confirm"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: title === 'Add New Question' ? handleAddCancel : title === 'Edit Question' ? handleEditCancel : handleUploadErrorCancel,
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: title === "Add New Question" ? handleAddCancel : title === "Edit Question" ? handleEditCancel : handleUploadErrorCancel,
             children: "Back"
+          }), title === "Upload Error" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: handleUploadSkipErrors,
+            children: "Skip Errors and Add Valid Questions"
           })]
         })
       })]
     });
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
     style: {
-      minHeight: '100vh'
+      minHeight: "100vh"
     },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Sider, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Sider, {
       trigger: null,
       collapsible: true,
       collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_21__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Header, {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_22__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Header, {
         style: {
           padding: 0,
           background: colorBgContainer
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
           onClick: function onClick() {
             return setCollapsed(!collapsed);
           },
           style: {
-            fontSize: '16px',
+            fontSize: "16px",
             width: 64,
             height: 64
           }
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(Content, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Content, {
         style: {
-          margin: '24px 16px',
+          margin: "24px 16px",
           padding: 24,
           minHeight: 280,
           background: colorBgContainer,
           borderRadius: borderRadiusLG
         },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)("h3", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("h3", {
           children: "Question Management"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-          variant: "outlined",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
             style: {
               marginBottom: 16,
-              width: '100%',
-              justifyContent: 'space-between'
+              width: "100%",
+              justifyContent: "space-between"
             },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}),
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
                 placeholder: "Search questions",
                 value: searchText,
                 onChange: function onChange(e) {
@@ -226363,119 +226416,127 @@ var QuestionManagement = function QuestionManagement() {
                 style: {
                   width: 200
                 }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
                 value: subjectFilter,
                 style: {
                   width: 120
                 },
                 onChange: setSubjectFilter,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "All",
                   children: "All Subjects"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Math",
                   children: "Math"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Science",
                   children: "Science"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "English",
                   children: "English"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                  value: "History",
+                  children: "History"
                 })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
                 value: typeFilter,
                 style: {
                   width: 150
                 },
                 onChange: setTypeFilter,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "All",
                   children: "All Types"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Multiple Choice",
                   children: "Multiple Choice"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Fill in the Blank",
                   children: "Fill in the Blank"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Problem Solving",
                   children: "Problem Solving"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Essay",
                   children: "Essay"
                 })]
-              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "link",
-                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
-                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faTrash
+                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
+                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faTrash
                 }),
                 onClick: showArchiveModal,
                 className: "archive-all-button"
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_14__["default"], {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_15__["default"], {
                 accept: ".doc,.docx,.pdf",
-                beforeUpload: handleUpload,
-                showUploadList: false,
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                beforeUpload: function beforeUpload() {
+                  return false;
+                },
+                fileList: fileList,
+                onChange: handleUpload,
+                disabled: uploading,
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                   type: "primary",
-                  icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
+                  icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_19__["default"], {}),
                   className: "upload-button",
-                  children: "Upload"
+                  loading: uploading,
+                  children: uploading ? "Uploading..." : "Upload"
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: showAddModal,
                 className: "add-button",
                 children: "Add Question"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: showArchiveViewModal,
                 className: "archive-button",
                 children: "Archive View"
               })]
             })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
             columns: columns,
             dataSource: filteredQuestions,
             pagination: {
               pageSize: 10
             },
             size: "small"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Add New Question",
             open: isAddModalVisible,
             onCancel: handleAddCancel,
             footer: null,
             width: 600,
-            children: renderQuestionForm(handleAddConfirm, 'Add New Question')
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+            children: renderQuestionForm(handleAddConfirm, "Add New Question")
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Edit Question",
             open: isEditModalVisible,
             onCancel: handleEditCancel,
             footer: null,
             width: 600,
-            children: renderQuestionForm(handleEditConfirm, 'Edit Question')
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+            children: renderQuestionForm(handleEditConfirm, "Edit Question")
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Confirm Archive",
             open: isArchiveModalVisible,
             onOk: handleArchiveAll,
             onCancel: handleArchiveCancel,
             okText: "Yes",
             cancelText: "No",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)("p", {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("p", {
               children: "Are you sure you want to archive all selected questions?"
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Archived Questions",
             open: isArchiveViewModalVisible,
             onCancel: handleArchiveViewCancel,
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               onClick: handleArchiveViewCancel,
               children: "Close"
             }, "close")],
             width: 800,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
               columns: archiveColumns,
               dataSource: archivedQuestions,
               pagination: {
@@ -226483,32 +226544,34 @@ var QuestionManagement = function QuestionManagement() {
               },
               size: "small"
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Upload Error - Correct Parsed Questions from ".concat(uploadFilename),
             open: isUploadErrorModalVisible,
             onCancel: handleUploadErrorCancel,
             footer: null,
             width: 600,
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)("p", {
-              children: "Errors detected in parsed questions. Please correct and save."
-            }), uploadErrors.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.Fragment, {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsxs)("p", {
-                children: ["Correcting question ", uploadErrors.findIndex(function (e) {
-                  return e.key === form.getFieldValue('key');
-                }) + 1, " of ", uploadErrors.length]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)("ul", {
+            children: uploadErrors.length > 0 ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.Fragment, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("p", {
+                children: ["Correcting question", " ", uploadErrors.findIndex(function (e) {
+                  return e.key === form.getFieldValue("key");
+                }) + 1, " ", "of ", uploadErrors.length, ".", " ", parsedQuestionsSuccess.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("span", {
+                  children: [parsedQuestionsSuccess.length, " ", "valid question(s) can be added after correcting errors."]
+                })]
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("ul", {
                 children: (_uploadErrors$find = uploadErrors.find(function (e) {
-                  return e.key === form.getFieldValue('key');
+                  return e.key === form.getFieldValue("key");
                 })) === null || _uploadErrors$find === void 0 ? void 0 : _uploadErrors$find.errors.map(function (error, index) {
-                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_23__.jsx)("li", {
+                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("li", {
                     style: {
-                      color: 'red'
+                      color: "red"
                     },
                     children: error
                   }, index);
                 })
-              }), renderQuestionForm(handleUploadErrorConfirm, 'Upload Error')]
-            })]
+              }), renderQuestionForm(handleUploadErrorConfirm, "Upload Error")]
+            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("p", {
+              children: "No errors to correct."
+            })
           })]
         })]
       })]
@@ -227782,10 +227845,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/progress/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _ReviewPage__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./ReviewPage */ "./resources/js/components/Examinee/ReviewPage.js");
-/* harmony import */ var _sass_Examinee_ExamPage_scss__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../sass/Examinee/ExamPage.scss */ "./resources/sass/Examinee/ExamPage.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
+/* harmony import */ var _ReviewPage__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./ReviewPage */ "./resources/js/components/Examinee/ReviewPage.js");
+/* harmony import */ var _sass_Examinee_ExamPage_scss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../sass/Examinee/ExamPage.scss */ "./resources/sass/Examinee/ExamPage.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -227799,169 +227867,176 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
 function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
- // Adjust path if necessary (e.g., ../ReviewPage)
+
+
 
 
 var Title = antd__WEBPACK_IMPORTED_MODULE_5__["default"].Title;
 var ExamPage = function ExamPage() {
+  var location = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_6__.useLocation)();
+  var _ref = location.state || {},
+    _ref$currentSubject = _ref.currentSubject,
+    initialSubject = _ref$currentSubject === void 0 ? "English" : _ref$currentSubject,
+    _ref$completedSubject = _ref.completedSubjects,
+    completedSubjects = _ref$completedSubject === void 0 ? [] : _ref$completedSubject;
   var subjects = {
     English: [{
-      type: 'Multiple Choice',
+      type: "Multiple Choice",
       question: 'What is the synonym of the word "Small"?',
-      choices: ['Large', 'Small', 'Thin', 'Long'],
+      choices: ["Large", "Small", "Thin", "Long"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The capital of France is _.',
-      correctAnswer: 'Paris',
+      type: "Fill in the Blank",
+      question: "The capital of France is _.",
+      correctAnswer: "Paris",
       answer: null
     }, {
-      type: 'Essay',
-      question: 'Write an essay about the importance of education in 200 words.',
+      type: "Essay",
+      question: "Write an essay about the importance of education in 200 words.",
       answer: null
     }, {
-      type: 'Multiple Choice',
+      type: "Multiple Choice",
       question: 'What is the opposite of "Happy"?',
-      choices: ['Sad', 'Joyful', 'Excited', 'Calm'],
+      choices: ["Sad", "Joyful", "Excited", "Calm"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The largest ocean is the _.',
-      correctAnswer: 'Pacific',
+      type: "Fill in the Blank",
+      question: "The largest ocean is the _.",
+      correctAnswer: "Pacific",
       answer: null
     }, {
-      type: 'Essay',
-      question: 'Describe your favorite book in 150 words.',
+      type: "Essay",
+      question: "Describe your favorite book in 150 words.",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'Which color is the sky?',
-      choices: ['Green', 'Blue', 'Red', 'Yellow'],
+      type: "Multiple Choice",
+      question: "Which color is the sky?",
+      choices: ["Green", "Blue", "Red", "Yellow"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The capital of Japan is _.',
-      correctAnswer: 'Tokyo',
+      type: "Fill in the Blank",
+      question: "The capital of Japan is _.",
+      correctAnswer: "Tokyo",
       answer: null
     }, {
-      type: 'Essay',
-      question: 'Explain the importance of friendship in 200 words.',
+      type: "Essay",
+      question: "Explain the importance of friendship in 200 words.",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is 2 + 3?',
-      choices: ['4', '5', '6', '7'],
+      type: "Multiple Choice",
+      question: "What is 2 + 3?",
+      choices: ["4", "5", "6", "7"],
       answer: null
     }],
     Math: [{
-      type: 'Multiple Choice',
-      question: 'What is 5 + 7?',
-      choices: ['10', '11', '12', '13'],
+      type: "Multiple Choice",
+      question: "What is 5 + 7?",
+      choices: ["10", "11", "12", "13"],
       answer: null
     }, {
-      type: 'Problem Solving',
-      question: 'Solve: x^2 - 9 = 0',
-      correctFormula: 'x^2 = 9',
-      correctAnswer: 'x = 3, -3',
+      type: "Problem Solving",
+      question: "Solve: x^2 - 9 = 0",
+      correctFormula: "x^2 = 9",
+      correctAnswer: "x = 3, -3",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is 10 - 4?',
-      choices: ['5', '6', '7', '8'],
+      type: "Multiple Choice",
+      question: "What is 10 - 4?",
+      choices: ["5", "6", "7", "8"],
       answer: null
     }, {
-      type: 'Problem Solving',
-      question: 'Solve: 2x + 3 = 7',
-      correctFormula: '2x = 4',
-      correctAnswer: 'x = 2',
+      type: "Problem Solving",
+      question: "Solve: 2x + 3 = 7",
+      correctFormula: "2x = 4",
+      correctAnswer: "x = 2",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is 6 * 3?',
-      choices: ['15', '18', '21', '24'],
+      type: "Multiple Choice",
+      question: "What is 6 * 3?",
+      choices: ["15", "18", "21", "24"],
       answer: null
     }, {
-      type: 'Problem Solving',
-      question: 'Solve: x / 2 = 5',
-      correctFormula: 'x = 10',
-      correctAnswer: 'x = 10',
+      type: "Problem Solving",
+      question: "Solve: x / 2 = 5",
+      correctFormula: "x = 10",
+      correctAnswer: "x = 10",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is 15 / 3?',
-      choices: ['3', '4', '5', '6'],
+      type: "Multiple Choice",
+      question: "What is 15 / 3?",
+      choices: ["3", "4", "5", "6"],
       answer: null
     }, {
-      type: 'Problem Solving',
-      question: 'Solve: 3x - 6 = 9',
-      correctFormula: '3x = 15',
-      correctAnswer: 'x = 5',
+      type: "Problem Solving",
+      question: "Solve: 3x - 6 = 9",
+      correctFormula: "3x = 15",
+      correctAnswer: "x = 5",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is 8 + 9?',
-      choices: ['15', '16', '17', '18'],
+      type: "Multiple Choice",
+      question: "What is 8 + 9?",
+      choices: ["15", "16", "17", "18"],
       answer: null
     }, {
-      type: 'Problem Solving',
-      question: 'Solve: x^2 - 16 = 0',
-      correctFormula: 'x^2 = 16',
-      correctAnswer: 'x = 4, -4',
+      type: "Problem Solving",
+      question: "Solve: x^2 - 16 = 0",
+      correctFormula: "x^2 = 16",
+      correctAnswer: "x = 4, -4",
       answer: null
     }],
     Science: [{
-      type: 'Multiple Choice',
-      question: 'Which planet is known as the Red Planet?',
-      choices: ['Earth', 'Mars', 'Jupiter', 'Venus'],
+      type: "Multiple Choice",
+      question: "Which planet is known as the Red Planet?",
+      choices: ["Earth", "Mars", "Jupiter", "Venus"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The chemical symbol for water is _.',
-      correctAnswer: 'H2O',
+      type: "Fill in the Blank",
+      question: "The chemical symbol for water is _.",
+      correctAnswer: "H2O",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What gas do plants absorb from the air?',
-      choices: ['Oxygen', 'Carbon Dioxide', 'Nitrogen', 'Helium'],
+      type: "Multiple Choice",
+      question: "What gas do plants absorb from the air?",
+      choices: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Helium"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The human body’s largest organ is the _.',
-      correctAnswer: 'Skin',
+      type: "Fill in the Blank",
+      question: "The human body’s largest organ is the _.",
+      correctAnswer: "Skin",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is the boiling point of water?',
-      choices: ['90°C', '100°C', '110°C', '120°C'],
+      type: "Multiple Choice",
+      question: "What is the boiling point of water?",
+      choices: ["90°C", "100°C", "110°C", "120°C"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The primary source of energy for Earth is the _.',
-      correctAnswer: 'Sun',
+      type: "Fill in the Blank",
+      question: "The primary source of energy for Earth is the _.",
+      correctAnswer: "Sun",
       answer: null
     }, {
-      type: 'Multiple Choice',
+      type: "Multiple Choice",
       question: 'Which element has the symbol "O"?',
-      choices: ['Oxygen', 'Gold', 'Iron', 'Silver'],
+      choices: ["Oxygen", "Gold", "Iron", "Silver"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The process of converting light into energy in plants is called _.',
-      correctAnswer: 'Photosynthesis',
+      type: "Fill in the Blank",
+      question: "The process of converting light into energy in plants is called _.",
+      correctAnswer: "Photosynthesis",
       answer: null
     }, {
-      type: 'Multiple Choice',
-      question: 'What is the largest mammal?',
-      choices: ['Elephant', 'Blue Whale', 'Giraffe', 'Hippopotamus'],
+      type: "Multiple Choice",
+      question: "What is the largest mammal?",
+      choices: ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
       answer: null
     }, {
-      type: 'Fill in the Blank',
-      question: 'The study of living organisms is called _.',
-      correctAnswer: 'Biology',
+      type: "Fill in the Blank",
+      question: "The study of living organisms is called _.",
+      correctAnswer: "Biology",
       answer: null
     }]
   };
-  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)('English'),
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialSubject),
     _useState2 = _slicedToArray(_useState, 2),
     currentSubject = _useState2[0],
     setCurrentSubject = _useState2[1];
@@ -227980,7 +228055,7 @@ var ExamPage = function ExamPage() {
   var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(40 * 60),
     _useState8 = _slicedToArray(_useState7, 2),
     timeLeft = _useState8[0],
-    setTimeLeft = _useState8[1]; // 40 minutes
+    setTimeLeft = _useState8[1];
   var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState0 = _slicedToArray(_useState9, 2),
     showCompleteModal = _useState0[0],
@@ -227997,6 +228072,10 @@ var ExamPage = function ExamPage() {
     _useState14 = _slicedToArray(_useState13, 2),
     editedQuestionIndex = _useState14[0],
     setEditedQuestionIndex = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(completedSubjects),
+    _useState16 = _slicedToArray(_useState15, 2),
+    completedSubjectsState = _useState16[0],
+    setCompletedSubjectsState = _useState16[1];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     var timer = setInterval(function () {
       setTimeLeft(function (prev) {
@@ -228022,7 +228101,7 @@ var ExamPage = function ExamPage() {
     if (currentQuestionIndex < subjects[currentSubject].length - 1) {
       setCurrentQuestionIndex(currentQuestionIndex + 1);
     } else if (!isExamCompleted) {
-      setShowCompleteModal(true); // Show modal when subject is done
+      setShowCompleteModal(true);
     }
   };
   var handlePrevious = function handlePrevious() {
@@ -228032,152 +228111,157 @@ var ExamPage = function ExamPage() {
   };
   var handleReview = function handleReview() {
     setShowCompleteModal(false);
-    setShowReviewPage(true); // Switch to ReviewPage
+    setShowReviewPage(true);
   };
-  var handleProceed = function handleProceed() {
-    var subjectOrder = ['English', 'Math', 'Science'];
-    var currentIndex = subjectOrder.indexOf(currentSubject);
-    if (currentIndex < subjectOrder.length - 1) {
-      setCurrentSubject(subjectOrder[currentIndex + 1]);
+  var handleProceed = function handleProceed(nextSubject) {
+    var subjectOrder = ["English", "Math", "Science"];
+    if (nextSubject) {
+      setCompletedSubjectsState([].concat(_toConsumableArray(completedSubjectsState), [currentSubject]));
+      setCurrentSubject(nextSubject);
       setCurrentQuestionIndex(0);
-      setShowReviewPage(false); // Return to exam page
+      setShowReviewPage(false);
       setShowCompleteModal(false);
-      setTimeLeft(40 * 60); // Reset timer for new subject
-    } else {
+      setTimeLeft(40 * 60);
+    } else if (completedSubjectsState.length + 1 >= subjectOrder.length && !nextSubject) {
       setIsExamCompleted(true);
-      setShowCompleteModal(true); // Show completion modal
+      setShowCompleteModal(true);
     }
   };
   var handleEditQuestion = function handleEditQuestion(index) {
-    setEditedQuestionIndex(index); // Track the edited question
-    setCurrentQuestionIndex(index); // Go to the edited question
-    setShowReviewPage(false); // Direct to exam page for editing
+    setEditedQuestionIndex(index);
+    setCurrentQuestionIndex(index);
+    setShowReviewPage(false);
   };
   var handleComplete = function handleComplete() {
     if (currentQuestionIndex === subjects[currentSubject].length - 1) {
-      setShowCompleteModal(true); // Show completion modal if last question
+      setShowCompleteModal(true);
     } else {
-      setShowReviewPage(true); // Return to review table for other questions
+      setShowReviewPage(true);
     }
   };
   var formatTime = function formatTime(seconds) {
     var m = Math.floor(seconds / 60);
     var s = seconds % 60;
-    return "".concat(m, ":").concat(s < 10 ? '0' : '').concat(s);
+    return "".concat(m, ":").concat(s < 10 ? "0" : "").concat(s);
   };
   var progressPercent = (currentQuestionIndex + 1) / subjects[currentSubject].length * 100;
   var currentQuestion = subjects[currentSubject][currentQuestionIndex];
   if (showReviewPage) {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(_ReviewPage__WEBPACK_IMPORTED_MODULE_6__["default"], {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(_ReviewPage__WEBPACK_IMPORTED_MODULE_7__["default"], {
       subject: currentSubject,
       questions: subjects[currentSubject],
       answers: answers[currentSubject],
       onEdit: handleEditQuestion,
       onProceed: handleProceed,
       timeLeft: timeLeft,
-      formatTime: formatTime
+      formatTime: formatTime,
+      completedSubjects: completedSubjectsState,
+      setCompletedSubjects: setCompletedSubjectsState,
+      allSubjects: subjects // Pass all subjects
+      ,
+      allAnswers: answers // Pass all answers
     });
   }
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
     className: "exam-page",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("header", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("header", {
       className: "exam-header",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
         className: "header-left",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("img", {
           src: "/logo.svg",
           alt: "FSUU Logo",
           className: "exam-logo"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
           level: 2,
           className: "exam-title",
           children: "FATHER SATURNINO URIOS UNIVERSITY"
         })]
       })
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
       className: "time-remaining",
       children: ["Time Remaining: ", formatTime(timeLeft)]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
       className: "exam-content",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
         level: 1,
         className: "subject-title",
         children: currentSubject.toUpperCase()
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
         percent: progressPercent,
         showInfo: false,
         strokeColor: "#001B60",
         className: "progress-bar"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
         className: "question-card",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("p", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("p", {
           className: "question-number",
-          children: ["Question ", currentQuestionIndex + 1, " of ", subjects[currentSubject].length]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+          children: ["Question ", currentQuestionIndex + 1, " of", " ", subjects[currentSubject].length]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
           className: "question-text",
           children: currentQuestion.question
-        }), currentQuestion.type === 'Multiple Choice' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+        }), currentQuestion.type === "Multiple Choice" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
           className: "choices",
           children: currentQuestion.choices.map(function (choice, index) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
-              className: "choice ".concat(answers[currentSubject][currentQuestionIndex] === index ? 'selected' : ''),
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+              className: "choice ".concat(answers[currentSubject][currentQuestionIndex] === index ? "selected" : ""),
               onClick: function onClick() {
                 return handleChoiceSelect(index);
               },
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
                 className: "choice-left"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
                 className: "choice-text",
                 children: choice
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
                 className: "choice-circle",
-                children: answers[currentSubject][currentQuestionIndex] === index && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+                children: answers[currentSubject][currentQuestionIndex] === index && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
                   className: "circle-filled"
                 })
               })]
             }, index);
           })
-        }), currentQuestion.type === 'Fill in the Blank' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        }), currentQuestion.type === "Fill in the Blank" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
           placeholder: "Enter your answer",
-          value: answers[currentSubject][currentQuestionIndex] || '',
+          value: answers[currentSubject][currentQuestionIndex] || "",
           onChange: handleAnswerInput,
           className: "fill-in-blank-input"
-        }), currentQuestion.type === 'Essay' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"].TextArea, {
+        }), currentQuestion.type === "Essay" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"].TextArea, {
           rows: 4,
           placeholder: "Write your essay here",
-          value: answers[currentSubject][currentQuestionIndex] || '',
+          value: answers[currentSubject][currentQuestionIndex] || "",
           onChange: handleAnswerInput,
           className: "essay-input"
-        }), currentQuestion.type === 'Problem Solving' && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"].TextArea, {
+        }), currentQuestion.type === "Problem Solving" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"].TextArea, {
           rows: 4,
           placeholder: "Enter your solution",
-          value: answers[currentSubject][currentQuestionIndex] || '',
+          value: answers[currentSubject][currentQuestionIndex] || "",
           onChange: handleAnswerInput,
           className: "problem-solving-input"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
           className: "exam-navigation",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             className: "nav-button prev",
             onClick: handlePrevious,
             disabled: currentQuestionIndex === 0,
             children: "\u2190 Previous"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             className: "nav-button next",
             onClick: editedQuestionIndex === currentQuestionIndex ? handleComplete : handleNext,
             disabled: isExamCompleted || currentQuestionIndex === subjects[currentSubject].length - 1 && timeLeft === 0,
-            children: editedQuestionIndex === currentQuestionIndex ? 'Complete' : currentQuestionIndex === subjects[currentSubject].length - 1 ? 'Submit Subject' : 'Next →'
+            children: editedQuestionIndex === currentQuestionIndex ? "Complete" : currentQuestionIndex === subjects[currentSubject].length - 1 ? "Submit Subject" : "Next →"
           })]
         })]
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-      title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+      title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
         style: {
-          background: '#001B60',
-          color: '#fff',
-          padding: '16px',
-          textAlign: 'center'
+          background: "#001B60",
+          color: "#fff",
+          padding: "16px",
+          textAlign: "center"
         },
-        children: isExamCompleted ? 'EXAM COMPLETED!' : "".concat(currentSubject.toUpperCase(), " SECTION COMPLETE!")
+        children: isExamCompleted ? "EXAM COMPLETED!" : "".concat(currentSubject.toUpperCase(), " SECTION COMPLETE!")
       }),
       open: showCompleteModal,
       onOk: isExamCompleted ? function () {
@@ -228186,26 +228270,26 @@ var ExamPage = function ExamPage() {
       onCancel: function onCancel() {
         return setShowCompleteModal(false);
       },
-      okText: isExamCompleted ? 'Finish' : 'Review Subject',
+      okText: isExamCompleted ? "Finish" : "Review Subject",
       cancelText: "Cancel",
       okButtonProps: {
-        className: 'modal-button review',
+        className: "modal-button review",
         style: {
-          background: '#001B60',
-          color: '#fff'
+          background: "#001B60",
+          color: "#fff"
         }
       },
       cancelButtonProps: {
-        className: 'modal-button cancel'
+        className: "modal-button cancel"
       },
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("p", {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("p", {
         style: {
-          fontFamily: 'Poppins, sans-serif',
-          fontSize: '18px',
-          textAlign: 'center',
-          margin: '20px 0'
+          fontFamily: "Poppins, sans-serif",
+          fontSize: "18px",
+          textAlign: "center",
+          margin: "20px 0"
         },
-        children: isExamCompleted ? 'Thank you for completing the exam!' : 'PLEASE REVIEW AND MAKE SURE EVERYTHING LOOKS CORRECT'
+        children: isExamCompleted ? "Thank you for completing the exam!" : "PLEASE REVIEW AND MAKE SURE EVERYTHING LOOKS CORRECT"
       })
     })]
   });
@@ -228232,9 +228316,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _sass_Examinee_LandingPage_scss__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../sass/Examinee/LandingPage.scss */ "./resources/sass/Examinee/LandingPage.scss");
-/* harmony import */ var _sass_Examinee_ExamSelectionModal_scss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../sass/Examinee/ExamSelectionModal.scss */ "./resources/sass/Examinee/ExamSelectionModal.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
+/* harmony import */ var _sass_Examinee_LandingPage_scss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../sass/Examinee/LandingPage.scss */ "./resources/sass/Examinee/LandingPage.scss");
+/* harmony import */ var _sass_Examinee_ExamSelectionModal_scss__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../../sass/Examinee/ExamSelectionModal.scss */ "./resources/sass/Examinee/ExamSelectionModal.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
@@ -228247,6 +228332,7 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
 function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
+ // Import useNavigate
 
 
 
@@ -228265,17 +228351,20 @@ var LandingPage = function LandingPage() {
     _useState6 = _slicedToArray(_useState5, 2),
     completedSubjects = _useState6[0],
     setCompletedSubjects = _useState6[1];
-  var subjects = ['MATH', 'ENGLISH', 'SCIENCE'];
+  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_7__.useNavigate)(); // Hook for navigation
+
+  var subjects = ["English", "Math", "Science"]; // Match case with ExamPage
+
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
-    console.log('LandingPage component mounted');
-    console.log('Completed subjects:', completedSubjects);
-    if (!document.getElementById('landing-page-root')) {
-      console.error('Root element not found. Check your HTML index file.');
+    console.log("LandingPage component mounted");
+    console.log("Completed subjects:", completedSubjects);
+    if (!document.getElementById("landing-page-root")) {
+      console.error("Root element not found. Check your HTML index file.");
     }
   }, [completedSubjects]);
   var handleStartExam = function handleStartExam() {
     if (completedSubjects.length === subjects.length) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error('All subjects have been completed');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("All subjects have been completed");
       return;
     }
     setIsModalOpen(true);
@@ -228285,11 +228374,18 @@ var LandingPage = function LandingPage() {
   };
   var handleConfirm = function handleConfirm() {
     if (!selectedSubject) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error('Please select a subject');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please select a subject");
       return;
     }
-    console.log('Starting exam for:', selectedSubject);
+    console.log("Starting exam for:", selectedSubject);
     setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [selectedSubject]));
+    // Navigate to ExamPage with selected subject and completed subjects
+    navigate("/examinee/exam", {
+      state: {
+        currentSubject: selectedSubject,
+        completedSubjects: completedSubjects
+      }
+    });
     antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Exam started for ".concat(selectedSubject));
     setIsModalOpen(false);
     setSelectedSubject(null);
@@ -228298,78 +228394,613 @@ var LandingPage = function LandingPage() {
     setIsModalOpen(false);
     setSelectedSubject(null);
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("div", {
     className: "landing-page-container",
     id: "landing-page-root",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("div", {
       className: "university-header",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("img", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("img", {
         src: "/logo.svg",
         alt: "FSUU Logo",
         className: "university-logo"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(Title, {
         level: 1,
         className: "centered-title",
         children: "FATHER SATURNINO URIOS UNIVERSITY"
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
       title: "Entrance Examination",
       className: "exam-card",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
         direction: "vertical",
         size: "large",
         style: {
-          width: '100%'
+          width: "100%"
         },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Text, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(Text, {
           className: "welcome-text",
           children: "Welcome to Father Saturnino Urios University's Entrance Examination."
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Text, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(Text, {
           className: "instructions-header",
           children: "Exam Instructions"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("ul", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("ul", {
           className: "instructions-list",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("li", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("li", {
             children: "The exam contains 3 sections: English, Math, Science."
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("li", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("li", {
             children: "You have 40 minutes per subject to complete the test."
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("li", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("li", {
             children: "Please remain seated and focused throughout the exam."
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("li", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("li", {
             children: "Do not attempt to open other tabs, programs, or browsers."
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("li", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("li", {
             children: "All actions are monitored by the proctor and system."
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           onClick: handleStartExam,
           className: "start-exam-button",
           style: {
-            margin: '0 auto',
-            display: 'block'
+            margin: "0 auto",
+            display: "block"
           },
           children: "Start Exam"
         })]
       })
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
       open: isModalOpen,
       onCancel: handleCancel,
       footer: null,
       className: "exam-selection-modal",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
         className: "subject-card",
         bordered: false,
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(Title, {
+          level: 3,
+          className: "modal-title",
+          children: "Select Your Subject"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(Text, {
+          className: "modal-instruction-text",
+          children: "Select a subject to begin. Each subject is limited to 40 minutes, with one subject at a time."
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("div", {
+          className: "subject-selection",
+          children: subjects.map(function (subject) {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              className: "subject-option ".concat(selectedSubject === subject ? "selected" : ""),
+              onClick: function onClick() {
+                return handleSubjectSelect(subject);
+              },
+              disabled: completedSubjects.includes(subject),
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("span", {
+                className: "option-text",
+                children: subject
+              })
+            }, subject);
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("div", {
+          className: "modal-footer-buttons",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: handleCancel,
+            className: "modal-cancel-button",
+            children: "Cancel"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: handleConfirm,
+            className: "modal-confirm-button",
+            children: "Confirm"
+          })]
+        })]
+      })
+    })]
+  });
+};
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (LandingPage);
+
+/***/ }),
+
+/***/ "./resources/js/components/Examinee/ResultPage.js":
+/*!********************************************************!*\
+  !*** ./resources/js/components/Examinee/ResultPage.js ***!
+  \********************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/progress/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
+/* harmony import */ var _sass_Examinee_ResultPage_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../sass/Examinee/ResultPage.scss */ "./resources/sass/Examinee/ResultPage.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+
+
+
+var Title = antd__WEBPACK_IMPORTED_MODULE_3__["default"].Title,
+  Text = antd__WEBPACK_IMPORTED_MODULE_3__["default"].Text;
+var ResultPage = function ResultPage() {
+  var location = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_4__.useLocation)();
+  var _ref = location.state || {},
+    allSubjects = _ref.allSubjects,
+    allAnswers = _ref.allAnswers;
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(true),
+    _useState2 = _slicedToArray(_useState, 2),
+    isLoading = _useState2[0],
+    setIsLoading = _useState2[1];
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Please Wait..."),
+    _useState4 = _slicedToArray(_useState3, 2),
+    loadingMessage = _useState4[0],
+    setLoadingMessage = _useState4[1];
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    setTimeout(function () {
+      setLoadingMessage("VIEWING YOUR RESULT...");
+    }, 1000);
+    setTimeout(function () {
+      setIsLoading(false);
+    }, 2000);
+  }, []);
+  var calculateResultSummary = function calculateResultSummary() {
+    var summary = {
+      name: "Examinee Name",
+      // Replace with actual user data
+      email: "examinee@example.com",
+      // Replace with actual user data
+      examDate: "2025-08-07",
+      totalScore: 0,
+      standardScores: [],
+      oslat: {
+        score: 0,
+        percentile: 0,
+        remarks: ""
+      },
+      recommendations: [],
+      chosenCourses: []
+    };
+    Object.keys(allSubjects).forEach(function (subject) {
+      var questions = allSubjects[subject];
+      var answers = allAnswers[subject];
+      var correctCount = 0;
+      questions.forEach(function (q, index) {
+        var _answers$index, _q$correctAnswer;
+        if (q.type === "Multiple Choice" && q.choices[answers[index]] === q.correctAnswer) {
+          correctCount++;
+        } else if (q.type === "Fill in the Blank" && ((_answers$index = answers[index]) === null || _answers$index === void 0 ? void 0 : _answers$index.toLowerCase()) === ((_q$correctAnswer = q.correctAnswer) === null || _q$correctAnswer === void 0 ? void 0 : _q$correctAnswer.toLowerCase())) {
+          correctCount++;
+        }
+      });
+      var score = correctCount / questions.length * 100;
+      summary.totalScore += score / 3;
+      summary.standardScores.push({
+        subject: subject,
+        ss: score,
+        pr: score + 5,
+        sn: Math.floor(score / 10) || 1,
+        remarks: score >= 90 ? "Excellent" : score >= 80 ? "Good" : "Satisfactory"
+      });
+    });
+    summary.oslat = {
+      score: summary.totalScore,
+      percentile: summary.totalScore + 5,
+      remarks: "Strong Performance"
+    };
+    summary.recommendations = [{
+      course: "Computer Science",
+      compatibility: 95
+    }, {
+      course: "Data Science",
+      compatibility: 90
+    }, {
+      course: "Engineering",
+      compatibility: 85
+    }];
+    summary.chosenCourses = [{
+      course: "Computer Science",
+      compatibility: 92
+    }, {
+      course: "Information Technology",
+      compatibility: 88
+    }, {
+      course: "Mathematics",
+      compatibility: 85
+    }];
+    return summary;
+  };
+  var resultSummary = calculateResultSummary();
+  var formattedDate = new Date().toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "short",
+    day: "numeric",
+    year: "numeric"
+  }); // e.g., "Thursday, Aug 7, 2025" at 05:10 PM PST
+
+  var summaryColumns = [{
+    title: "Details",
+    dataIndex: "details",
+    key: "details",
+    width: "100%"
+  }];
+  var summaryData = [{
+    key: "1",
+    details: resultSummary.name
+  }, {
+    key: "2",
+    details: resultSummary.email
+  }, {
+    key: "3",
+    details: formattedDate
+  }, {
+    key: "4",
+    details: "".concat(resultSummary.totalScore.toFixed(2), "%")
+  }];
+  var scoreColumns = [{
+    title: "Subject",
+    dataIndex: "subject",
+    key: "subject"
+  }, {
+    title: "Standard Score",
+    dataIndex: "ss",
+    key: "ss"
+  }, {
+    title: "Percentile Rank (%)",
+    dataIndex: "pr",
+    key: "pr",
+    render: function render(pr) {
+      return "".concat(pr, "%");
+    }
+  }, {
+    title: "Stanine Score",
+    dataIndex: "sn",
+    key: "sn"
+  }, {
+    title: "Remarks",
+    dataIndex: "remarks",
+    key: "remarks"
+  }];
+  var oslatColumns = [{
+    title: "Score",
+    dataIndex: "score",
+    key: "score"
+  }, {
+    title: "Percentile (%)",
+    dataIndex: "percentile",
+    key: "percentile",
+    render: function render(p) {
+      return "".concat(p, "%");
+    }
+  }, {
+    title: "Remarks",
+    dataIndex: "remarks",
+    key: "remarks"
+  }];
+  var recommendationColumns = [{
+    title: "Course",
+    dataIndex: "course",
+    key: "course"
+  }, {
+    title: "Compatibility",
+    dataIndex: "compatibility",
+    key: "compatibility",
+    render: function render(c) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        percent: c,
+        showInfo: true,
+        strokeColor: "#001B60",
+        format: function format(percent) {
+          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("span", {
+            className: "progress-text",
+            children: [percent, "%"]
+          });
+        }
+      });
+    }
+  }];
+  if (isLoading) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+      className: "result-page",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("header", {
+        className: "exam-header",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+          className: "header-left",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("img", {
+            src: "/logo.svg",
+            alt: "FSUU Logo",
+            className: "exam-logo"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+            level: 2,
+            className: "exam-title",
+            children: "FATHER SATURNINO URIOS UNIVERSITY"
+          })]
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+        className: "loading-content",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("div", {
+          className: "loading-circle"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Text, {
+          strong: true,
+          style: {
+            color: "#fff",
+            fontSize: "18px"
+          },
+          children: loadingMessage
+        })]
+      })]
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+    className: "result-page",
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("header", {
+      className: "exam-header",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+        className: "header-left",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("img", {
+          src: "/logo.svg",
+          alt: "FSUU Logo",
+          className: "exam-logo"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+          level: 2,
+          className: "exam-title",
+          children: "FATHER SATURNINO URIOS UNIVERSITY"
+        })]
+      })
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+      className: "result-content",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+        level: 3,
+        className: "summary-title",
+        children: "SUMMARY RESULT"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("div", {
+        className: "summary-section",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          columns: summaryColumns,
+          dataSource: summaryData,
+          pagination: false,
+          size: "middle",
+          bordered: true,
+          className: "summary-table"
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+        className: "result-section",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+          className: "result-box",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+            level: 5,
+            className: "box-header",
+            children: "Score Standardization"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            columns: scoreColumns,
+            dataSource: resultSummary.standardScores,
+            pagination: false,
+            size: "small",
+            bordered: true,
+            className: "data-table"
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+          className: "result-box",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+            level: 5,
+            className: "box-header",
+            children: "OSLAT Results"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            columns: oslatColumns,
+            dataSource: [resultSummary.oslat],
+            pagination: false,
+            size: "small",
+            bordered: true,
+            className: "data-table"
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+          className: "result-box",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+            level: 5,
+            className: "box-header",
+            children: "Course Recommendations"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            columns: recommendationColumns,
+            dataSource: resultSummary.recommendations,
+            pagination: false,
+            size: "small",
+            bordered: true,
+            className: "data-table"
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
+          className: "result-box",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
+            level: 5,
+            className: "box-header",
+            children: "Top 3 Chosen Courses"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            columns: recommendationColumns,
+            dataSource: resultSummary.chosenCourses,
+            pagination: false,
+            size: "small",
+            bordered: true,
+            className: "data-table"
+          })]
+        })]
+      })]
+    })]
+  });
+};
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ResultPage);
+
+/***/ }),
+
+/***/ "./resources/js/components/Examinee/ReviewPage.js":
+/*!********************************************************!*\
+  !*** ./resources/js/components/Examinee/ReviewPage.js ***!
+  \********************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
+/* harmony import */ var _sass_Examinee_ReviewPage_scss__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../sass/Examinee/ReviewPage.scss */ "./resources/sass/Examinee/ReviewPage.scss");
+/* harmony import */ var _sass_Examinee_ExamSelectionModal_scss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../sass/Examinee/ExamSelectionModal.scss */ "./resources/sass/Examinee/ExamSelectionModal.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+
+
+
+var Title = antd__WEBPACK_IMPORTED_MODULE_5__["default"].Title,
+  Text = antd__WEBPACK_IMPORTED_MODULE_5__["default"].Text;
+var Option = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Option;
+var ReviewPage = function ReviewPage(_ref) {
+  var subject = _ref.subject,
+    questions = _ref.questions,
+    answers = _ref.answers,
+    onEdit = _ref.onEdit,
+    onProceed = _ref.onProceed,
+    timeLeft = _ref.timeLeft,
+    formatTime = _ref.formatTime,
+    completedSubjects = _ref.completedSubjects,
+    setCompletedSubjects = _ref.setCompletedSubjects,
+    allSubjects = _ref.allSubjects,
+    allAnswers = _ref.allAnswers;
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    isModalOpen = _useState2[0],
+    setIsModalOpen = _useState2[1];
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isFinalReviewModalOpen = _useState4[0],
+    setIsFinalReviewModalOpen = _useState4[1];
+  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState6 = _slicedToArray(_useState5, 2),
+    selectedSubject = _useState6[0],
+    setSelectedSubject = _useState6[1];
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState8 = _slicedToArray(_useState7, 2),
+    finalReview = _useState8[0],
+    setFinalReview = _useState8[1];
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(subject),
+    _useState0 = _slicedToArray(_useState9, 2),
+    displaySubject = _useState0[0],
+    setDisplaySubject = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState10 = _slicedToArray(_useState1, 2),
+    isLoading = _useState10[0],
+    setIsLoading = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Please Wait..."),
+    _useState12 = _slicedToArray(_useState11, 2),
+    loadingMessage = _useState12[0],
+    setLoadingMessage = _useState12[1];
+  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_6__.useNavigate)();
+  var availableSubjects = ["English", "Math", "Science"].filter(function (s) {
+    return !completedSubjects.includes(s) && s !== subject;
+  });
+  var unansweredCount = answers.filter(function (answer) {
+    return answer === null;
+  }).length;
+  var handleProceed = function handleProceed() {
+    var potentialCompletedSubjects = [].concat(_toConsumableArray(completedSubjects), [subject]);
+    if (potentialCompletedSubjects.length >= 3) {
+      setCompletedSubjects(potentialCompletedSubjects);
+      setIsFinalReviewModalOpen(true);
+      return;
+    }
+    setIsModalOpen(true);
+  };
+  var handleSubjectSelect = function handleSubjectSelect(subject) {
+    setSelectedSubject(subject);
+  };
+  var handleConfirm = function handleConfirm() {
+    if (!selectedSubject) {
+      antd__WEBPACK_IMPORTED_MODULE_2__["default"].error("Please select a subject");
+      return;
+    }
+    setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [subject]));
+    onProceed(selectedSubject);
+    setIsModalOpen(false);
+    setSelectedSubject(null);
+  };
+  var handleCancel = function handleCancel() {
+    setIsModalOpen(false);
+    setSelectedSubject(null);
+  };
+  var handleFinalReviewConfirm = function handleFinalReviewConfirm() {
+    setFinalReview(true);
+    setIsFinalReviewModalOpen(false);
+    setDisplaySubject("English");
+  };
+  var handleFinalReviewCancel = function handleFinalReviewCancel() {
+    setIsFinalReviewModalOpen(false);
+  };
+  var handleViewResult = function handleViewResult() {
+    setIsLoading(true);
+    setLoadingMessage("Please Wait...");
+
+    // Simulate loading sequence
+    setTimeout(function () {
+      setLoadingMessage("VIEWING YOUR RESULT...");
+    }, 1000);
+
+    // Navigate after 2 seconds total delay
+    setTimeout(function () {
+      navigate("/examinee/ResultPage", {
+        state: {
+          allSubjects: allSubjects,
+          allAnswers: allAnswers
+        }
+      });
+      setIsLoading(false);
+    }, 2000);
+  };
+  var handleSubjectChange = function handleSubjectChange(value) {
+    setDisplaySubject(value);
+  };
+
+  // Common modal components to avoid duplication
+  var renderSubjectSelectionModal = function renderSubjectSelectionModal() {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+      open: isModalOpen,
+      onCancel: handleCancel,
+      footer: null,
+      className: "exam-selection-modal",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+        className: "subject-card",
         children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
           level: 3,
           className: "modal-title",
           children: "Select Your Subject"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Text, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
           className: "modal-instruction-text",
           children: "Select a subject to begin. Each subject is limited to 40 minutes, with one subject at a time."
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
           className: "subject-selection",
-          children: subjects.map(function (subject) {
+          children: availableSubjects.map(function (subject) {
             return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              className: "subject-option ".concat(selectedSubject === subject ? 'selected' : ''),
+              className: "subject-option ".concat(selectedSubject === subject ? "selected" : ""),
               onClick: function onClick() {
                 return handleSubjectSelect(subject);
               },
@@ -228393,168 +229024,182 @@ var LandingPage = function LandingPage() {
           })]
         })]
       })
-    })]
-  });
-};
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (LandingPage);
-
-/***/ }),
-
-/***/ "./resources/js/components/Examinee/ReviewPage.js":
-/*!********************************************************!*\
-  !*** ./resources/js/components/Examinee/ReviewPage.js ***!
-  \********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _sass_Examinee_ReviewPage_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../sass/Examinee/ReviewPage.scss */ "./resources/sass/Examinee/ReviewPage.scss");
-/* harmony import */ var _sass_Examinee_ExamSelectionModal_scss__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../sass/Examinee/ExamSelectionModal.scss */ "./resources/sass/Examinee/ExamSelectionModal.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
-function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
-function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
-function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
-function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
-function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
-function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
-
-
-
-
-
-var Title = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Title;
-var ReviewPage = function ReviewPage(_ref) {
-  var subject = _ref.subject,
-    questions = _ref.questions,
-    answers = _ref.answers,
-    onEdit = _ref.onEdit,
-    originalOnProceed = _ref.onProceed,
-    timeLeft = _ref.timeLeft,
-    formatTime = _ref.formatTime;
-  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState2 = _slicedToArray(_useState, 2),
-    isModalOpen = _useState2[0],
-    setIsModalOpen = _useState2[1];
-  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
-    _useState4 = _slicedToArray(_useState3, 2),
-    selectedSubject = _useState4[0],
-    setSelectedSubject = _useState4[1];
-  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([subject]),
-    _useState6 = _slicedToArray(_useState5, 2),
-    completedSubjects = _useState6[0],
-    setCompletedSubjects = _useState6[1]; // Track completed subjects
-
-  // Determine next subject based on completed subjects
-  var availableSubjects = ['English', 'Math', 'Science'].filter(function (s) {
-    return !completedSubjects.includes(s);
-  });
-  var nextSubject = availableSubjects.length === 1 ? availableSubjects[0] : null;
-  var unansweredCount = answers.filter(function (answer) {
-    return answer === null;
-  }).length;
-  var handleProceed = function handleProceed() {
-    if (completedSubjects.length === 3) {
-      antd__WEBPACK_IMPORTED_MODULE_2__["default"].error('All subjects have been completed');
-      return;
-    }
-    if (nextSubject) {
-      setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [nextSubject]));
-      originalOnProceed(); // Proceed directly to the next subject
-      antd__WEBPACK_IMPORTED_MODULE_2__["default"].success("Exam started for ".concat(nextSubject));
-    } else {
-      setIsModalOpen(true); // Show modal if more than one option remains
-    }
+    });
   };
-  var handleSubjectSelect = function handleSubjectSelect(subject) {
-    setSelectedSubject(subject);
+  var renderFinalReviewModal = function renderFinalReviewModal() {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+      open: isFinalReviewModalOpen,
+      onCancel: handleFinalReviewCancel,
+      footer: null,
+      className: "exam-selection-modal",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+        className: "subject-card",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+          level: 3,
+          className: "modal-title",
+          children: "You have completed all subjects."
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+          className: "modal-instruction-text",
+          children: "Please review the summary of your progress below before submitting your exam. Once you submit, you will not be able to return or change your answers."
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+          className: "modal-footer-buttons",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: handleFinalReviewCancel,
+            className: "modal-cancel-button",
+            children: "Cancel"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: handleFinalReviewConfirm,
+            className: "modal-confirm-button",
+            children: "Final Review"
+          })]
+        })]
+      })
+    });
   };
-  var handleConfirm = function handleConfirm() {
-    if (!selectedSubject) {
-      antd__WEBPACK_IMPORTED_MODULE_2__["default"].error('Please select a subject');
-      return;
-    }
-    setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [selectedSubject]));
-    originalOnProceed(); // Call original proceed logic with new subject
-    antd__WEBPACK_IMPORTED_MODULE_2__["default"].success("Exam started for ".concat(selectedSubject));
-    setIsModalOpen(false);
-    setSelectedSubject(null);
-  };
-  var handleCancel = function handleCancel() {
-    setIsModalOpen(false);
-    setSelectedSubject(null);
-  };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+  if (finalReview) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+      className: "review-page",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("header", {
+        className: "exam-header",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+          className: "header-left",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("img", {
+            src: "/logo.svg",
+            alt: "FSUU Logo",
+            className: "exam-logo"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+            level: 2,
+            className: "exam-title",
+            children: "FATHER SATURNINO URIOS UNIVERSITY"
+          })]
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+        className: "review-content",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+          className: "final-review-instruction",
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Text, {
+            strong: true,
+            style: {
+              fontSize: "18px"
+            },
+            children: "All Subjects Complete! Here is a summary of your answers before we show your final result. All answers are locked. Click below to view your result."
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+          className: "subject-box",
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+            value: displaySubject,
+            onChange: handleSubjectChange,
+            className: "subject-selector",
+            style: {
+              width: 200
+            },
+            children: ["English", "Math", "Science"].map(function (subj) {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Option, {
+                value: subj,
+                children: subj
+              }, subj);
+            })
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+          className: "review-table-card",
+          children: allSubjects[displaySubject].map(function (question, index) {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+              className: "review-row",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+                className: "review-question",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
+                  className: "question-number",
+                  children: ["QUESTION ", index + 1, ".", " "]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+                  className: "question-text",
+                  children: question.question
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+                  className: "answer-section",
+                  children: allAnswers[displaySubject][index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
+                    className: "answer-text",
+                    children: ["Answer:", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("strong", {
+                      children: question.type === "Multiple Choice" ? question.choices[allAnswers[displaySubject][index]] : allAnswers[displaySubject][index]
+                    })]
+                  }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+                    className: "warning-icon",
+                    children: "\u26A0\uFE0F Unanswered"
+                  })
+                })]
+              })
+            }, index);
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+          className: "review-navigation",
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: handleViewResult,
+            className: "nav-button proceed",
+            disabled: isLoading,
+            children: isLoading ? loadingMessage : "View Final Result"
+          })
+        })]
+      }), renderSubjectSelectionModal(), renderFinalReviewModal()]
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
     className: "review-page",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("header", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("header", {
       className: "exam-header",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
         className: "header-left",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("img", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("img", {
           src: "/logo.svg",
           alt: "FSUU Logo",
           className: "exam-logo"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(Title, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
           level: 2,
           className: "exam-title",
           children: "FATHER SATURNINO URIOS UNIVERSITY"
         })]
       })
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
       className: "review-content",
-      children: [timeLeft !== null && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+      children: [timeLeft !== null && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
         className: "time-remaining",
         children: ["Time Remaining: ", formatTime(timeLeft)]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
         className: "subject-box",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(Title, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
           level: 2,
           className: "subject-title-box",
           children: subject.toUpperCase()
         })
-      }), unansweredCount > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+      }), unansweredCount > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
         className: "warning-message",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("span", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
           className: "warning-icon",
           children: "\u26A0\uFE0F"
-        }), "You have left ", unansweredCount, " question", unansweredCount > 1 ? 's' : '', " unanswered"]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("div", {
+        }), "You have left ", unansweredCount, " question", unansweredCount > 1 ? "s" : "", " unanswered"]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
         className: "review-table-card",
         children: questions.map(function (question, index) {
-          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
             className: "review-row",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
               className: "review-question",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("span", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
                 className: "question-number",
-                children: ["QUESTION ", index + 1, ". "]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("span", {
+                children: ["QUESTION ", index + 1, ".", " "]
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
                 className: "question-text",
                 children: question.question
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("div", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
                 className: "answer-section",
-                children: answers[index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("span", {
+                children: answers[index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
                   className: "answer-text",
-                  children: ["Answer: ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("strong", {
-                    children: question.type === 'Multiple Choice' ? question.choices[answers[index]] : answers[index]
+                  children: ["Answer:", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("strong", {
+                    children: question.type === "Multiple Choice" ? question.choices[answers[index]] : answers[index]
                   })]
-                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("span", {
+                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
                   className: "warning-icon",
                   children: "\u26A0\uFE0F Unanswered"
                 })
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               className: "edit-button",
               onClick: function onClick() {
                 return onEdit(index);
@@ -228563,63 +229208,21 @@ var ReviewPage = function ReviewPage(_ref) {
             })]
           }, index);
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
         className: "review-navigation",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           onClick: function onClick() {
             return onEdit(0);
           },
           className: "nav-button back",
           children: "Back"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           onClick: handleProceed,
           className: "nav-button proceed",
-          children: "Proceed to Next Subject"
+          children: completedSubjects.length >= 2 ? "Review All Subjects" : "Proceed to Next Subject"
         })]
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-      open: isModalOpen,
-      onCancel: handleCancel,
-      footer: null,
-      className: "exam-selection-modal",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
-        className: "subject-card",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(Title, {
-          level: 3,
-          className: "modal-title",
-          children: "Select Your Subject"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("span", {
-          className: "modal-instruction-text",
-          children: "Select a subject to begin. Each subject is limited to 40 minutes, with one subject at a time."
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("div", {
-          className: "subject-selection",
-          children: availableSubjects.map(function (subject) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              className: "subject-option ".concat(selectedSubject === subject ? 'selected' : ''),
-              onClick: function onClick() {
-                return handleSubjectSelect(subject);
-              },
-              disabled: completedSubjects.includes(subject),
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)("span", {
-                className: "option-text",
-                children: subject
-              })
-            }, subject);
-          })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsxs)("div", {
-          className: "modal-footer-buttons",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: handleCancel,
-            className: "modal-cancel-button",
-            children: "Cancel"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_7__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: handleConfirm,
-            className: "modal-confirm-button",
-            children: "Confirm"
-          })]
-        })]
-      })
-    })]
+    }), renderSubjectSelectionModal(), renderFinalReviewModal()]
   });
 };
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ReviewPage);
@@ -228795,7 +229398,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _ApplicationForm__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./ApplicationForm */ "./resources/js/components/ApplicationForm.js");
 /* harmony import */ var _Examinee_LandingPage__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./Examinee/LandingPage */ "./resources/js/components/Examinee/LandingPage.js");
 /* harmony import */ var _Examinee_ExamPage__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./Examinee/ExamPage */ "./resources/js/components/Examinee/ExamPage.js");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var _Examinee_ResultPage__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./Examinee/ResultPage */ "./resources/js/components/Examinee/ResultPage.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+
 
 
 
@@ -228811,47 +229416,50 @@ __webpack_require__.r(__webpack_exports__);
 
 
 function Routers() {
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_1__.BrowserRouter, {
-    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Routes, {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_1__.BrowserRouter, {
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsxs)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Routes, {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/apply",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_ApplicationForm__WEBPACK_IMPORTED_MODULE_11__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_ApplicationForm__WEBPACK_IMPORTED_MODULE_11__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/login",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Login__WEBPACK_IMPORTED_MODULE_3__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Login__WEBPACK_IMPORTED_MODULE_3__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/dashboard",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_Dashboard__WEBPACK_IMPORTED_MODULE_4__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_Dashboard__WEBPACK_IMPORTED_MODULE_4__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/applicants",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_ApplicantManagement__WEBPACK_IMPORTED_MODULE_5__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_ApplicantManagement__WEBPACK_IMPORTED_MODULE_5__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/questions",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_QuestionManagement__WEBPACK_IMPORTED_MODULE_6__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_QuestionManagement__WEBPACK_IMPORTED_MODULE_6__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/results",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_ExamResults__WEBPACK_IMPORTED_MODULE_7__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_ExamResults__WEBPACK_IMPORTED_MODULE_7__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/proctors",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_ProctorAssignment__WEBPACK_IMPORTED_MODULE_8__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_ProctorAssignment__WEBPACK_IMPORTED_MODULE_8__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/reports",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_ReportAnalytics__WEBPACK_IMPORTED_MODULE_9__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_ReportAnalytics__WEBPACK_IMPORTED_MODULE_9__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/admin/settings",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Admin_SystemSettings__WEBPACK_IMPORTED_MODULE_10__["default"], {})
-      }), "// Examinee routes", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Admin_SystemSettings__WEBPACK_IMPORTED_MODULE_10__["default"], {})
+      }), "// Examinee routes", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/examinee/landing",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Examinee_LandingPage__WEBPACK_IMPORTED_MODULE_12__["default"], {})
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Examinee_LandingPage__WEBPACK_IMPORTED_MODULE_12__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
         path: "/examinee/exam",
-        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(_Examinee_ExamPage__WEBPACK_IMPORTED_MODULE_13__["default"], {})
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Examinee_ExamPage__WEBPACK_IMPORTED_MODULE_13__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
+        path: "/examinee/ResultPage",
+        element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_Examinee_ResultPage__WEBPACK_IMPORTED_MODULE_14__["default"], {})
       })]
     })
   });
 }
 if (document.getElementById("root")) {
-  react_dom__WEBPACK_IMPORTED_MODULE_0__.render(/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Routers, {}), document.getElementById("root"));
+  react_dom__WEBPACK_IMPORTED_MODULE_0__.render(/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(Routers, {}), document.getElementById("root"));
 }
 
 /***/ }),
@@ -229255,6 +229863,36 @@ var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js
 
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_LandingPage_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
+
+/***/ }),
+
+/***/ "./resources/sass/Examinee/ResultPage.scss":
+/*!*************************************************!*\
+  !*** ./resources/sass/Examinee/ResultPage.scss ***!
+  \*************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_ResultPage_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !!../../../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!../../../node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!../../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./ResultPage.scss */ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Examinee/ResultPage.scss");
+
+            
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_ResultPage_scss__WEBPACK_IMPORTED_MODULE_1__["default"], options);
+
+
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_ResultPage_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
 
 /***/ }),
 
