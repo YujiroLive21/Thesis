@@ -1,4 +1,5 @@
 <?php
+
 return [
     'defaults' => [
         'guard' => 'web',
@@ -10,6 +11,7 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+
         'api' => [
             'driver' => 'passport',
             'provider' => 'users',
@@ -31,4 +33,6 @@ return [
             'throttle' => 60,
         ],
     ],
+
+    'password_timeout' => 10800,
 ];

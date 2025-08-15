@@ -1,9 +1,8 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Form, Input, Button, Alert, Card, Typography } from "antd";
+import { Form, Input, Button, Alert, Card } from "antd";
+import api from "./axiosInstance"; // Import the Axios instance
 import "../../sass/Login.scss";
-
-const { Title } = Typography;
 
 const Login = () => {
     const [error, setError] = useState("");
@@ -12,8 +11,18 @@ const Login = () => {
     const onFinish = async (values) => {
         setError("");
         try {
-            const response = await axiosInstance.post("/admin/login", values);
-            localStorage.setItem("access_token", response.data.access_token);
+            const response = await api.post("/api/admin/login", values);
+            const { access_token, user } = response.data;
+
+            // Store token in localStorage
+            localStorage.setItem("access_token", access_token);
+            localStorage.setItem("user", JSON.stringify(user));
+
+            // Set default Authorization header for future requests
+            api.defaults.headers.common[
+                "Authorization"
+            ] = `Bearer ${access_token}`;
+
             navigate("/admin/dashboard");
         } catch (err) {
             setError(
@@ -25,10 +34,7 @@ const Login = () => {
 
     return (
         <div className="login-container">
-            <Card className="login-card">
-                <Title level={2} style={{ textAlign: "center" }}>
-                    Admin Login
-                </Title>
+            <Card title="Admin Login" className="login-card">
                 {error && (
                     <Alert
                         message={error}
@@ -59,6 +65,7 @@ const Login = () => {
                     >
                         <Input placeholder="Enter your email" />
                     </Form.Item>
+
                     <Form.Item
                         label="Password"
                         name="password"
@@ -71,6 +78,7 @@ const Login = () => {
                     >
                         <Input.Password placeholder="Enter your password" />
                     </Form.Item>
+
                     <Form.Item>
                         <Button type="primary" htmlType="submit" block>
                             Login

@@ -9,6 +9,7 @@ import {
     LogoutOutlined,
 } from "@ant-design/icons";
 import { useNavigate } from "react-router-dom";
+import axios from "axios";
 import "../../sass/sidebar.scss";
 
 const Sidebar = () => {
@@ -54,19 +55,29 @@ const Sidebar = () => {
             key: "7",
             icon: <SettingOutlined />,
             label: "System Settings",
-            to: "/admin/settings", // Fixed case: 'Settings' to 'settings' to match route
+            to: "/admin/settings",
         },
     ];
 
     const handleLogout = async () => {
         try {
-            await axiosInstance.post("/admin/logout");
+            await axios.post(
+                "/api/admin/logout",
+                {},
+                {
+                    headers: {
+                        Authorization: `Bearer ${localStorage.getItem(
+                            "access_token"
+                        )}`,
+                    },
+                }
+            );
             localStorage.removeItem("access_token");
+            localStorage.removeItem("user");
+            delete axios.defaults.headers.common["Authorization"];
             navigate("/admin/login");
         } catch (err) {
             console.error("Logout failed:", err);
-            // Optionally show an error message to the user
-            localStorage.removeItem("access_token"); // Clear token even if API call fails
             navigate("/admin/login");
         }
     };

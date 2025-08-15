@@ -11,7 +11,7 @@ return [
     |
     | This option controls the default cache connection that gets used while
     | using this caching library. This connection is used when another is
-    | not explicitly specified when executing a given caching function.
+    | not explicitly specified when executing za given caching function.
     |
     */
 
@@ -105,6 +105,6 @@ return [
     |
     */
 
-    'prefix' => env('CACHE_PREFIX', Str::slug(env('APP_NAME', 'laravel'), '_').'_cache'),
+    'prefix' => env('CACHE_PREFIX', Str::slug(env('APP_NAME', 'laravel'), '_') . '_cache'),
 
 ];
