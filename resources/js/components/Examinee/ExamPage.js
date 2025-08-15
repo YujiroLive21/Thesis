@@ -320,8 +320,8 @@ const ExamPage = () => {
                 formatTime={formatTime}
                 completedSubjects={completedSubjectsState}
                 setCompletedSubjects={setCompletedSubjectsState}
-                allSubjects={subjects} // Pass all subjects
-                allAnswers={answers} // Pass all answers
+                allSubjects={subjects}
+                allAnswers={answers}
             />
         );
     }
@@ -339,10 +339,13 @@ const ExamPage = () => {
                         FATHER SATURNINO URIOS UNIVERSITY
                     </Title>
                 </div>
+                <div className="time-remaining">
+                    <span className="time-label">Time Remaining: </span>
+                    <span className="time-countdown">
+                        {formatTime(timeLeft)}
+                    </span>
+                </div>
             </header>
-            <div className="time-remaining">
-                Time Remaining: {formatTime(timeLeft)}
-            </div>
             <div className="exam-content">
                 <Title level={1} className="subject-title">
                     {currentSubject.toUpperCase()}

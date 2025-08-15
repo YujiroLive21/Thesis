@@ -193,6 +193,12 @@ const ReviewPage = ({
                             FATHER SATURNINO URIOS UNIVERSITY
                         </Title>
                     </div>
+                    <div className="time-remaining">
+                        <span className="time-label">Time Remaining: </span>
+                        <span className="time-countdown">
+                            {formatTime(timeLeft)}
+                        </span>
+                    </div>
                 </header>
                 <div className="review-content">
                     <div className="final-review-instruction">
@@ -283,13 +289,14 @@ const ReviewPage = ({
                         FATHER SATURNINO URIOS UNIVERSITY
                     </Title>
                 </div>
+                <div className="time-remaining">
+                    <span className="time-label">Time Remaining: </span>
+                    <span className="time-countdown">
+                        {formatTime(timeLeft)}
+                    </span>
+                </div>
             </header>
             <div className="review-content">
-                {timeLeft !== null && (
-                    <div className="time-remaining">
-                        Time Remaining: {formatTime(timeLeft)}
-                    </div>
-                )}
                 <div className="subject-box">
                     <Title level={2} className="subject-title-box">
                         {subject.toUpperCase()}

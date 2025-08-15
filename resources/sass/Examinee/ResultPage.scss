@@ -1,149 +1,178 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap");
 
 .result-page {
     background: #ffffff;
     min-height: 100vh;
+    max-height: 908.7px; /* Match ExamPage and ReviewPage viewport */
     display: flex;
     flex-direction: column;
     font-family: "Poppins", sans-serif;
     color: #001b60;
     padding: 0;
     margin: 0;
+    overflow: hidden; /* Prevent page scrolling */
+}
 
-    .exam-header {
+.exam-header {
+    display: flex;
+    justify-content: center; /* Center the header content */
+    align-items: center;
+    padding: 12px 20px; /* Reduced padding for clean look */
+    background-color: #001b60;
+    color: #ffffff;
+    position: relative;
+
+    .header-left {
         display: flex;
-        justify-content: center;
         align-items: center;
-        padding: 15px 40px;
-        background-color: #001b60;
+        gap: 12px; /* Space between logo and title */
+        flex-grow: 1;
+        justify-content: flex-start; /* Align logo and title to the left */
+    }
+
+    .exam-title {
+        font-family: "University", serif;
+        font-size: 24px; /* Slightly smaller for balance */
+        font-weight: 600;
+        text-transform: uppercase;
         color: #ffffff;
-        position: relative;
-
-        .exam-title {
-            font-family: "University", serif;
-            font-size: 28px;
-            font-weight: 600;
-            text-transform: uppercase;
-            color: #ffffff;
-            text-align: center;
-            flex-grow: 1;
-        }
-
-        .exam-logo {
-            position: absolute;
-            right: 40px;
-            width: 60px;
-            height: 60px;
-        }
+        margin: 0; /* Remove default margins */
     }
 
-    .loading-content {
-        flex-grow: 1;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
+    .exam-logo {
+        width: 48px; /* Slightly smaller for clean design */
+        height: 48px;
+    }
+}
+
+.loading-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #001b60;
+
+    .loading-circle {
+        width: 60px;
+        height: 60px;
+        border: 6px solid #ffffff;
+        border-top: 6px solid #800080;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 20px;
+    }
+
+    @keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+}
+
+.result-content {
+    max-width: 1100px; /* Match ExamPage and ReviewPage for consistency */
+    margin: 8px auto; /* Reduced margin to fit viewport */
+    padding: 20px; /* Reduced padding for clean look */
+    flex-grow: 1;
+    overflow-y: auto; /* Allow scrolling for content if needed */
+    max-height: calc(908.7px - 56px); /* Account for header height */
+
+    /* Custom scrollbar for clean design */
+    &::-webkit-scrollbar {
+        width: 8px;
+    }
+    &::-webkit-scrollbar-track {
+        background: #f8f9fc;
+        border-radius: 4px;
+    }
+    &::-webkit-scrollbar-thumb {
         background: #001b60;
+        border-radius: 4px;
+    }
+    &::-webkit-scrollbar-thumb:hover {
+        background: #003087;
+    }
 
-        .loading-circle {
-            width: 60px;
-            height: 60px;
-            border: 6px solid #ffffff;
-            border-top: 6px solid #800080;
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin-bottom: 20px;
-        }
+    .summary-title {
+        font-size: 22px; /* Slightly smaller for clean design */
+        font-weight: 600;
+        color: #001b60;
+        text-align: center;
+        margin-bottom: 15px; /* Reduced for compactness */
+    }
 
-        @keyframes spin {
-            0% {
-                transform: rotate(0deg);
+    .summary-section {
+        margin-bottom: 20px; /* Reduced for clean layout */
+
+        .summary-table {
+            border: 1px solid #001b60; /* Thinner border */
+            border-radius: 6px; /* Smaller radius */
+            overflow: hidden;
+
+            .ant-table-thead > tr > th {
+                background: #001b60;
+                color: #ffffff;
+                font-weight: 600;
+                border-bottom: 1px solid #ffffff; /* Thinner border */
+                text-align: left;
+                padding: 10px; /* Reduced padding */
             }
-            100% {
-                transform: rotate(360deg);
+
+            .ant-table-tbody > tr > td {
+                border-bottom: 1px solid #e8ecef;
+                text-align: left;
+                padding: 10px; /* Reduced padding */
             }
         }
     }
 
-    .result-content {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 40px;
-        flex-grow: 1;
+    .result-section {
+        .result-box {
+            background: #ffffff;
+            padding: 15px; /* Reduced for clean look */
+            border-radius: 6px; /* Smaller radius */
+            margin-bottom: 15px; /* Reduced for compactness */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* Softer shadow */
+            border: 1px solid #e8ecef;
 
-        .summary-title {
-            font-size: 24px;
-            font-weight: 600;
-            color: #001b60;
-            text-align: center;
-            margin-bottom: 20px;
-        }
+            .box-header {
+                background-color: #001b60;
+                color: #ffffff;
+                padding: 8px; /* Reduced padding */
+                margin: -15px -15px 15px -15px;
+                border-radius: 6px 6px 0 0;
+                font-size: 16px; /* Smaller for clean design */
+                font-weight: 600;
+            }
 
-        .summary-section {
-            margin-bottom: 30px;
-
-            .summary-table {
-                border: 2px solid #001b60;
-                border-radius: 8px;
+            .data-table {
+                border: 1px solid #e8ecef;
+                border-radius: 6px;
                 overflow: hidden;
 
                 .ant-table-thead > tr > th {
-                    background: #001b60;
-                    color: #ffffff;
+                    background: #f5f6fa;
                     font-weight: 600;
-                    border-bottom: 2px solid #ffffff;
+                    border-bottom: 1px solid #e8ecef; /* Thinner border */
                     text-align: left;
+                    padding: 8px; /* Reduced padding */
                 }
 
                 .ant-table-tbody > tr > td {
                     border-bottom: 1px solid #e8ecef;
                     text-align: left;
-                }
-            }
-        }
-
-        .result-section {
-            .result-box {
-                background: #ffffff;
-                padding: 20px;
-                border-radius: 8px;
-                margin-bottom: 20px;
-                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-                border: 1px solid #e8ecef;
-
-                .box-header {
-                    background-color: #001b60;
-                    color: #ffffff;
-                    padding: 10px;
-                    margin: -20px -20px 20px -20px;
-                    border-radius: 8px 8px 0 0;
-                    font-size: 18px;
-                    font-weight: 600;
-                }
-
-                .data-table {
-                    border: 1px solid #e8ecef;
-                    border-radius: 8px;
-                    overflow: hidden;
-
-                    .ant-table-thead > tr > th {
-                        background: #f5f6fa;
-                        font-weight: 600;
-                        border-bottom: 2px solid #e8ecef;
-                        text-align: left;
-                    }
-
-                    .ant-table-tbody > tr > td {
-                        border-bottom: 1px solid #e8ecef;
-                        text-align: left;
-                    }
+                    padding: 8px; /* Reduced padding */
                 }
             }
         }
     }
+}
 
-    .progress-text {
-        color: #001b60 !important;
-    }
+.progress-text {
+    color: #001b60 !important;
 }

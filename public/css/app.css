@@ -4,8 +4,8 @@
 @import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=University&display=swap);
 @import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Roboto:wght@400;500&family=Open+Sans:wght@400;700&display=swap);
 @import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);
-@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);
-@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);
 @charset "UTF-8";
 /*!
  * Bootstrap  v5.3.7 (https://getbootstrap.com/)
@@ -13102,24 +13102,31 @@ h3, .h3 {
 
 .exam-page {
   background: url("/images/Background design.svg") no-repeat center center;
-  background-size: cover;
+  background-size: cover; /* Fill entire exam page */
   min-height: 100vh;
+  max-height: 908.7px; /* Match viewport height */
   display: flex;
   flex-direction: column;
   font-family: "Poppins", sans-serif;
-  color: #001B60;
+  color: #001b60;
   padding: 0;
   margin: 0;
+  overflow: hidden; /* Prevent scrolling */
 }
 
 .exam-header {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
-  background-color: #001B60;
+  padding: 1px 20px;
+  background-color: rgba(0, 27, 96, 0.8); /* Semi-transparent to show background image */
   color: #fff;
   position: relative;
+}
+.exam-header .header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 .exam-header .exam-title {
   font-family: "University", serif;
@@ -13129,120 +13136,133 @@ h3, .h3 {
   color: #fff;
   text-align: center;
   flex-grow: 1;
+  margin-left: 300px;
 }
 .exam-header .exam-logo {
-  position: absolute;
-  right: 40px;
   width: 60px;
   height: 60px;
 }
-
-.time-remaining {
+.exam-header .time-remaining {
   text-align: right;
+  line-height: 60px;
+  margin: 0;
+}
+.exam-header .time-remaining .time-label {
   font-size: 18px;
   font-weight: 700;
-  color: red;
-  margin: 10px 40px 20px 0;
+  color: #fff;
+}
+.exam-header .time-remaining .time-countdown {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff0000;
 }
 
 .exam-content {
-  max-width: 1200px;
-  margin: 0 auto;
+  max-width: 1220px; /* Match viewport width */
+  margin: 10px auto 0; /* Reduced top margin to move content up */
   text-align: center;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start; /* Align content to top */
+  max-height: 848.7px; /* Account for header height */
+  overflow: hidden; /* Prevent scrolling */
 }
 .exam-content .subject-title {
   font-family: "Poppins", sans-serif;
   font-size: 48px;
   font-weight: 700;
-  color: #001B60;
-  margin-bottom: 20px;
+  color: #001b60;
+  margin-bottom: 10px; /* Reduced to move progress bar up */
 }
 .exam-content .progress-bar {
   height: 12px;
   border-radius: 6px;
-  margin-bottom: 30px;
+  margin-bottom: 20px; /* Reduced to move question card up */
+  width: 1100px; /* Match question card width for consistency */
+  margin-left: auto;
+  margin-right: auto;
 }
 .exam-content .question-card {
   background: #fff;
-  padding: 60px;
+  padding: 30px; /* Reduced padding to save vertical space */
   border-radius: 12px;
   text-align: left;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  margin-bottom: 40px;
-  max-width: 1000px;
+  margin-bottom: 0; /* Remove bottom margin to fit viewport */
+  max-width: 1100px; /* Wider for landscape style */
+  width: 100%; /* Ensure full width */
   margin-left: auto;
   margin-right: auto;
+  max-height: 600px; /* Reduced height for landscape, fits viewport */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 600px;
+  overflow-y: auto; /* Allow internal scrolling if needed, but aim to avoid */
 }
 .exam-content .question-card .question-number {
   font-size: 18px;
   font-weight: 500;
-  margin-bottom: 15px;
+  margin-bottom: 10px; /* Reduced to save space */
   color: #666;
 }
 .exam-content .question-card .question-text {
   font-size: 24px;
   font-weight: 600;
-  margin-bottom: 30px;
-  color: #001B60;
+  margin-bottom: 20px; /* Reduced to save space */
+  color: #001b60;
   word-wrap: break-word;
 }
 .exam-content .question-card .choices {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 15px; /* Reduced gap to save vertical space */
   flex-grow: 1;
 }
 .exam-content .question-card .choices .choice {
   background: #f8f9fc;
   border: 2px solid #ddd;
   border-radius: 8px;
-  padding: 15px 20px;
+  padding: 10px 15px; /* Reduced padding */
   display: flex;
   align-items: center;
   justify-content: space-between;
   cursor: pointer;
   transition: all 0.3s ease;
-  font-size: 20px;
+  font-size: 18px; /* Slightly smaller to fit */
 }
 .exam-content .question-card .choices .choice .choice-left {
   width: 10px;
   height: 100%;
   background: transparent;
   border-radius: 4px;
-  margin-right: 15px;
+  margin-right: 10px; /* Reduced margin */
 }
 .exam-content .question-card .choices .choice .choice-text {
   flex: 1;
   text-transform: uppercase;
 }
 .exam-content .question-card .choices .choice .choice-circle {
-  width: 24px;
-  height: 24px;
-  border: 2px solid #001B60;
+  width: 20px; /* Slightly smaller */
+  height: 20px;
+  border: 2px solid #001b60;
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 .exam-content .question-card .choices .choice .choice-circle .circle-filled {
-  width: 12px;
-  height: 12px;
-  background: #001B60;
+  width: 10px;
+  height: 10px;
+  background: #001b60;
   border-radius: 50%;
 }
 .exam-content .question-card .choices .choice.selected {
-  border-color: #001B60;
+  border-color: #001b60;
 }
 .exam-content .question-card .choices .choice.selected .choice-left {
-  background: #001B60;
+  background: #001b60;
 }
 .exam-content .question-card .choices .choice:hover {
   background: #e8f0fe;
@@ -13250,23 +13270,23 @@ h3, .h3 {
 .exam-content .question-card .fill-in-blank-input,
 .exam-content .question-card .essay-input,
 .exam-content .question-card .problem-solving-input {
-  margin-top: 20px;
+  margin-top: 15px; /* Reduced to save space */
   width: 100%;
   font-size: 16px;
 }
 .exam-content .question-card .exam-navigation {
   display: flex;
   justify-content: center;
-  gap: 40px;
+  gap: 30px; /* Slightly reduced */
   max-width: 800px;
-  margin: 20px auto;
+  margin: 10px auto; /* Reduced margin */
 }
 .exam-content .question-card .exam-navigation .nav-button {
-  background: #001B60;
+  background: #001b60;
   color: #fff;
   border: none;
-  padding: 12px 24px;
-  font-size: 16px;
+  padding: 10px 20px; /* Reduced padding */
+  font-size: 14px; /* Slightly smaller */
   border-radius: 25px;
   font-weight: 500;
   transition: 0.3s ease;
@@ -13279,11 +13299,11 @@ h3, .h3 {
   cursor: not-allowed;
 }
 .exam-content .question-card .exam-navigation .nav-button.proceed {
-  margin-top: 20px;
+  margin-top: 10px; /* Reduced */
 }
 
 .modal-button.review {
-  background: #001B60 !important;
+  background: #001b60 !important;
   color: #fff !important;
   border-radius: 25px !important;
   font-family: "Poppins", sans-serif !important;
@@ -13296,8 +13316,8 @@ h3, .h3 {
 }
 .modal-button.cancel {
   background: #fff !important;
-  color: #001B60 !important;
-  border: 2px solid #001B60 !important;
+  color: #001b60 !important;
+  border: 2px solid #001b60 !important;
   border-radius: 25px !important;
   font-family: "Poppins", sans-serif !important;
   font-weight: 500 !important;
@@ -13308,229 +13328,433 @@ h3, .h3 {
   background: #e8f0fe !important;
 }
 
-/* New styles for modal button layout */
 .ant-modal-footer {
   display: flex;
   justify-content: center;
-  gap: 20px; /* Spacing between buttons */
+  gap: 20px;
   padding: 16px;
 }
 
 .review-page {
-  background: url("/images/Background design.svg") no-repeat center center;
-  background-size: cover;
   min-height: 100vh;
+  max-height: 908.7px; /* Match ExamPage viewport */
   display: flex;
   flex-direction: column;
   font-family: "Poppins", sans-serif;
   color: #001b60;
   padding: 0;
   margin: 0;
+  overflow: hidden; /* Prevent page scrolling, match ExamPage */
 }
-.review-page .exam-header {
+
+/* Apply background only for non-final review */
+.review-page:not(.final-review) {
+  background: url("/images/Background design.svg") no-repeat center center;
+  background-size: cover;
+}
+
+/* Final review state: no background */
+.review-page.final-review {
+  background: #f8f9fc; /* Clean, light background for final review */
+}
+
+.exam-header {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
-  background-color: #001b60;
+  padding: 8px 20px;
+  background-color: rgba(0, 27, 96, 0.8);
   color: #fff;
   position: relative;
 }
-.review-page .exam-header .exam-title {
+.exam-header .header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.exam-header .exam-title {
   font-family: "University", serif;
-  font-size: 28px;
+  font-size: 24px;
   font-weight: 600;
   text-transform: uppercase;
   color: #fff;
   text-align: center;
   flex-grow: 1;
+  margin-left: 200px;
 }
-.review-page .exam-header .exam-logo {
-  position: absolute;
-  right: 40px;
-  width: 60px;
-  height: 60px;
+.exam-header .exam-logo {
+  width: 48px;
+  height: 48px;
 }
-.review-page .time-remaining {
+.exam-header .time-remaining {
   text-align: right;
-  font-size: 18px;
-  font-weight: 700;
-  color: red;
-  margin: 10px 40px 20px 0;
+  line-height: 48px;
+  margin: 0;
 }
-.review-page .review-content {
-  max-width: 1200px;
-  margin: 0 auto;
+.exam-header .time-remaining .time-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+.exam-header .time-remaining .time-countdown {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ff0000;
+}
+
+.review-content {
+  max-width: 1100px; /* Match ExamPage question card width */
+  margin: 8px auto;
   text-align: center;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
+  max-height: 852.7px; /* Account for header */
+  overflow: hidden;
+  /* Non-final review table card */
+  /* Final review table card */
 }
-.review-page .review-content .final-review-instruction {
-  margin: 20px 0;
-  font-family: "Poppins", sans-serif;
-  font-size: 18px;
+.review-content .final-review-instruction {
+  margin: 10px 0;
+  font-family: "Poppins>Source Code Pro", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
   color: #001b60;
   text-align: center;
 }
-.review-page .review-content .subject-box {
-  margin-bottom: 20px;
+.review-content .subject-box {
+  margin-bottom: 10px;
 }
-.review-page .review-content .subject-box .subject-title-box {
+.review-content .subject-box .subject-title-box {
   font-family: "Poppins", sans-serif;
-  font-size: 48px;
+  font-size: 36px;
   font-weight: 700;
   color: #001b60;
 }
-.review-page .review-content .subject-box .subject-selector .ant-select-selector {
-  height: 40px;
-  border-radius: 8px;
-  border: 2px solid #001b60;
+.review-content .subject-box .subject-selector .ant-select-selector {
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid #001b60;
   font-family: "Poppins", sans-serif;
-  font-size: 16px;
+  font-size: 13px;
   font-weight: 500;
   color: #001b60;
-  background: #f8f9fc;
-}
-.review-page .review-content .subject-box .subject-selector .ant-select-selector:hover {
-  border-color: #003087;
-}
-.review-page .review-content .subject-box .subject-selector .ant-select-arrow {
-  color: #001b60;
-}
-.review-page .review-content .warning-message {
-  font-size: 16px;
-  color: #e74c3c;
-  margin-bottom: 20px;
-  font-weight: 500;
-}
-.review-page .review-content .warning-message .warning-icon {
-  margin-right: 8px;
-}
-.review-page .review-content .review-table-card {
   background: #fff;
-  padding: 40px;
-  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.review-content .subject-box .subject-selector .ant-select-selector:hover {
+  border-color: #003087;
+  box-shadow: 0 3px 6px rgba(0, 27, 96, 0.15);
+}
+.review-content .subject-box .subject-selector .ant-select-arrow {
+  color: #001b60;
+}
+.review-content .warning-message {
+  font-size: 15px;
+  color: #e74c3c;
+  margin: 8px 0;
+  font-weight: 600;
+  background: rgba(231, 76, 60, 0.08);
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #e74c3c;
+  order: -1; /* Above review-table-card */
+}
+.review-content .warning-message .warning-icon {
+  margin-right: 6px;
+  font-size: 16px;
+}
+.review-content .review-table-card:not(.final-review-card) {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
   text-align: left;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  margin-bottom: 40px;
-  max-width: 1000px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+  max-width: 1100px;
   margin-left: auto;
   margin-right: auto;
+  max-height: 480px;
+  overflow-y: auto;
+  flex-grow: 1;
 }
-.review-page .review-content .review-table-card .review-row {
+.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar {
+  width: 8px;
+}
+.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-track {
+  background: #f8f9fc;
+  border-radius: 4px;
+}
+.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-thumb {
+  background: #001b60;
+  border-radius: 4px;
+}
+.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-thumb:hover {
+  background: #003087;
+}
+.review-content .review-table-card:not(.final-review-card) .review-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 0;
-  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  border-bottom: 1px solid #ececec;
 }
-.review-page .review-content .review-table-card .review-row:last-child {
+.review-content .review-table-card:not(.final-review-card) .review-row:last-child {
   border-bottom: none;
 }
-.review-page .review-content .review-table-card .review-row .review-question {
+.review-content .review-table-card:not(.final-review-card) .review-row .review-question {
   flex: 1;
+  max-width: 900px;
 }
-.review-page .review-content .review-table-card .review-row .review-question .question-number {
-  font-size: 18px;
+.review-content .review-table-card:not(.final-review-card) .review-row .review-question .question-number {
+  font-size: 15px;
   font-weight: 500;
   color: #666;
 }
-.review-page .review-content .review-table-card .review-row .review-question .question-text {
-  font-size: 20px;
+.review-content .review-table-card:not(.final-review-card) .review-row .review-question .question-text {
+  font-size: 17px;
   font-weight: 600;
   color: #001b60;
-  margin: 10px 0;
+  margin: 6px 0;
 }
-.review-page .review-content .review-table-card .review-row .review-question .answer-section {
-  font-size: 16px;
+.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section {
+  font-size: 13px;
   color: #333;
+  line-height: 1.4;
 }
-.review-page .review-content .review-table-card .review-row .review-question .answer-section .answer-text {
+.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section .answer-text {
   font-family: "Open Sans", sans-serif;
-}
-.review-page .review-content .review-table-card .review-row .review-question .answer-section .warning-icon {
-  color: #e74c3c;
   font-weight: 500;
 }
-.review-page .review-content .review-table-card .review-row .edit-button {
+.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section .warning-icon {
+  color: #e74c3c;
+  font-weight: 600;
+  font-size: 15px;
+}
+.review-content .review-table-card:not(.final-review-card) .review-row .edit-button {
   background: #001b60;
   color: #fff;
   border: none;
-  padding: 8px 20px;
-  font-size: 14px;
-  border-radius: 20px;
+  padding: 5px 14px;
+  font-size: 12px;
+  border-radius: 18px;
   font-weight: 500;
   transition: 0.3s ease;
 }
-.review-page .review-content .review-table-card .review-row .edit-button:hover {
+.review-content .review-table-card:not(.final-review-card) .review-row .edit-button:hover {
+  background: #003087;
+  transform: translateY(-1px);
+}
+.review-content .review-table-card.final-review-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+  max-width: 1100px; /* Landscape width */
+  margin-left: auto;
+  margin-right: auto;
+  max-height: 480px; /* Fit within viewport */
+  overflow-y: auto; /* Scrollable for question numbers */
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.review-content .review-table-card.final-review-card::-webkit-scrollbar {
+  width: 8px;
+}
+.review-content .review-table-card.final-review-card::-webkit-scrollbar-track {
+  background: #f8f9fc;
+  border-radius: 4px;
+}
+.review-content .review-table-card.final-review-card::-webkit-scrollbar-thumb {
+  background: #001b60;
+  border-radius: 4px;
+}
+.review-content .review-table-card.final-review-card::-webkit-scrollbar-thumb:hover {
   background: #003087;
 }
-.review-page .review-content .review-navigation {
+.review-content .review-table-card.final-review-card .review-row {
+  width: 100%;
+  padding: 8px 10px; /* Reduced padding for compact list */
+  border-bottom: 1px solid #ececec;
+  /* Hide question text and answer section in final review */
+}
+.review-content .review-table-card.final-review-card .review-row:last-child {
+  border-bottom: none;
+}
+.review-content .review-table-card.final-review-card .review-row .question-number {
+  font-size: 16px; /* Slightly larger for visibility */
+  font-weight: 600;
+  color: #001b60;
+  display: block; /* Full-width number */
+}
+.review-content .review-table-card.final-review-card .review-row .question-text,
+.review-content .review-table-card.final-review-card .review-row .answer-section {
+  display: none;
+}
+.review-content .review-navigation {
   display: flex;
   justify-content: center;
-  gap: 40px;
-  max-width: 800px;
-  margin: 20px auto;
+  gap: 25px;
+  max-width: 600px;
+  margin: 10px auto;
 }
-.review-page .review-content .review-navigation .nav-button {
+.review-content .review-navigation .nav-button {
   background: #001b60;
   color: #fff;
   border: none;
-  padding: 12px 24px;
-  font-size: 16px;
-  border-radius: 25px;
+  padding: 8px 18px;
+  font-size: 13px;
+  border-radius: 22px;
   font-weight: 500;
   transition: 0.3s ease;
 }
-.review-page .review-content .review-navigation .nav-button:hover {
+.review-content .review-navigation .nav-button:hover {
   background: #003087;
+  transform: translateY(-1px);
 }
-.review-page .review-content .review-navigation .nav-button.back {
+.review-content .review-navigation .nav-button.back {
   background: #fff;
   color: #001b60;
-  border: 2px solid #001b60;
+  border: 1px solid #001b60;
 }
-.review-page .review-content .review-navigation .nav-button.back:hover {
+.review-content .review-navigation .nav-button.back:hover {
   background: #e8f0fe;
+  transform: translateY(-1px);
+}
+
+.exam-selection-modal .ant-modal-content {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 10px;
+}
+.exam-selection-modal .subject-card {
+  background: #f0f4f8;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #003087;
+  box-shadow: 0 6px 15px rgba(0, 27, 96, 0.15);
+}
+.exam-selection-modal .modal-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #001b60;
+  margin-bottom: 8px;
+}
+.exam-selection-modal .modal-instruction-text {
+  font-size: 13px;
+  color: #2c3e50;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  margin-bottom: 15px;
+  display: block;
+}
+.exam-selection-modal .subject-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.exam-selection-modal .subject-option {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  height: 45px;
+  border-radius: 6px;
+  background: #003087;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: none;
+}
+.exam-selection-modal .subject-option.selected {
+  background: #001b60;
+}
+.exam-selection-modal .subject-option:hover:not(.ant-btn-disabled) {
+  background: #001b60;
+  transform: translateY(-1px);
+}
+.exam-selection-modal .subject-option.ant-btn-disabled {
+  background: #d3d3d3;
+  color: #7f8c8d;
+  cursor: not-allowed;
+}
+.exam-selection-modal .modal-footer-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.exam-selection-modal .modal-footer-buttons .modal-cancel-button,
+.exam-selection-modal .modal-footer-buttons .modal-confirm-button {
+  background-color: #fff;
+  border: 1px solid #001b60;
+  color: #001b60;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  width: 110px;
+  height: 36px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+.exam-selection-modal .modal-footer-buttons .modal-cancel-button:hover,
+.exam-selection-modal .modal-footer-buttons .modal-confirm-button:hover {
+  background-color: #001b60;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(0, 27, 96, 0.15);
 }
 
 .result-page {
   background: #ffffff;
   min-height: 100vh;
+  max-height: 908.7px; /* Match ExamPage and ReviewPage viewport */
   display: flex;
   flex-direction: column;
   font-family: "Poppins", sans-serif;
   color: #001b60;
   padding: 0;
   margin: 0;
+  overflow: hidden; /* Prevent page scrolling */
 }
-.result-page .exam-header {
+
+.exam-header {
   display: flex;
-  justify-content: center;
+  justify-content: center; /* Center the header content */
   align-items: center;
-  padding: 15px 40px;
+  padding: 12px 20px; /* Reduced padding for clean look */
   background-color: #001b60;
   color: #ffffff;
   position: relative;
 }
-.result-page .exam-header .exam-title {
+.exam-header .header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between logo and title */
+  flex-grow: 1;
+  justify-content: flex-start; /* Align logo and title to the left */
+}
+.exam-header .exam-title {
   font-family: "University", serif;
-  font-size: 28px;
+  font-size: 24px; /* Slightly smaller for balance */
   font-weight: 600;
   text-transform: uppercase;
   color: #ffffff;
-  text-align: center;
-  flex-grow: 1;
+  margin: 0; /* Remove default margins */
 }
-.result-page .exam-header .exam-logo {
-  position: absolute;
-  right: 40px;
-  width: 60px;
-  height: 60px;
+.exam-header .exam-logo {
+  width: 48px; /* Slightly smaller for clean design */
+  height: 48px;
 }
-.result-page .loading-content {
+
+.loading-content {
   flex-grow: 1;
   display: flex;
   flex-direction: column;
@@ -13539,7 +13763,7 @@ h3, .h3 {
   text-align: center;
   background: #001b60;
 }
-.result-page .loading-content .loading-circle {
+.loading-content .loading-circle {
   width: 60px;
   height: 60px;
   border: 6px solid #ffffff;
@@ -13556,70 +13780,93 @@ h3, .h3 {
     transform: rotate(360deg);
   }
 }
-.result-page .result-content {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px;
+
+.result-content {
+  max-width: 1100px; /* Match ExamPage and ReviewPage for consistency */
+  margin: 8px auto; /* Reduced margin to fit viewport */
+  padding: 20px; /* Reduced padding for clean look */
   flex-grow: 1;
+  overflow-y: auto; /* Allow scrolling for content if needed */
+  max-height: 852.7px; /* Account for header height */
+  /* Custom scrollbar for clean design */
 }
-.result-page .result-content .summary-title {
-  font-size: 24px;
+.result-content::-webkit-scrollbar {
+  width: 8px;
+}
+.result-content::-webkit-scrollbar-track {
+  background: #f8f9fc;
+  border-radius: 4px;
+}
+.result-content::-webkit-scrollbar-thumb {
+  background: #001b60;
+  border-radius: 4px;
+}
+.result-content::-webkit-scrollbar-thumb:hover {
+  background: #003087;
+}
+.result-content .summary-title {
+  font-size: 22px; /* Slightly smaller for clean design */
   font-weight: 600;
   color: #001b60;
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 15px; /* Reduced for compactness */
 }
-.result-page .result-content .summary-section {
-  margin-bottom: 30px;
+.result-content .summary-section {
+  margin-bottom: 20px; /* Reduced for clean layout */
 }
-.result-page .result-content .summary-section .summary-table {
-  border: 2px solid #001b60;
-  border-radius: 8px;
+.result-content .summary-section .summary-table {
+  border: 1px solid #001b60; /* Thinner border */
+  border-radius: 6px; /* Smaller radius */
   overflow: hidden;
 }
-.result-page .result-content .summary-section .summary-table .ant-table-thead > tr > th {
+.result-content .summary-section .summary-table .ant-table-thead > tr > th {
   background: #001b60;
   color: #ffffff;
   font-weight: 600;
-  border-bottom: 2px solid #ffffff;
+  border-bottom: 1px solid #ffffff; /* Thinner border */
   text-align: left;
+  padding: 10px; /* Reduced padding */
 }
-.result-page .result-content .summary-section .summary-table .ant-table-tbody > tr > td {
+.result-content .summary-section .summary-table .ant-table-tbody > tr > td {
   border-bottom: 1px solid #e8ecef;
   text-align: left;
+  padding: 10px; /* Reduced padding */
 }
-.result-page .result-content .result-section .result-box {
+.result-content .result-section .result-box {
   background: #ffffff;
-  padding: 20px;
-  border-radius: 8px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 15px; /* Reduced for clean look */
+  border-radius: 6px; /* Smaller radius */
+  margin-bottom: 15px; /* Reduced for compactness */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* Softer shadow */
   border: 1px solid #e8ecef;
 }
-.result-page .result-content .result-section .result-box .box-header {
+.result-content .result-section .result-box .box-header {
   background-color: #001b60;
   color: #ffffff;
-  padding: 10px;
-  margin: -20px -20px 20px -20px;
-  border-radius: 8px 8px 0 0;
-  font-size: 18px;
+  padding: 8px; /* Reduced padding */
+  margin: -15px -15px 15px -15px;
+  border-radius: 6px 6px 0 0;
+  font-size: 16px; /* Smaller for clean design */
   font-weight: 600;
 }
-.result-page .result-content .result-section .result-box .data-table {
+.result-content .result-section .result-box .data-table {
   border: 1px solid #e8ecef;
-  border-radius: 8px;
+  border-radius: 6px;
   overflow: hidden;
 }
-.result-page .result-content .result-section .result-box .data-table .ant-table-thead > tr > th {
+.result-content .result-section .result-box .data-table .ant-table-thead > tr > th {
   background: #f5f6fa;
   font-weight: 600;
-  border-bottom: 2px solid #e8ecef;
+  border-bottom: 1px solid #e8ecef; /* Thinner border */
   text-align: left;
+  padding: 8px; /* Reduced padding */
 }
-.result-page .result-content .result-section .result-box .data-table .ant-table-tbody > tr > td {
+.result-content .result-section .result-box .data-table .ant-table-tbody > tr > td {
   border-bottom: 1px solid #e8ecef;
   text-align: left;
+  padding: 8px; /* Reduced padding */
 }
-.result-page .progress-text {
+
+.progress-text {
   color: #001b60 !important;
 }

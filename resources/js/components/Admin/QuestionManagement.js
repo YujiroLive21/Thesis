@@ -8,7 +8,6 @@ import {
     Typography,
     Modal,
     Select,
-    Radio,
     Input,
     Space,
     Form,
@@ -30,10 +29,15 @@ import {
     faUndo,
 } from "@fortawesome/free-solid-svg-icons";
 import Sidebar from "../Sidebar";
+import mammoth from "mammoth";
+import * as pdfjsLib from "pdfjs-dist/build/pdf";
 import "../../../sass/Admin/questionManagement.scss";
 
+// Set up pdf.js worker
+pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.js`;
+
 const { Header, Sider, Content } = Layout;
-const { Text } = Typography;
+const { Text, Title } = Typography;
 const { Option } = Select;
 const { TextArea } = Input;
 
@@ -47,7 +51,7 @@ const initialQuestions = [
         valid: true,
         correctAnswer: "4",
         choices: ["2", "3", "4", "5"],
-        includeImage: "No",
+        image: null,
         selected: false,
     },
     {
@@ -57,55 +61,140 @@ const initialQuestions = [
         questionText: "The chemical symbol for water is _.",
         valid: true,
         correctAnswer: "H2O",
-        includeImage: "No",
+        image: null,
         selected: false,
     },
 ];
 
-// Simulated parsed questions for successful upload (matches .docx sample)
-const parsedQuestionsSuccess = [
-    {
-        key: "parsed1",
-        subject: "English",
-        type: "Multiple Choice",
-        questionText: "What is big?",
-        valid: true,
-        correctAnswer: "big",
-        choices: ["ball", "small", "big", "dog"],
-        includeImage: "No",
-        selected: false,
-    },
-    {
-        key: "parsed2",
-        subject: "Math",
-        type: "Multiple Choice",
-        questionText: "What is big?",
-        valid: true,
-        correctAnswer: "big",
-        choices: ["ball", "small", "big", "dog"],
-        includeImage: "No",
-        selected: false,
-    },
-];
+// Function to parse document content
+const parseDocumentContent = async (file, fileExtension) => {
+    try {
+        let text = "";
 
-// Simulated parsed questions with errors (matches .docx sample)
-const parsedQuestionsError = [
-    {
-        key: "error1",
-        subject: "History",
-        type: "Multiple Choice",
-        questionText: "Who discovered America?",
-        valid: false,
-        correctAnswer: "ferdinand magellan",
-        choices: [
-            "christopher columbus",
-            "leif eriksson",
-            "ferdinand magellan",
-        ],
-        includeImage: "No",
-        errors: ["Missing one choice (requires 4)"],
-    },
-];
+        // Read file as ArrayBuffer
+        const arrayBuffer = await file.arrayBuffer();
+
+        if (fileExtension === ".docx") {
+            // Parse Word document (.docx only)
+            const result = await mammoth.extractRawText({ arrayBuffer });
+            text = result.value;
+        } else if (fileExtension === ".pdf") {
+            // Parse PDF using pdf.js
+            const pdf = await pdfjsLib.getDocument(arrayBuffer).promise;
+            let pdfText = "";
+            for (let i = 1; i <= pdf.numPages; i++) {
+                const page = await pdf.getPage(i);
+                const textContent = await page.getTextContent();
+                pdfText +=
+                    textContent.items.map((item) => item.str).join(" ") + "\n";
+            }
+            text = pdfText;
+        } else {
+            throw new Error(
+                "Unsupported file format. Only .docx and .pdf are supported."
+            );
+        }
+
+        // Parse text into questions
+        const lines = text
+            .split("\n")
+            .map((line) => line.trim())
+            .filter((line) => line);
+        const questions = [];
+        let currentQuestion = null;
+        let currentChoices = [];
+        let currentSubject = "Unknown";
+
+        for (const line of lines) {
+            if (line.match(/^Subject:\s*(.+)$/)) {
+                currentSubject = line.replace(/^Subject:\s*/, "").trim();
+                if (!["Math", "Science", "English"].includes(currentSubject)) {
+                    currentSubject = "Unknown"; // Fallback if subject is invalid
+                }
+            } else if (line.match(/^Q\d+\./)) {
+                if (currentQuestion) {
+                    questions.push({
+                        key:
+                            Date.now().toString() +
+                            Math.random().toString(36).substr(2, 9),
+                        subject: currentSubject,
+                        type:
+                            currentChoices.length > 0
+                                ? "Multiple Choice"
+                                : "Fill in the Blank",
+                        questionText: currentQuestion,
+                        choices:
+                            currentChoices.length > 0
+                                ? currentChoices
+                                : undefined,
+                        correctAnswer: "",
+                        valid: true,
+                        image: null,
+                        selected: false,
+                    });
+                    currentChoices = [];
+                }
+                currentQuestion = line.replace(/^Q\d+\.\s*/, "").trim();
+            } else if (line.match(/^[A-D]\./)) {
+                currentChoices.push(line.replace(/^[A-D]\.\s*/, "").trim());
+            } else if (line.startsWith("Answer:")) {
+                const answerText = line.replace("Answer:", "").trim();
+                const answerMatch = answerText.match(/^[A-D]\.\s*(.+)$/);
+                if (currentQuestion) {
+                    questions.push({
+                        key:
+                            Date.now().toString() +
+                            Math.random().toString(36).substr(2, 9),
+                        subject: currentSubject,
+                        type:
+                            currentChoices.length > 0
+                                ? "Multiple Choice"
+                                : "Fill in the Blank",
+                        questionText: currentQuestion,
+                        choices:
+                            currentChoices.length > 0
+                                ? currentChoices
+                                : undefined,
+                        correctAnswer: answerMatch
+                            ? answerMatch[1].trim()
+                            : answerText,
+                        valid: true,
+                        image: null,
+                        selected: false,
+                    });
+                    currentQuestion = null;
+                    currentChoices = [];
+                }
+            } else if (line.match(/^Image:\s*(.+)$/)) {
+                // Note: Image is noted but not processed; requires separate upload
+                continue;
+            }
+        }
+
+        if (currentQuestion) {
+            questions.push({
+                key:
+                    Date.now().toString() +
+                    Math.random().toString(36).substr(2, 9),
+                subject: currentSubject,
+                type:
+                    currentChoices.length > 0
+                        ? "Multiple Choice"
+                        : "Fill in the Blank",
+                questionText: currentQuestion,
+                choices: currentChoices.length > 0 ? currentChoices : undefined,
+                correctAnswer: "",
+                valid: true,
+                image: null,
+                selected: false,
+            });
+        }
+
+        return questions;
+    } catch (error) {
+        throw new Error(`Failed to parse file: ${error.message}`);
+    }
+};
 
 const QuestionManagement = () => {
     const [collapsed, setCollapsed] = useState(false);
@@ -116,11 +205,9 @@ const QuestionManagement = () => {
     const [isArchiveModalVisible, setIsArchiveModalVisible] = useState(false);
     const [isArchiveViewModalVisible, setIsArchiveViewModalVisible] =
         useState(false);
-    const [isUploadErrorModalVisible, setIsUploadErrorModalVisible] =
-        useState(false);
+    const [isViewModalVisible, setIsViewModalVisible] = useState(false);
+    const [viewingQuestion, setViewingQuestion] = useState(null);
     const [editingQuestion, setEditingQuestion] = useState(null);
-    const [uploadErrors, setUploadErrors] = useState([]);
-    const [uploadFilename, setUploadFilename] = useState("");
     const [fileList, setFileList] = useState([]);
     const [uploading, setUploading] = useState(false);
     const [form] = Form.useForm();
@@ -129,6 +216,7 @@ const QuestionManagement = () => {
     const [searchText, setSearchText] = useState("");
     const [subjectFilter, setSubjectFilter] = useState("All");
     const [typeFilter, setTypeFilter] = useState("All");
+    const [imageFile, setImageFile] = useState(null);
     const {
         token: { colorBgContainer, borderRadiusLG },
     } = theme.useToken();
@@ -142,6 +230,7 @@ const QuestionManagement = () => {
         setIsAddModalVisible(true);
         setChoices([""]);
         form.resetFields();
+        setImageFile(null);
     };
 
     const showEditModal = (question) => {
@@ -149,6 +238,7 @@ const QuestionManagement = () => {
         setIsEditModalVisible(true);
         setQuestionType(question.type);
         setChoices(question.choices || [""]);
+        setImageFile(question.image);
         form.setFieldsValue({
             ...question,
             correctAnswer:
@@ -166,10 +256,16 @@ const QuestionManagement = () => {
         setIsArchiveViewModalVisible(true);
     };
 
+    const showViewModal = (question) => {
+        setViewingQuestion(question);
+        setIsViewModalVisible(true);
+    };
+
     const handleAddCancel = () => {
         setIsAddModalVisible(false);
         form.resetFields();
         setChoices([""]);
+        setImageFile(null);
     };
 
     const handleEditCancel = () => {
@@ -177,6 +273,7 @@ const QuestionManagement = () => {
         setEditingQuestion(null);
         form.resetFields();
         setChoices([""]);
+        setImageFile(null);
     };
 
     const handleArchiveCancel = () => {
@@ -187,33 +284,9 @@ const QuestionManagement = () => {
         setIsArchiveViewModalVisible(false);
     };
 
-    const handleUploadErrorCancel = () => {
-        setIsUploadErrorModalVisible(false);
-        setUploadErrors([]);
-        setUploadFilename("");
-        setFileList([]);
-        form.resetFields();
-        setChoices([""]);
-    };
-
-    const handleUploadSkipErrors = () => {
-        if (parsedQuestionsSuccess.length > 0) {
-            const newQuestions = parsedQuestionsSuccess.map((q) => ({
-                ...q,
-                key: generateUniqueKey(),
-            }));
-            setQuestions([...questions, ...newQuestions]);
-            message.success(
-                `Successfully added ${newQuestions.length} valid question(s) from ${uploadFilename}!`,
-                3
-            );
-        }
-        setIsUploadErrorModalVisible(false);
-        setUploadErrors([]);
-        setUploadFilename("");
-        setFileList([]);
-        form.resetFields();
-        setChoices([""]);
+    const handleViewCancel = () => {
+        setIsViewModalVisible(false);
+        setViewingQuestion(null);
     };
 
     // Handle form submission
@@ -223,12 +296,14 @@ const QuestionManagement = () => {
             ...values,
             choices: questionType === "Multiple Choice" ? choices : undefined,
             valid: true,
+            image: imageFile,
             selected: false,
         };
         setQuestions([...questions, newQuestion]);
         setIsAddModalVisible(false);
         form.resetFields();
         setChoices([""]);
+        setImageFile(null);
     };
 
     const handleEditConfirm = (values) => {
@@ -241,6 +316,7 @@ const QuestionManagement = () => {
                           questionType === "Multiple Choice"
                               ? choices
                               : undefined,
+                      image: imageFile,
                   }
                 : q
         );
@@ -249,6 +325,7 @@ const QuestionManagement = () => {
         setEditingQuestion(null);
         form.resetFields();
         setChoices([""]);
+        setImageFile(null);
     };
 
     // Handle choices for Multiple Choice
@@ -312,26 +389,34 @@ const QuestionManagement = () => {
         setQuestions([...questions, { ...question, selected: false }]);
     };
 
+    // Handle image upload
+    const handleImageUpload = ({ file }) => {
+        const isImage = file.type.startsWith("image/");
+        if (!isImage) {
+            message.error("Please upload an image file (JPEG, PNG, etc.)");
+            return;
+        }
+        setImageFile(file);
+    };
+
     // Handle upload
-    const handleUpload = ({ file, fileList }) => {
+    const handleUpload = async ({ file, fileList }) => {
         // Validate file type
-        const allowedTypes = [".doc", ".docx", ".pdf"];
+        const allowedTypes = [".docx", ".pdf"];
         const fileExtension = file.name
             .slice(file.name.lastIndexOf("."))
             .toLowerCase();
         if (!allowedTypes.includes(fileExtension)) {
-            message.error("Please upload a .doc, .docx, or .pdf file.", 3);
+            message.error("Please upload a .docx or .pdf file.", 3);
             setFileList([]);
             return;
         }
 
         setUploading(true);
         setFileList(fileList);
-        setUploadFilename(file.name || "uploaded_file.docx");
 
-        // Simulate parsing with a delay
-        setTimeout(() => {
-            // Check for empty file (simulated)
+        try {
+            // Check for empty file
             if (!file.size) {
                 message.error("Uploaded file is empty.", 3);
                 setFileList([]);
@@ -339,77 +424,31 @@ const QuestionManagement = () => {
                 return;
             }
 
-            const isSuccess = Math.random() > 0.5; // 50% success rate for demo
-            if (isSuccess && parsedQuestionsSuccess.length > 0) {
-                const newQuestions = parsedQuestionsSuccess.map((q) => ({
-                    ...q,
-                    key: generateUniqueKey(),
-                }));
-                setQuestions([...questions, ...newQuestions]);
-                message.success(
-                    `Successfully uploaded ${newQuestions.length} question(s) from ${file.name}!`,
-                    3
-                );
-                setFileList([]);
-            } else {
-                const errorQuestions = parsedQuestionsError.map((q) => ({
-                    ...q,
-                    key: generateUniqueKey(),
-                }));
-                setUploadErrors(errorQuestions);
-                setIsUploadErrorModalVisible(true);
-                if (errorQuestions.length > 0) {
-                    setQuestionType(errorQuestions[0].type);
-                    setChoices(errorQuestions[0].choices || [""]);
-                    form.setFieldsValue({
-                        ...errorQuestions[0],
-                        correctAnswer:
-                            errorQuestions[0].correctAnswer === "N/A"
-                                ? undefined
-                                : errorQuestions[0].correctAnswer,
-                    });
-                }
-                message.error(
-                    `Upload failed due to errors in ${file.name}. Please correct the issues.`,
-                    3
-                );
-            }
-            setUploading(false);
-        }, 1000);
-    };
+            // Parse the file content
+            const parsedQuestions = await parseDocumentContent(
+                file,
+                fileExtension
+            );
 
-    // Handle upload error correction
-    const handleUploadErrorConfirm = (values) => {
-        const correctedQuestion = {
-            key: generateUniqueKey(),
-            ...values,
-            choices: questionType === "Multiple Choice" ? choices : undefined,
-            valid: true,
-            selected: false,
-        };
-        setQuestions([...questions, correctedQuestion]);
-        const remainingErrors = uploadErrors.filter(
-            (e) => e.key !== form.getFieldValue("key")
-        );
-        setUploadErrors(remainingErrors);
-        form.resetFields();
-        setChoices([""]);
-        if (remainingErrors.length === 0) {
-            setIsUploadErrorModalVisible(false);
-            setUploadFilename("");
+            if (parsedQuestions.length === 0) {
+                message.error("No valid questions found in the file.", 3);
+                setFileList([]);
+                setUploading(false);
+                return;
+            }
+
+            // Add parsed questions to state
+            setQuestions([...questions, ...parsedQuestions]);
+            message.success(
+                `Successfully uploaded ${parsedQuestions.length} question(s) from ${file.name}!`,
+                3
+            );
             setFileList([]);
-            message.success("All errors corrected and questions added!", 3);
-        } else {
-            const nextError = remainingErrors[0];
-            setQuestionType(nextError.type);
-            setChoices(nextError.choices || [""]);
-            form.setFieldsValue({
-                ...nextError,
-                correctAnswer:
-                    nextError.correctAnswer === "N/A"
-                        ? undefined
-                        : nextError.correctAnswer,
-            });
+            setUploading(false);
+        } catch (error) {
+            message.error(error.message, 3);
+            setFileList([]);
+            setUploading(false);
         }
     };
 
@@ -451,7 +490,7 @@ const QuestionManagement = () => {
                     <Button
                         type="link"
                         icon={<FontAwesomeIcon icon={faEye} />}
-                        onClick={() => alert(`View ${record.questionText}`)}
+                        onClick={() => showViewModal(record)}
                     />
                     <Button
                         type="link"
@@ -475,15 +514,15 @@ const QuestionManagement = () => {
             key: "questionText",
         },
         {
-            title: "Valid",
-            dataIndex: "valid",
-            key: "valid",
-            render: (valid) => <Text>{valid ? "Yes" : "No"}</Text>,
-        },
-        {
             title: "Correct Answer",
             dataIndex: "correctAnswer",
             key: "correctAnswer",
+        },
+        {
+            title: "Image",
+            dataIndex: "image",
+            key: "image",
+            render: (image) => (image ? "Yes" : "No"),
         },
     ];
 
@@ -508,26 +547,21 @@ const QuestionManagement = () => {
             key: "questionText",
         },
         {
-            title: "Valid",
-            dataIndex: "valid",
-            key: "valid",
-            render: (valid) => <Text>{valid ? "Yes" : "No"}</Text>,
-        },
-        {
             title: "Correct Answer",
             dataIndex: "correctAnswer",
             key: "correctAnswer",
         },
+        {
+            title: "Image",
+            dataIndex: "image",
+            key: "image",
+            render: (image) => (image ? "Yes" : "No"),
+        },
     ];
 
-    // Common form for Add/Edit/Upload Error
+    // Common form for Add/Edit
     const renderQuestionForm = (onFinish, title) => (
         <Form form={form} layout="vertical" onFinish={onFinish}>
-            {title === "Upload Error" && (
-                <Form.Item name="key" hidden>
-                    <Input />
-                </Form.Item>
-            )}
             <Form.Item
                 name="subject"
                 label="Subject"
@@ -537,7 +571,6 @@ const QuestionManagement = () => {
                     <Option value="Math">Math</Option>
                     <Option value="Science">Science</Option>
                     <Option value="English">English</Option>
-                    <Option value="History">History</Option>
                 </Select>
             </Form.Item>
             <Form.Item
@@ -564,26 +597,16 @@ const QuestionManagement = () => {
                     <Option value="Essay">Essay</Option>
                 </Select>
             </Form.Item>
-            <Form.Item
-                name="includeImage"
-                label="Include Image"
-                rules={[{ required: true, message: "Please select an option" }]}
-            >
-                <Radio.Group>
-                    <Radio value="Yes">Yes</Radio>
-                    <Radio value="No">No</Radio>
-                </Radio.Group>
+            <Form.Item name="image" label="Image (Optional)">
+                <Upload
+                    accept="image/*"
+                    beforeUpload={() => false}
+                    fileList={imageFile ? [imageFile] : []}
+                    onChange={handleImageUpload}
+                >
+                    <Button icon={<UploadOutlined />}>Upload Image</Button>
+                </Upload>
             </Form.Item>
-            {form.getFieldValue("includeImage") === "Yes" && (
-                <Form.Item>
-                    <Button
-                        type="dashed"
-                        onClick={() => alert("Upload image (placeholder)")}
-                    >
-                        Attach Image
-                    </Button>
-                </Form.Item>
-            )}
             {questionType === "Multiple Choice" && (
                 <>
                     <Form.Item
@@ -767,18 +790,11 @@ const QuestionManagement = () => {
                         onClick={
                             title === "Add New Question"
                                 ? handleAddCancel
-                                : title === "Edit Question"
-                                ? handleEditCancel
-                                : handleUploadErrorCancel
+                                : handleEditCancel
                         }
                     >
                         Back
                     </Button>
-                    {title === "Upload Error" && (
-                        <Button onClick={handleUploadSkipErrors}>
-                            Skip Errors and Add Valid Questions
-                        </Button>
-                    )}
                 </Space>
             </Form.Item>
         </Form>
@@ -841,7 +857,6 @@ const QuestionManagement = () => {
                                     <Option value="Math">Math</Option>
                                     <Option value="Science">Science</Option>
                                     <Option value="English">English</Option>
-                                    <Option value="History">History</Option>
                                 </Select>
                                 <Select
                                     value={typeFilter}
@@ -873,7 +888,7 @@ const QuestionManagement = () => {
                             </Space>
                             <Space>
                                 <Upload
-                                    accept=".doc,.docx,.pdf"
+                                    accept=".docx,.pdf"
                                     beforeUpload={() => false}
                                     fileList={fileList}
                                     onChange={handleUpload}
@@ -969,53 +984,130 @@ const QuestionManagement = () => {
                             />
                         </Modal>
                         <Modal
-                            title={`Upload Error - Correct Parsed Questions from ${uploadFilename}`}
-                            open={isUploadErrorModalVisible}
-                            onCancel={handleUploadErrorCancel}
+                            title="View Question"
+                            open={isViewModalVisible}
+                            onCancel={handleViewCancel}
                             footer={null}
+                            closeIcon={<Button type="text">X</Button>}
                             width={600}
                         >
-                            {uploadErrors.length > 0 ? (
-                                <>
-                                    <p>
-                                        Correcting question{" "}
-                                        {uploadErrors.findIndex(
-                                            (e) =>
-                                                e.key ===
-                                                form.getFieldValue("key")
-                                        ) + 1}{" "}
-                                        of {uploadErrors.length}.{" "}
-                                        {parsedQuestionsSuccess.length > 0 && (
-                                            <span>
-                                                {parsedQuestionsSuccess.length}{" "}
-                                                valid question(s) can be added
-                                                after correcting errors.
-                                            </span>
-                                        )}
-                                    </p>
-                                    <ul>
-                                        {uploadErrors
-                                            .find(
-                                                (e) =>
-                                                    e.key ===
-                                                    form.getFieldValue("key")
-                                            )
-                                            ?.errors.map((error, index) => (
-                                                <li
-                                                    key={index}
-                                                    style={{ color: "red" }}
-                                                >
-                                                    {error}
-                                                </li>
-                                            ))}
-                                    </ul>
-                                    {renderQuestionForm(
-                                        handleUploadErrorConfirm,
-                                        "Upload Error"
+                            {viewingQuestion && (
+                                <div style={{ padding: "16px 0" }}>
+                                    <Title
+                                        level={5}
+                                        style={{ marginBottom: 16 }}
+                                    >
+                                        Subject: {viewingQuestion.subject}
+                                    </Title>
+                                    <Text
+                                        strong
+                                        style={{
+                                            display: "block",
+                                            marginBottom: 8,
+                                        }}
+                                    >
+                                        Type: {viewingQuestion.type}
+                                    </Text>
+                                    <Text
+                                        strong
+                                        style={{
+                                            display: "block",
+                                            marginBottom: 8,
+                                        }}
+                                    >
+                                        Question: {viewingQuestion.questionText}
+                                    </Text>
+                                    {viewingQuestion.choices && (
+                                        <div style={{ marginBottom: 16 }}>
+                                            <Text
+                                                strong
+                                                style={{
+                                                    display: "block",
+                                                    marginBottom: 8,
+                                                }}
+                                            >
+                                                Choices:
+                                            </Text>
+                                            <ul
+                                                style={{
+                                                    listStyleType: "none",
+                                                    padding: 0,
+                                                    border: "1px solid #e8e8e8",
+                                                    borderRadius: 4,
+                                                    background: "#fafafa",
+                                                }}
+                                            >
+                                                {viewingQuestion.choices.map(
+                                                    (choice, index) => (
+                                                        <li
+                                                            key={index}
+                                                            style={{
+                                                                padding:
+                                                                    "8px 16px",
+                                                                borderBottom:
+                                                                    index <
+                                                                    viewingQuestion
+                                                                        .choices
+                                                                        .length -
+                                                                        1
+                                                                        ? "1px solid #e8e8e8"
+                                                                        : "none",
+                                                                background:
+                                                                    choice ===
+                                                                    viewingQuestion.correctAnswer
+                                                                        ? "#e6f7e6"
+                                                                        : "transparent",
+                                                                color:
+                                                                    choice ===
+                                                                    viewingQuestion.correctAnswer
+                                                                        ? "#389e0d"
+                                                                        : "inherit",
+                                                                fontWeight:
+                                                                    choice ===
+                                                                    viewingQuestion.correctAnswer
+                                                                        ? "bold"
+                                                                        : "normal",
+                                                            }}
+                                                        >
+                                                            {String.fromCharCode(
+                                                                65 + index
+                                                            )}
+                                                            . {choice}
+                                                            {choice ===
+                                                                viewingQuestion.correctAnswer && (
+                                                                <span
+                                                                    style={{
+                                                                        marginLeft: 8,
+                                                                    }}
+                                                                >
+                                                                    (Correct)
+                                                                </span>
+                                                            )}
+                                                        </li>
+                                                    )
+                                                )}
+                                            </ul>
+                                        </div>
                                     )}
-                                </>
-                            ) : (
-                                <p>No errors to correct.</p>
+                                    <Text
+                                        strong
+                                        style={{
+                                            display: "block",
+                                            marginBottom: 8,
+                                        }}
+                                    >
+                                        Correct Answer:{" "}
+                                        {viewingQuestion.correctAnswer}
+                                    </Text>
+                                    {viewingQuestion.image && (
+                                        <Text
+                                            strong
+                                            style={{ display: "block" }}
+                                        >
+                                            Image: {viewingQuestion.image.name}
+                                        </Text>
+                                    )}
+                                </div>
                             )}
                         </Modal>
                     </Card>
