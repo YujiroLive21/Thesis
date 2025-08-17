@@ -21,8 +21,6 @@ class AppServiceProvider extends ServiceProvider
      *
      * @return void
      */
-    public function boot()
-    {
-        //
-    }
+    // In app/Providers/AppServiceProvider.php, in the boot method
+    public function boot() {}
 }

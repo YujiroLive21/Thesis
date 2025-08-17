@@ -20,5 +20,8 @@ class DatabaseSeeder extends Seeder
                 'email_verified_at' => now(),
             ]
         );
+
+        // Call QuestionSeeder
+        $this->call(QuestionSeeder::class);
     }
 }

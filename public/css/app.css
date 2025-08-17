@@ -12198,12 +12198,10 @@ h3, .h3 {
   gap: 8px;
 }
 
-.upload-error-list {
-  margin-bottom: 16px;
-}
-
-.upload-error-list li {
-  color: #ff4d4f;
+.view-modal img {
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  padding: 4px;
 }
 
 .ant-layout {
