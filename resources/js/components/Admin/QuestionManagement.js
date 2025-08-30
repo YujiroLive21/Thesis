@@ -20,13 +20,14 @@ import {
     MenuUnfoldOutlined,
     SearchOutlined,
     UploadOutlined,
+    DownloadOutlined,
 } from "@ant-design/icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-    faEye,
     faTrash,
     faEdit,
     faUndo,
+    faList,
 } from "@fortawesome/free-solid-svg-icons";
 import Sidebar from "../Sidebar";
 import mammoth from "mammoth";
@@ -205,8 +206,9 @@ const QuestionManagement = () => {
     const [isArchiveModalVisible, setIsArchiveModalVisible] = useState(false);
     const [isArchiveViewModalVisible, setIsArchiveViewModalVisible] =
         useState(false);
-    const [isViewModalVisible, setIsViewModalVisible] = useState(false);
-    const [viewingQuestion, setViewingQuestion] = useState(null);
+    const [isUploadModalVisible, setIsUploadModalVisible] = useState(false);
+    const [isCategoryModalVisible, setIsCategoryModalVisible] = useState(false);
+    const [selectedSubject, setSelectedSubject] = useState(null);
     const [editingQuestion, setEditingQuestion] = useState(null);
     const [fileList, setFileList] = useState([]);
     const [uploading, setUploading] = useState(false);
@@ -217,6 +219,7 @@ const QuestionManagement = () => {
     const [subjectFilter, setSubjectFilter] = useState("All");
     const [typeFilter, setTypeFilter] = useState("All");
     const [imageFile, setImageFile] = useState(null);
+    const [isAddingToCategory, setIsAddingToCategory] = useState(false);
     const {
         token: { colorBgContainer, borderRadiusLG },
     } = theme.useToken();
@@ -227,9 +230,19 @@ const QuestionManagement = () => {
 
     // Handle modal visibility
     const showAddModal = () => {
+        setIsAddingToCategory(false);
         setIsAddModalVisible(true);
         setChoices([""]);
         form.resetFields();
+        setImageFile(null);
+    };
+
+    const showAddModalForCategory = (subject) => {
+        setIsAddingToCategory(true);
+        setIsAddModalVisible(true);
+        setChoices([""]);
+        form.resetFields();
+        form.setFieldsValue({ subject });
         setImageFile(null);
     };
 
@@ -256,9 +269,14 @@ const QuestionManagement = () => {
         setIsArchiveViewModalVisible(true);
     };
 
-    const showViewModal = (question) => {
-        setViewingQuestion(question);
-        setIsViewModalVisible(true);
+    const showUploadModal = () => {
+        setIsUploadModalVisible(true);
+        setFileList([]);
+    };
+
+    const showCategoryModal = (subject) => {
+        setSelectedSubject(subject);
+        setIsCategoryModalVisible(true);
     };
 
     const handleAddCancel = () => {
@@ -266,6 +284,7 @@ const QuestionManagement = () => {
         form.resetFields();
         setChoices([""]);
         setImageFile(null);
+        setIsAddingToCategory(false);
     };
 
     const handleEditCancel = () => {
@@ -284,9 +303,15 @@ const QuestionManagement = () => {
         setIsArchiveViewModalVisible(false);
     };
 
-    const handleViewCancel = () => {
-        setIsViewModalVisible(false);
-        setViewingQuestion(null);
+    const handleUploadCancel = () => {
+        setIsUploadModalVisible(false);
+        setFileList([]);
+        setUploading(false);
+    };
+
+    const handleCategoryCancel = () => {
+        setIsCategoryModalVisible(false);
+        setSelectedSubject(null);
     };
 
     // Handle form submission
@@ -304,6 +329,7 @@ const QuestionManagement = () => {
         form.resetFields();
         setChoices([""]);
         setImageFile(null);
+        setIsAddingToCategory(false);
     };
 
     const handleEditConfirm = (values) => {
@@ -399,6 +425,16 @@ const QuestionManagement = () => {
         setImageFile(file);
     };
 
+    // Handle download template
+    const handleDownloadTemplate = () => {
+        const link = document.createElement("a");
+        link.href = "/question_template.docx";
+        link.download = "question_template.docx";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    };
+
     // Handle upload
     const handleUpload = async ({ file, fileList }) => {
         // Validate file type
@@ -445,6 +481,7 @@ const QuestionManagement = () => {
             );
             setFileList([]);
             setUploading(false);
+            setIsUploadModalVisible(false);
         } catch (error) {
             message.error(error.message, 3);
             setFileList([]);
@@ -489,8 +526,8 @@ const QuestionManagement = () => {
                 <Space>
                     <Button
                         type="link"
-                        icon={<FontAwesomeIcon icon={faEye} />}
-                        onClick={() => showViewModal(record)}
+                        icon={<FontAwesomeIcon icon={faList} />}
+                        onClick={() => showCategoryModal(record.subject)}
                     />
                     <Button
                         type="link"
@@ -507,6 +544,45 @@ const QuestionManagement = () => {
             width: 120,
         },
         { title: "Subject", dataIndex: "subject", key: "subject" },
+        { title: "Type", dataIndex: "type", key: "type" },
+        {
+            title: "Question Text",
+            dataIndex: "questionText",
+            key: "questionText",
+        },
+        {
+            title: "Correct Answer",
+            dataIndex: "correctAnswer",
+            key: "correctAnswer",
+        },
+        {
+            title: "Image",
+            dataIndex: "image",
+            key: "image",
+            render: (image) => (image ? "Yes" : "No"),
+        },
+    ];
+
+    const categoryColumns = [
+        {
+            title: "Actions",
+            key: "actions",
+            render: (_, record) => (
+                <Space>
+                    <Button
+                        type="link"
+                        icon={<FontAwesomeIcon icon={faTrash} />}
+                        onClick={() => handleArchive(record)}
+                    />
+                    <Button
+                        type="link"
+                        icon={<FontAwesomeIcon icon={faEdit} />}
+                        onClick={() => showEditModal(record)}
+                    />
+                </Space>
+            ),
+            width: 100,
+        },
         { title: "Type", dataIndex: "type", key: "type" },
         {
             title: "Question Text",
@@ -567,7 +643,10 @@ const QuestionManagement = () => {
                 label="Subject"
                 rules={[{ required: true, message: "Please select a subject" }]}
             >
-                <Select placeholder="Select subject">
+                <Select
+                    placeholder="Select subject"
+                    disabled={isAddingToCategory}
+                >
                     <Option value="Math">Math</Option>
                     <Option value="Science">Science</Option>
                     <Option value="English">English</Option>
@@ -887,22 +966,14 @@ const QuestionManagement = () => {
                                 )}
                             </Space>
                             <Space>
-                                <Upload
-                                    accept=".docx,.pdf"
-                                    beforeUpload={() => false}
-                                    fileList={fileList}
-                                    onChange={handleUpload}
-                                    disabled={uploading}
+                                <Button
+                                    type="primary"
+                                    icon={<UploadOutlined />}
+                                    onClick={showUploadModal}
+                                    className="upload-button"
                                 >
-                                    <Button
-                                        type="primary"
-                                        icon={<UploadOutlined />}
-                                        className="upload-button"
-                                        loading={uploading}
-                                    >
-                                        {uploading ? "Uploading..." : "Upload"}
-                                    </Button>
-                                </Upload>
+                                    Upload
+                                </Button>
                                 <Button
                                     type="primary"
                                     onClick={showAddModal}
@@ -984,131 +1055,94 @@ const QuestionManagement = () => {
                             />
                         </Modal>
                         <Modal
-                            title="View Question"
-                            open={isViewModalVisible}
-                            onCancel={handleViewCancel}
-                            footer={null}
-                            closeIcon={<Button type="text">X</Button>}
-                            width={600}
+                            title="Upload Questions"
+                            open={isUploadModalVisible}
+                            onCancel={handleUploadCancel}
+                            footer={[
+                                <Button
+                                    key="close"
+                                    onClick={handleUploadCancel}
+                                >
+                                    Close
+                                </Button>,
+                            ]}
+                            width={800}
+                            className="upload-modal"
                         >
-                            {viewingQuestion && (
-                                <div style={{ padding: "16px 0" }}>
-                                    <Title
-                                        level={5}
-                                        style={{ marginBottom: 16 }}
-                                    >
-                                        Subject: {viewingQuestion.subject}
-                                    </Title>
-                                    <Text
-                                        strong
-                                        style={{
-                                            display: "block",
-                                            marginBottom: 8,
-                                        }}
-                                    >
-                                        Type: {viewingQuestion.type}
-                                    </Text>
-                                    <Text
-                                        strong
-                                        style={{
-                                            display: "block",
-                                            marginBottom: 8,
-                                        }}
-                                    >
-                                        Question: {viewingQuestion.questionText}
-                                    </Text>
-                                    {viewingQuestion.choices && (
-                                        <div style={{ marginBottom: 16 }}>
-                                            <Text
-                                                strong
-                                                style={{
-                                                    display: "block",
-                                                    marginBottom: 8,
-                                                }}
-                                            >
-                                                Choices:
-                                            </Text>
-                                            <ul
-                                                style={{
-                                                    listStyleType: "none",
-                                                    padding: 0,
-                                                    border: "1px solid #e8e8e8",
-                                                    borderRadius: 4,
-                                                    background: "#fafafa",
-                                                }}
-                                            >
-                                                {viewingQuestion.choices.map(
-                                                    (choice, index) => (
-                                                        <li
-                                                            key={index}
-                                                            style={{
-                                                                padding:
-                                                                    "8px 16px",
-                                                                borderBottom:
-                                                                    index <
-                                                                    viewingQuestion
-                                                                        .choices
-                                                                        .length -
-                                                                        1
-                                                                        ? "1px solid #e8e8e8"
-                                                                        : "none",
-                                                                background:
-                                                                    choice ===
-                                                                    viewingQuestion.correctAnswer
-                                                                        ? "#e6f7e6"
-                                                                        : "transparent",
-                                                                color:
-                                                                    choice ===
-                                                                    viewingQuestion.correctAnswer
-                                                                        ? "#389e0d"
-                                                                        : "inherit",
-                                                                fontWeight:
-                                                                    choice ===
-                                                                    viewingQuestion.correctAnswer
-                                                                        ? "bold"
-                                                                        : "normal",
-                                                            }}
-                                                        >
-                                                            {String.fromCharCode(
-                                                                65 + index
-                                                            )}
-                                                            . {choice}
-                                                            {choice ===
-                                                                viewingQuestion.correctAnswer && (
-                                                                <span
-                                                                    style={{
-                                                                        marginLeft: 8,
-                                                                    }}
-                                                                >
-                                                                    (Correct)
-                                                                </span>
-                                                            )}
-                                                        </li>
-                                                    )
-                                                )}
-                                            </ul>
-                                        </div>
-                                    )}
-                                    <Text
-                                        strong
-                                        style={{
-                                            display: "block",
-                                            marginBottom: 8,
-                                        }}
-                                    >
-                                        Correct Answer:{" "}
-                                        {viewingQuestion.correctAnswer}
-                                    </Text>
-                                    {viewingQuestion.image && (
-                                        <Text
-                                            strong
-                                            style={{ display: "block" }}
-                                        >
-                                            Image: {viewingQuestion.image.name}
-                                        </Text>
-                                    )}
-                                </div>
-                            )}
+                            <div className="upload-instructions">
+                                <Title level={5}>Instructions</Title>
+                                <Text>
+                                    Upload a file containing questions in the
+                                    specified format. Supported formats:
+                                </Text>
+                                <ul className="supported-formats">
+                                    <li>.docx (Microsoft Word)</li>
+                                    <li>.pdf (Portable Document Format)</li>
+                                </ul>
+                                <Text>
+                                    Please ensure the file follows the provided
+                                    template structure. Download the template
+                                    below:
+                                </Text>
+                                <Button
+                                    type="primary"
+                                    onClick={handleDownloadTemplate}
+                                    style={{ marginTop: 8, marginBottom: 16 }}
+                                    className="download-template-button"
+                                >
+                                    DOWNLOAD QUESTION TEMPLATE
+                                </Button>
+                                <Upload.Dragger
+                                    accept=".docx,.pdf"
+                                    beforeUpload={() => false}
+                                    fileList={fileList}
+                                    onChange={handleUpload}
+                                    disabled={uploading}
+                                    className="upload-dragger"
+                                    style={{
+                                        width: "100%",
+                                        maxWidth: "700px",
+                                        margin: "0 auto",
+                                    }}
+                                >
+                                    <p className="ant-upload-drag-icon">
+                                        <UploadOutlined />
+                                    </p>
+                                    <p className="ant-upload-text">
+                                        Click or drag file to this area to
+                                        upload
+                                    </p>
+                                    <p className="ant-upload-hint">
+                                        Support for .docx and .pdf files only.
+                                    </p>
+                                </Upload.Dragger>
+                            </div>
+                        </Modal>
+                        <Modal
+                            title={`Questions for ${selectedSubject}`}
+                            open={isCategoryModalVisible}
+                            onCancel={handleCategoryCancel}
+                            footer={null}
+                            width={800}
+                        >
+                            <Space style={{ marginBottom: 16 }}>
+                                <Button
+                                    type="primary"
+                                    onClick={() =>
+                                        showAddModalForCategory(selectedSubject)
+                                    }
+                                >
+                                    Add Question to {selectedSubject}
+                                </Button>
+                            </Space>
+                            <Table
+                                columns={categoryColumns}
+                                dataSource={questions.filter(
+                                    (q) => q.subject === selectedSubject
+                                )}
+                                pagination={{ pageSize: 10 }}
+                                size="small"
+                            />
                         </Modal>
                     </Card>
                 </Content>

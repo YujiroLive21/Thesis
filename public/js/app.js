@@ -4714,24 +4714,6 @@ var CalendarOutlined = { "icon": { "tag": "svg", "attrs": { "viewBox": "64 64 89
 
 /***/ }),
 
-/***/ "./node_modules/@ant-design/icons-svg/es/asn/CameraOutlined.js":
-/*!*********************************************************************!*\
-  !*** ./node_modules/@ant-design/icons-svg/es/asn/CameraOutlined.js ***!
-  \*********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-// This icon file is generated automatically.
-var CameraOutlined = { "icon": { "tag": "svg", "attrs": { "viewBox": "64 64 896 896", "focusable": "false" }, "children": [{ "tag": "path", "attrs": { "d": "M864 248H728l-32.4-90.8a32.07 32.07 0 00-30.2-21.2H358.6c-13.5 0-25.6 8.5-30.1 21.2L296 248H160c-44.2 0-80 35.8-80 80v456c0 44.2 35.8 80 80 80h704c44.2 0 80-35.8 80-80V328c0-44.2-35.8-80-80-80zm8 536c0 4.4-3.6 8-8 8H160c-4.4 0-8-3.6-8-8V328c0-4.4 3.6-8 8-8h186.7l17.1-47.8 22.9-64.2h250.5l22.9 64.2 17.1 47.8H864c4.4 0 8 3.6 8 8v456zM512 384c-88.4 0-160 71.6-160 160s71.6 160 160 160 160-71.6 160-160-71.6-160-160-160zm0 256c-53 0-96-43-96-96s43-96 96-96 96 43 96 96-43 96-96 96z" } }] }, "name": "camera", "theme": "outlined" };
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (CameraOutlined);
-
-
-/***/ }),
-
 /***/ "./node_modules/@ant-design/icons-svg/es/asn/CaretDownFilled.js":
 /*!**********************************************************************!*\
   !*** ./node_modules/@ant-design/icons-svg/es/asn/CaretDownFilled.js ***!
@@ -5934,44 +5916,6 @@ var CalendarOutlined = function CalendarOutlined(props, ref) {
 var RefIcon = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1__.forwardRef(CalendarOutlined);
 if (true) {
   RefIcon.displayName = 'CalendarOutlined';
-}
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (RefIcon);
-
-/***/ }),
-
-/***/ "./node_modules/@ant-design/icons/es/icons/CameraOutlined.js":
-/*!*******************************************************************!*\
-  !*** ./node_modules/@ant-design/icons/es/icons/CameraOutlined.js ***!
-  \*******************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var _babel_runtime_helpers_esm_extends__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/extends */ "./node_modules/@babel/runtime/helpers/esm/extends.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var _ant_design_icons_svg_es_asn_CameraOutlined__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @ant-design/icons-svg/es/asn/CameraOutlined */ "./node_modules/@ant-design/icons-svg/es/asn/CameraOutlined.js");
-/* harmony import */ var _components_AntdIcon__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../components/AntdIcon */ "./node_modules/@ant-design/icons/es/components/AntdIcon.js");
-
-// GENERATE BY ./scripts/generate.ts
-// DON NOT EDIT IT MANUALLY
-
-
-
-
-var CameraOutlined = function CameraOutlined(props, ref) {
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1__.createElement(_components_AntdIcon__WEBPACK_IMPORTED_MODULE_3__["default"], (0,_babel_runtime_helpers_esm_extends__WEBPACK_IMPORTED_MODULE_0__["default"])({}, props, {
-    ref: ref,
-    icon: _ant_design_icons_svg_es_asn_CameraOutlined__WEBPACK_IMPORTED_MODULE_2__["default"]
-  }));
-};
-
-/**![camera](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIGZpbGw9IiNjYWNhY2EiIHZpZXdCb3g9IjY0IDY0IDg5NiA4OTYiIGZvY3VzYWJsZT0iZmFsc2UiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTg2NCAyNDhINzI4bC0zMi40LTkwLjhhMzIuMDcgMzIuMDcgMCAwMC0zMC4yLTIxLjJIMzU4LjZjLTEzLjUgMC0yNS42IDguNS0zMC4xIDIxLjJMMjk2IDI0OEgxNjBjLTQ0LjIgMC04MCAzNS44LTgwIDgwdjQ1NmMwIDQ0LjIgMzUuOCA4MCA4MCA4MGg3MDRjNDQuMiAwIDgwLTM1LjggODAtODBWMzI4YzAtNDQuMi0zNS44LTgwLTgwLTgwem04IDUzNmMwIDQuNC0zLjYgOC04IDhIMTYwYy00LjQgMC04LTMuNi04LThWMzI4YzAtNC40IDMuNi04IDgtOGgxODYuN2wxNy4xLTQ3LjggMjIuOS02NC4yaDI1MC41bDIyLjkgNjQuMiAxNy4xIDQ3LjhIODY0YzQuNCAwIDggMy42IDggOHY0NTZ6TTUxMiAzODRjLTg4LjQgMC0xNjAgNzEuNi0xNjAgMTYwczcxLjYgMTYwIDE2MCAxNjAgMTYwLTcxLjYgMTYwLTE2MC03MS42LTE2MC0xNjAtMTYwem0wIDI1NmMtNTMgMC05Ni00My05Ni05NnM0My05NiA5Ni05NiA5NiA0MyA5NiA5Ni00MyA5Ni05NiA5NnoiIC8+PC9zdmc+) */
-var RefIcon = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1__.forwardRef(CameraOutlined);
-if (true) {
-  RefIcon.displayName = 'CameraOutlined';
 }
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (RefIcon);
 
@@ -33593,631 +33537,6 @@ function getVisibleArea(initArea, scrollerList) {
   });
   return visibleArea;
 }
-
-/***/ }),
-
-/***/ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js":
-/*!**************************************************************!*\
-  !*** ./node_modules/@wojtekmaj/date-utils/dist/esm/index.js ***!
-  \**************************************************************/
-/***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   getCenturyEnd: () => (/* binding */ getCenturyEnd),
-/* harmony export */   getCenturyRange: () => (/* binding */ getCenturyRange),
-/* harmony export */   getCenturyStart: () => (/* binding */ getCenturyStart),
-/* harmony export */   getDate: () => (/* binding */ getDate),
-/* harmony export */   getDayEnd: () => (/* binding */ getDayEnd),
-/* harmony export */   getDayRange: () => (/* binding */ getDayRange),
-/* harmony export */   getDayStart: () => (/* binding */ getDayStart),
-/* harmony export */   getDaysInMonth: () => (/* binding */ getDaysInMonth),
-/* harmony export */   getDecadeEnd: () => (/* binding */ getDecadeEnd),
-/* harmony export */   getDecadeRange: () => (/* binding */ getDecadeRange),
-/* harmony export */   getDecadeStart: () => (/* binding */ getDecadeStart),
-/* harmony export */   getHours: () => (/* binding */ getHours),
-/* harmony export */   getHoursMinutes: () => (/* binding */ getHoursMinutes),
-/* harmony export */   getHoursMinutesSeconds: () => (/* binding */ getHoursMinutesSeconds),
-/* harmony export */   getISOLocalDate: () => (/* binding */ getISOLocalDate),
-/* harmony export */   getISOLocalDateTime: () => (/* binding */ getISOLocalDateTime),
-/* harmony export */   getISOLocalMonth: () => (/* binding */ getISOLocalMonth),
-/* harmony export */   getMilliseconds: () => (/* binding */ getMilliseconds),
-/* harmony export */   getMinutes: () => (/* binding */ getMinutes),
-/* harmony export */   getMonth: () => (/* binding */ getMonth),
-/* harmony export */   getMonthEnd: () => (/* binding */ getMonthEnd),
-/* harmony export */   getMonthHuman: () => (/* binding */ getMonthHuman),
-/* harmony export */   getMonthRange: () => (/* binding */ getMonthRange),
-/* harmony export */   getMonthStart: () => (/* binding */ getMonthStart),
-/* harmony export */   getNextCenturyEnd: () => (/* binding */ getNextCenturyEnd),
-/* harmony export */   getNextCenturyStart: () => (/* binding */ getNextCenturyStart),
-/* harmony export */   getNextDayEnd: () => (/* binding */ getNextDayEnd),
-/* harmony export */   getNextDayStart: () => (/* binding */ getNextDayStart),
-/* harmony export */   getNextDecadeEnd: () => (/* binding */ getNextDecadeEnd),
-/* harmony export */   getNextDecadeStart: () => (/* binding */ getNextDecadeStart),
-/* harmony export */   getNextMonthEnd: () => (/* binding */ getNextMonthEnd),
-/* harmony export */   getNextMonthStart: () => (/* binding */ getNextMonthStart),
-/* harmony export */   getNextYearEnd: () => (/* binding */ getNextYearEnd),
-/* harmony export */   getNextYearStart: () => (/* binding */ getNextYearStart),
-/* harmony export */   getPreviousCenturyEnd: () => (/* binding */ getPreviousCenturyEnd),
-/* harmony export */   getPreviousCenturyStart: () => (/* binding */ getPreviousCenturyStart),
-/* harmony export */   getPreviousDayEnd: () => (/* binding */ getPreviousDayEnd),
-/* harmony export */   getPreviousDayStart: () => (/* binding */ getPreviousDayStart),
-/* harmony export */   getPreviousDecadeEnd: () => (/* binding */ getPreviousDecadeEnd),
-/* harmony export */   getPreviousDecadeStart: () => (/* binding */ getPreviousDecadeStart),
-/* harmony export */   getPreviousMonthEnd: () => (/* binding */ getPreviousMonthEnd),
-/* harmony export */   getPreviousMonthStart: () => (/* binding */ getPreviousMonthStart),
-/* harmony export */   getPreviousYearEnd: () => (/* binding */ getPreviousYearEnd),
-/* harmony export */   getPreviousYearStart: () => (/* binding */ getPreviousYearStart),
-/* harmony export */   getSeconds: () => (/* binding */ getSeconds),
-/* harmony export */   getYear: () => (/* binding */ getYear),
-/* harmony export */   getYearEnd: () => (/* binding */ getYearEnd),
-/* harmony export */   getYearRange: () => (/* binding */ getYearRange),
-/* harmony export */   getYearStart: () => (/* binding */ getYearStart)
-/* harmony export */ });
-/**
- * Utils
- */
-function makeGetEdgeOfNeighbor(getPeriod, getEdgeOfPeriod, defaultOffset) {
-    return function makeGetEdgeOfNeighborInternal(date, offset) {
-        if (offset === void 0) { offset = defaultOffset; }
-        var previousPeriod = getPeriod(date) + offset;
-        return getEdgeOfPeriod(previousPeriod);
-    };
-}
-function makeGetEnd(getBeginOfNextPeriod) {
-    return function makeGetEndInternal(date) {
-        return new Date(getBeginOfNextPeriod(date).getTime() - 1);
-    };
-}
-function makeGetRange(getStart, getEnd) {
-    return function makeGetRangeInternal(date) {
-        return [getStart(date), getEnd(date)];
-    };
-}
-/**
- * Simple getters - getting a property of a given point in time
- */
-/**
- * Gets year from a given date.
- *
- * @param {DateLike} date Date to get year from
- * @returns {number} Year
- */
-function getYear(date) {
-    if (date instanceof Date) {
-        return date.getFullYear();
-    }
-    if (typeof date === 'number') {
-        return date;
-    }
-    var year = parseInt(date, 10);
-    if (typeof date === 'string' && !isNaN(year)) {
-        return year;
-    }
-    throw new Error("Failed to get year from date: ".concat(date, "."));
-}
-/**
- * Gets month from a given date.
- *
- * @param {Date} date Date to get month from
- * @returns {number} Month
- */
-function getMonth(date) {
-    if (date instanceof Date) {
-        return date.getMonth();
-    }
-    throw new Error("Failed to get month from date: ".concat(date, "."));
-}
-/**
- * Gets human-readable month from a given date.
- *
- * @param {Date} date Date to get human-readable month from
- * @returns {number} Human-readable month
- */
-function getMonthHuman(date) {
-    if (date instanceof Date) {
-        return date.getMonth() + 1;
-    }
-    throw new Error("Failed to get human-readable month from date: ".concat(date, "."));
-}
-/**
- * Gets day of the month from a given date.
- *
- * @param {Date} date Date to get day of the month from
- * @returns {number} Day of the month
- */
-function getDate(date) {
-    if (date instanceof Date) {
-        return date.getDate();
-    }
-    throw new Error("Failed to get year from date: ".concat(date, "."));
-}
-/**
- * Gets hours from a given date.
- *
- * @param {Date | string} date Date to get hours from
- * @returns {number} Hours
- */
-function getHours(date) {
-    if (date instanceof Date) {
-        return date.getHours();
-    }
-    if (typeof date === 'string') {
-        var datePieces = date.split(':');
-        if (datePieces.length >= 2) {
-            var hoursString = datePieces[0];
-            if (hoursString) {
-                var hours = parseInt(hoursString, 10);
-                if (!isNaN(hours)) {
-                    return hours;
-                }
-            }
-        }
-    }
-    throw new Error("Failed to get hours from date: ".concat(date, "."));
-}
-/**
- * Gets minutes from a given date.
- *
- * @param {Date | string} date Date to get minutes from
- * @returns {number} Minutes
- */
-function getMinutes(date) {
-    if (date instanceof Date) {
-        return date.getMinutes();
-    }
-    if (typeof date === 'string') {
-        var datePieces = date.split(':');
-        if (datePieces.length >= 2) {
-            var minutesString = datePieces[1] || '0';
-            var minutes = parseInt(minutesString, 10);
-            if (!isNaN(minutes)) {
-                return minutes;
-            }
-        }
-    }
-    throw new Error("Failed to get minutes from date: ".concat(date, "."));
-}
-/**
- * Gets seconds from a given date.
- *
- * @param {Date | string} date Date to get seconds from
- * @returns {number} Seconds
- */
-function getSeconds(date) {
-    if (date instanceof Date) {
-        return date.getSeconds();
-    }
-    if (typeof date === 'string') {
-        var datePieces = date.split(':');
-        if (datePieces.length >= 2) {
-            var secondsWithMillisecondsString = datePieces[2] || '0';
-            var seconds = parseInt(secondsWithMillisecondsString, 10);
-            if (!isNaN(seconds)) {
-                return seconds;
-            }
-        }
-    }
-    throw new Error("Failed to get seconds from date: ".concat(date, "."));
-}
-/**
- * Gets milliseconds from a given date.
- *
- * @param {Date | string} date Date to get milliseconds from
- * @returns {number} Milliseconds
- */
-function getMilliseconds(date) {
-    if (date instanceof Date) {
-        return date.getMilliseconds();
-    }
-    if (typeof date === 'string') {
-        var datePieces = date.split(':');
-        if (datePieces.length >= 2) {
-            var secondsWithMillisecondsString = datePieces[2] || '0';
-            var millisecondsString = secondsWithMillisecondsString.split('.')[1] || '0';
-            var milliseconds = parseInt(millisecondsString, 10);
-            if (!isNaN(milliseconds)) {
-                return milliseconds;
-            }
-        }
-    }
-    throw new Error("Failed to get seconds from date: ".concat(date, "."));
-}
-/**
- * Century
- */
-/**
- * Gets century start date from a given date.
- *
- * @param {DateLike} date Date to get century start from
- * @returns {Date} Century start date
- */
-function getCenturyStart(date) {
-    var year = getYear(date);
-    var centuryStartYear = year + ((-year + 1) % 100);
-    var centuryStartDate = new Date();
-    centuryStartDate.setFullYear(centuryStartYear, 0, 1);
-    centuryStartDate.setHours(0, 0, 0, 0);
-    return centuryStartDate;
-}
-/**
- * Gets previous century start date from a given date.
- *
- * @param {DateLike} date Date to get previous century start from
- * @returns {Date} Previous century start date
- */
-var getPreviousCenturyStart = makeGetEdgeOfNeighbor(getYear, getCenturyStart, -100);
-/**
- * Gets next century start date from a given date.
- *
- * @param {DateLike} date Date to get next century start from
- * @returns {Date} Next century start date
- */
-var getNextCenturyStart = makeGetEdgeOfNeighbor(getYear, getCenturyStart, 100);
-/**
- * Gets century end date from a given date.
- *
- * @param {DateLike} date Date to get century end from
- * @returns {Date} Century end date
- */
-var getCenturyEnd = makeGetEnd(getNextCenturyStart);
-/**
- * Gets previous century end date from a given date.
- *
- * @param {DateLike} date Date to get previous century end from
- * @returns {Date} Previous century end date
- */
-var getPreviousCenturyEnd = makeGetEdgeOfNeighbor(getYear, getCenturyEnd, -100);
-/**
- * Gets next century end date from a given date.
- *
- * @param {DateLike} date Date to get next century end from
- * @returns {Date} Next century end date
- */
-var getNextCenturyEnd = makeGetEdgeOfNeighbor(getYear, getCenturyEnd, 100);
-/**
- * Gets century start and end dates from a given date.
- *
- * @param {DateLike} date Date to get century start and end from
- * @returns {[Date, Date]} Century start and end dates
- */
-var getCenturyRange = makeGetRange(getCenturyStart, getCenturyEnd);
-/**
- * Decade
- */
-/**
- * Gets decade start date from a given date.
- *
- * @param {DateLike} date Date to get decade start from
- * @returns {Date} Decade start date
- */
-function getDecadeStart(date) {
-    var year = getYear(date);
-    var decadeStartYear = year + ((-year + 1) % 10);
-    var decadeStartDate = new Date();
-    decadeStartDate.setFullYear(decadeStartYear, 0, 1);
-    decadeStartDate.setHours(0, 0, 0, 0);
-    return decadeStartDate;
-}
-/**
- * Gets previous decade start date from a given date.
- *
- * @param {DateLike} date Date to get previous decade start from
- * @returns {Date} Previous decade start date
- */
-var getPreviousDecadeStart = makeGetEdgeOfNeighbor(getYear, getDecadeStart, -10);
-/**
- * Gets next decade start date from a given date.
- *
- * @param {DateLike} date Date to get next decade start from
- * @returns {Date} Next decade start date
- */
-var getNextDecadeStart = makeGetEdgeOfNeighbor(getYear, getDecadeStart, 10);
-/**
- * Gets decade end date from a given date.
- *
- * @param {DateLike} date Date to get decade end from
- * @returns {Date} Decade end date
- */
-var getDecadeEnd = makeGetEnd(getNextDecadeStart);
-/**
- * Gets previous decade end date from a given date.
- *
- * @param {DateLike} date Date to get previous decade end from
- * @returns {Date} Previous decade end date
- */
-var getPreviousDecadeEnd = makeGetEdgeOfNeighbor(getYear, getDecadeEnd, -10);
-/**
- * Gets next decade end date from a given date.
- *
- * @param {DateLike} date Date to get next decade end from
- * @returns {Date} Next decade end date
- */
-var getNextDecadeEnd = makeGetEdgeOfNeighbor(getYear, getDecadeEnd, 10);
-/**
- * Gets decade start and end dates from a given date.
- *
- * @param {DateLike} date Date to get decade start and end from
- * @returns {[Date, Date]} Decade start and end dates
- */
-var getDecadeRange = makeGetRange(getDecadeStart, getDecadeEnd);
-/**
- * Year
- */
-/**
- * Gets year start date from a given date.
- *
- * @param {DateLike} date Date to get year start from
- * @returns {Date} Year start date
- */
-function getYearStart(date) {
-    var year = getYear(date);
-    var yearStartDate = new Date();
-    yearStartDate.setFullYear(year, 0, 1);
-    yearStartDate.setHours(0, 0, 0, 0);
-    return yearStartDate;
-}
-/**
- * Gets previous year start date from a given date.
- *
- * @param {DateLike} date Date to get previous year start from
- * @returns {Date} Previous year start date
- */
-var getPreviousYearStart = makeGetEdgeOfNeighbor(getYear, getYearStart, -1);
-/**
- * Gets next year start date from a given date.
- *
- * @param {DateLike} date Date to get next year start from
- * @returns {Date} Next year start date
- */
-var getNextYearStart = makeGetEdgeOfNeighbor(getYear, getYearStart, 1);
-/**
- * Gets year end date from a given date.
- *
- * @param {DateLike} date Date to get year end from
- * @returns {Date} Year end date
- */
-var getYearEnd = makeGetEnd(getNextYearStart);
-/**
- * Gets previous year end date from a given date.
- *
- * @param {DateLike} date Date to get previous year end from
- * @returns {Date} Previous year end date
- */
-var getPreviousYearEnd = makeGetEdgeOfNeighbor(getYear, getYearEnd, -1);
-/**
- * Gets next year end date from a given date.
- *
- * @param {DateLike} date Date to get next year end from
- * @returns {Date} Next year end date
- */
-var getNextYearEnd = makeGetEdgeOfNeighbor(getYear, getYearEnd, 1);
-/**
- * Gets year start and end dates from a given date.
- *
- * @param {DateLike} date Date to get year start and end from
- * @returns {[Date, Date]} Year start and end dates
- */
-var getYearRange = makeGetRange(getYearStart, getYearEnd);
-/**
- * Month
- */
-function makeGetEdgeOfNeighborMonth(getEdgeOfPeriod, defaultOffset) {
-    return function makeGetEdgeOfNeighborMonthInternal(date, offset) {
-        if (offset === void 0) { offset = defaultOffset; }
-        var year = getYear(date);
-        var month = getMonth(date) + offset;
-        var previousPeriod = new Date();
-        previousPeriod.setFullYear(year, month, 1);
-        previousPeriod.setHours(0, 0, 0, 0);
-        return getEdgeOfPeriod(previousPeriod);
-    };
-}
-/**
- * Gets month start date from a given date.
- *
- * @param {DateLike} date Date to get month start from
- * @returns {Date} Month start date
- */
-function getMonthStart(date) {
-    var year = getYear(date);
-    var month = getMonth(date);
-    var monthStartDate = new Date();
-    monthStartDate.setFullYear(year, month, 1);
-    monthStartDate.setHours(0, 0, 0, 0);
-    return monthStartDate;
-}
-/**
- * Gets previous month start date from a given date.
- *
- * @param {DateLike} date Date to get previous month start from
- * @returns {Date} Previous month start date
- */
-var getPreviousMonthStart = makeGetEdgeOfNeighborMonth(getMonthStart, -1);
-/**
- * Gets next month start date from a given date.
- *
- * @param {DateLike} date Date to get next month start from
- * @returns {Date} Next month start date
- */
-var getNextMonthStart = makeGetEdgeOfNeighborMonth(getMonthStart, 1);
-/**
- * Gets month end date from a given date.
- *
- * @param {DateLike} date Date to get month end from
- * @returns {Date} Month end date
- */
-var getMonthEnd = makeGetEnd(getNextMonthStart);
-/**
- * Gets previous month end date from a given date.
- *
- * @param {DateLike} date Date to get previous month end from
- * @returns {Date} Previous month end date
- */
-var getPreviousMonthEnd = makeGetEdgeOfNeighborMonth(getMonthEnd, -1);
-/**
- * Gets next month end date from a given date.
- *
- * @param {DateLike} date Date to get next month end from
- * @returns {Date} Next month end date
- */
-var getNextMonthEnd = makeGetEdgeOfNeighborMonth(getMonthEnd, 1);
-/**
- * Gets month start and end dates from a given date.
- *
- * @param {DateLike} date Date to get month start and end from
- * @returns {[Date, Date]} Month start and end dates
- */
-var getMonthRange = makeGetRange(getMonthStart, getMonthEnd);
-/**
- * Day
- */
-function makeGetEdgeOfNeighborDay(getEdgeOfPeriod, defaultOffset) {
-    return function makeGetEdgeOfNeighborDayInternal(date, offset) {
-        if (offset === void 0) { offset = defaultOffset; }
-        var year = getYear(date);
-        var month = getMonth(date);
-        var day = getDate(date) + offset;
-        var previousPeriod = new Date();
-        previousPeriod.setFullYear(year, month, day);
-        previousPeriod.setHours(0, 0, 0, 0);
-        return getEdgeOfPeriod(previousPeriod);
-    };
-}
-/**
- * Gets day start date from a given date.
- *
- * @param {DateLike} date Date to get day start from
- * @returns {Date} Day start date
- */
-function getDayStart(date) {
-    var year = getYear(date);
-    var month = getMonth(date);
-    var day = getDate(date);
-    var dayStartDate = new Date();
-    dayStartDate.setFullYear(year, month, day);
-    dayStartDate.setHours(0, 0, 0, 0);
-    return dayStartDate;
-}
-/**
- * Gets previous day start date from a given date.
- *
- * @param {DateLike} date Date to get previous day start from
- * @returns {Date} Previous day start date
- */
-var getPreviousDayStart = makeGetEdgeOfNeighborDay(getDayStart, -1);
-/**
- * Gets next day start date from a given date.
- *
- * @param {DateLike} date Date to get next day start from
- * @returns {Date} Next day start date
- */
-var getNextDayStart = makeGetEdgeOfNeighborDay(getDayStart, 1);
-/**
- * Gets day end date from a given date.
- *
- * @param {DateLike} date Date to get day end from
- * @returns {Date} Day end date
- */
-var getDayEnd = makeGetEnd(getNextDayStart);
-/**
- * Gets previous day end date from a given date.
- *
- * @param {DateLike} date Date to get previous day end from
- * @returns {Date} Previous day end date
- */
-var getPreviousDayEnd = makeGetEdgeOfNeighborDay(getDayEnd, -1);
-/**
- * Gets next day end date from a given date.
- *
- * @param {DateLike} date Date to get next day end from
- * @returns {Date} Next day end date
- */
-var getNextDayEnd = makeGetEdgeOfNeighborDay(getDayEnd, 1);
-/**
- * Gets day start and end dates from a given date.
- *
- * @param {DateLike} date Date to get day start and end from
- * @returns {[Date, Date]} Day start and end dates
- */
-var getDayRange = makeGetRange(getDayStart, getDayEnd);
-/**
- * Other
- */
-/**
- * Returns a number of days in a month of a given date.
- *
- * @param {Date} date Date
- * @returns {number} Number of days in a month
- */
-function getDaysInMonth(date) {
-    return getDate(getMonthEnd(date));
-}
-function padStart(num, val) {
-    if (val === void 0) { val = 2; }
-    var numStr = "".concat(num);
-    if (numStr.length >= val) {
-        return num;
-    }
-    return "0000".concat(numStr).slice(-val);
-}
-/**
- * Returns local hours and minutes (hh:mm).
- *
- * @param {Date | string} date Date to get hours and minutes from
- * @returns {string} Local hours and minutes
- */
-function getHoursMinutes(date) {
-    var hours = padStart(getHours(date));
-    var minutes = padStart(getMinutes(date));
-    return "".concat(hours, ":").concat(minutes);
-}
-/**
- * Returns local hours, minutes and seconds (hh:mm:ss).
- *
- * @param {Date | string} date Date to get hours, minutes and seconds from
- * @returns {string} Local hours, minutes and seconds
- */
-function getHoursMinutesSeconds(date) {
-    var hours = padStart(getHours(date));
-    var minutes = padStart(getMinutes(date));
-    var seconds = padStart(getSeconds(date));
-    return "".concat(hours, ":").concat(minutes, ":").concat(seconds);
-}
-/**
- * Returns local month in ISO-like format (YYYY-MM).
- *
- * @param {Date} date Date to get month in ISO-like format from
- * @returns {string} Local month in ISO-like format
- */
-function getISOLocalMonth(date) {
-    var year = padStart(getYear(date), 4);
-    var month = padStart(getMonthHuman(date));
-    return "".concat(year, "-").concat(month);
-}
-/**
- * Returns local date in ISO-like format (YYYY-MM-DD).
- *
- * @param {Date} date Date to get date in ISO-like format from
- * @returns {string} Local date in ISO-like format
- */
-function getISOLocalDate(date) {
-    var year = padStart(getYear(date), 4);
-    var month = padStart(getMonthHuman(date));
-    var day = padStart(getDate(date));
-    return "".concat(year, "-").concat(month, "-").concat(day);
-}
-/**
- * Returns local date & time in ISO-like format (YYYY-MM-DDThh:mm:ss).
- *
- * @param {Date} date Date to get date & time in ISO-like format from
- * @returns {string} Local date & time in ISO-like format
- */
-function getISOLocalDateTime(date) {
-    return "".concat(getISOLocalDate(date), "T").concat(getHoursMinutesSeconds(date));
-}
-
 
 /***/ }),
 
@@ -118651,30 +117970,6 @@ module.exports = copy;
 
 /***/ }),
 
-/***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/applicantManagement.scss":
-/*!*********************************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/applicantManagement.scss ***!
-  \*********************************************************************************************************************************************************************************************************************************************************************************************/
-/***/ ((module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../node_modules/css-loader/dist/runtime/api.js */ "./node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__);
-// Imports
-
-var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-// Module
-___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.search-bar {\n  margin-bottom: 16px;\n}\n\n.filter-space {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.archive-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.restore-button {\n  color: #1890ff;\n}\n\n.restore-button:hover {\n  color: #40a9ff;\n}", ""]);
-// Exports
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
-
-
-/***/ }),
-
 /***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/dashboard.scss":
 /*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/dashboard.scss ***!
@@ -118723,6 +118018,30 @@ ___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}
 
 /***/ }),
 
+/***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/examineeManagement.scss":
+/*!********************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/examineeManagement.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************/
+/***/ ((module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../node_modules/css-loader/dist/runtime/api.js */ "./node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__);
+// Imports
+
+var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.search-bar {\n  margin-bottom: 16px;\n}\n\n.filter-space {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.archive-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.restore-button {\n  color: #1890ff;\n}\n\n.restore-button:hover {\n  color: #40a9ff;\n}\n\n.add-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n}\n\n.add-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}", ""]);
+// Exports
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
+
+
+/***/ }),
+
 /***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/proctorAssignment.scss":
 /*!*******************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/proctorAssignment.scss ***!
@@ -118740,7 +118059,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.action-buttons {\n  display: flex;\n  gap: 8px;\n}\n\n.archive-button, .assign-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover, .assign-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.filter-select .ant-select-selector {\n  border-radius: 4px;\n}\n\n.view-modal .box-header {\n  background-color: #001B60;\n  color: white;\n  padding: 8px 16px;\n  margin-bottom: 8px;\n  border-radius: 4px;\n}\n.view-modal ul {\n  margin-top: 8px;\n  padding-left: 20px;\n}\n.view-modal li {\n  margin-bottom: 8px;\n}\n\n.date-full {\n  background-color: #ff4d4f !important;\n  color: white !important;\n  border-radius: 4px;\n}\n\n.date-available {\n  background-color: #52c41a !important;\n  color: white !important;\n  border-radius: 4px;\n}\n\n.examinee-count-full {\n  color: #ff4d4f;\n  font-weight: bold;\n  margin-top: 8px;\n}\n\n.examinee-count-available {\n  color: #52c41a;\n  font-weight: bold;\n  margin-top: 8px;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n  border-radius: 8px;\n}\n.ant-card .ant-card-head {\n  border-bottom: 1px solid #f0f0f0;\n}\n.ant-card .ant-card-head .ant-card-head-title {\n  font-size: 16px;\n  font-weight: 600;\n  color: #333;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-card .ant-card-body {\n  padding: 16px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n  font-size: 20px;\n  font-weight: 600;\n}\n\n.ant-layout-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0;\n}\n.ant-layout-header .ant-btn-text {\n  font-size: 16px;\n  width: 64px;\n  height: 64px;\n  color: #333;\n}\n.ant-layout-header .ant-typography {\n  font-size: 14px;\n  color: #595959;\n  margin-right: 24px;\n  font-family: \"Montserrat\", sans-serif;\n}\n\n.ant-table {\n  font-size: 14px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-table .ant-table-thead > tr > th {\n  background: #fafafa;\n  font-weight: 600;\n  color: #333;\n  border-bottom: 1px solid #f0f0f0;\n}\n.ant-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #f0f0f0;\n  color: #595959;\n}\n.ant-table .ant-table-tbody > tr:hover > td {\n  background: #e6f7ff;\n}\n.ant-table .ant-btn-link {\n  color: #1890ff;\n}\n.ant-table .ant-btn-link:hover {\n  color: #40a9ff;\n}\n\n.assign-button,\n.archive-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n  color: #fff;\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 500;\n}\n.assign-button:hover,\n.archive-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n\n.ant-input,\n.ant-select-selector,\n.ant-picker {\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-input:hover, .ant-input:focus,\n.ant-select-selector:hover,\n.ant-select-selector:focus,\n.ant-picker:hover,\n.ant-picker:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);\n}\n\n.ant-input-prefix {\n  color: #595959;\n}\n\n.disabled-input {\n  background-color: #f5f5f5;\n  color: #595959;\n  cursor: not-allowed;\n  border-color: #d9d9d9;\n}\n.disabled-input:hover, .disabled-input:focus {\n  border-color: #d9d9d9;\n  box-shadow: none;\n}\n\n.view-modal .box-header {\n  background-color: #1890ff;\n  color: white;\n  padding: 8px 16px;\n  margin-bottom: 8px;\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.view-modal ul {\n  margin-top: 8px;\n  padding-left: 20px;\n}\n.view-modal li {\n  margin-bottom: 8px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #595959;\n}\n\n.examinee-count {\n  color: #333;\n  font-weight: bold;\n  margin-top: 8px;\n  font-family: \"Montserrat\", sans-serif;\n}\n\n.ant-modal .ant-modal-header .ant-modal-title {\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 600;\n  color: #333;\n}\n.ant-modal .ant-modal-body {\n  padding: 16px;\n}\n.ant-modal .ant-modal-body .ant-form-item-label > label {\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n.ant-modal .ant-modal-body .ant-select-selector,\n.ant-modal .ant-modal-body .ant-picker,\n.ant-modal .ant-modal-body .ant-input {\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n  width: 100%;\n}\n.ant-modal .modal-assign-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n  color: #fff;\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 500;\n}\n.ant-modal .modal-assign-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n.ant-modal .modal-cancel-button {\n  border-color: #d9d9d9;\n  color: #595959;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-modal .modal-cancel-button:hover {\n  border-color: #1890ff;\n  color: #1890ff;\n}\n\n@media (max-width: 768px) {\n  .ant-space-horizontal {\n    flex-direction: column;\n    align-items: stretch;\n    gap: 8px;\n  }\n  .ant-space-horizontal .ant-input,\n  .ant-space-horizontal .ant-select,\n  .ant-space-horizontal .ant-btn {\n    width: 100%;\n  }\n  .ant-table .ant-table-tbody > tr > td {\n    padding: 8px;\n  }\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118764,7 +118083,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.action-buttons {\n  display: flex;\n  gap: 8px;\n}\n\n.upload-button {\n  background-color: #52c41a;\n  border-color: #52c41a;\n}\n\n.upload-button:hover {\n  background-color: #389e0d;\n  border-color: #389e0d;\n}\n\n.add-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n}\n\n.add-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n\n.archive-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.modal-form .ant-form-item {\n  margin-bottom: 16px;\n}\n\n.choice-input {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n}\n\n.upload-error-list {\n  margin-bottom: 16px;\n}\n\n.upload-error-list li {\n  color: #ff4d4f;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.action-buttons {\n  display: flex;\n  gap: 8px;\n}\n\n.upload-button {\n  background-color: #52c41a;\n  border-color: #52c41a;\n}\n\n.upload-button:hover {\n  background-color: #389e0d;\n  border-color: #389e0d;\n}\n\n.add-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n}\n\n.add-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n\n.archive-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.modal-form .ant-form-item {\n  margin-bottom: 16px;\n}\n\n.choice-input {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n}\n\n.upload-error-list {\n  margin-bottom: 16px;\n}\n\n.upload-error-list li {\n  color: #ff4d4f;\n}\n\n.upload-modal .upload-instructions {\n  padding: 24px;\n}\n.upload-modal .upload-instructions .ant-typography {\n  color: #333;\n}\n.upload-modal .upload-instructions .supported-formats {\n  margin: 12px 0;\n  padding-left: 20px;\n  list-style-type: disc;\n  color: #555;\n}\n.upload-modal .upload-instructions .supported-formats li {\n  margin-bottom: 6px;\n}\n.upload-modal .upload-instructions .download-template-button {\n  background-color: #fa8c16;\n  border-color: #fa8c16;\n  margin-bottom: 24px;\n  padding: 0 16px;\n  height: 40px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 14px;\n  font-weight: 500;\n}\n.upload-modal .upload-instructions .download-template-button:hover {\n  background-color: #d46b08;\n  border-color: #d46b08;\n}\n.upload-modal .upload-instructions .upload-dragger .ant-upload {\n  background: #fafafa;\n  border: 1px dashed #d9d9d9;\n  border-radius: 8px;\n  padding: 24px;\n  text-align: center;\n  width: 100%;\n  max-width: 700px;\n  margin: 0 auto;\n}\n.upload-modal .upload-instructions .upload-dragger .ant-upload:hover {\n  border-color: #52c41a;\n}\n.upload-modal .upload-instructions .upload-dragger .ant-upload .ant-upload-drag-icon {\n  font-size: 32px;\n  color: #52c41a;\n}\n.upload-modal .upload-instructions .upload-dragger .ant-upload .ant-upload-text {\n  font-size: 18px;\n  color: #333;\n  margin: 12px 0;\n}\n.upload-modal .upload-instructions .upload-dragger .ant-upload .ant-upload-hint {\n  font-size: 14px;\n  color: #888;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118787,9 +118106,8 @@ __webpack_require__.r(__webpack_exports__);
 // Imports
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".report-analytics-container {\n  padding: 24px;\n  background: #f0f2f5;\n  min-height: 100%;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Roboto\", sans-serif;\n}\n.report-analytics-container .header-container {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 16px;\n}\n.report-analytics-container .header-container h1 {\n  color: #fff;\n  background: #001B60;\n  padding: 16px;\n  margin: 0;\n  border-radius: 4px;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.report-analytics-container .header-container .date-time {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Roboto\", sans-serif;\n}\n.report-analytics-container .chart-card {\n  background: #fff;\n  border-radius: 4px;\n}\n.report-analytics-container .chart-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.report-analytics-container .chart-card .chart-container {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 16px;\n}\n.report-analytics-container .chart-card .chart-container .chart {\n  flex: 0 0 auto;\n}\n.report-analytics-container .chart-card .chart-container .chart canvas {\n  max-width: 300px !important;\n  max-height: 300px !important;\n  margin: 0 auto;\n}\n.report-analytics-container .chart-card .chart-container .data-list {\n  flex: 1;\n  margin-left: 20px;\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.report-analytics-container .chart-card .chart-container .data-list .data-item {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n}\n.report-analytics-container .chart-card .chart-container .data-list .data-item .color-indicator {\n  width: 12px;\n  height: 12px;\n  display: inline-block;\n  border-radius: 2px;\n}\n.report-analytics-container .chart-card .chart-container .data-list .data-item .data-text {\n  font-size: 14px;\n  font-family: \"Roboto\", sans-serif;\n  color: #333;\n}\n.report-analytics-container .chart-card.pie-chart-card .chart-container .chart canvas {\n  max-width: 400px !important;\n  max-height: 400px !important;\n}\n.report-analytics-container .stat-card {\n  background: #fff;\n  text-align: center;\n  border-radius: 4px;\n}\n.report-analytics-container .stat-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.report-analytics-container .stat-card h2 {\n  font-size: 24px;\n  margin: 0;\n  font-family: \"Roboto\", sans-serif;\n}\n.report-analytics-container .table-card {\n  background: #fff;\n  border-radius: 4px;\n}\n.report-analytics-container .table-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.report-analytics-container .table-card .ant-table {\n  background: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.report-analytics-container .table-card .ant-table .ant-table-thead > tr > th {\n  background: #001B60;\n  color: #fff;\n  font-weight: 500;\n}\n.report-analytics-container .table-card .ant-table .ant-table-tbody > tr > td {\n  background: #fff;\n  color: #333;\n}\n.report-analytics-container .table-card.top-examinees {\n  max-height: 200px;\n  overflow: auto;\n}\n.report-analytics-container .export-button {\n  background-color: #ff4d4f;\n  border: none;\n  color: #fff;\n  height: 40px;\n  font-size: 14px;\n  font-family: \"Roboto\", sans-serif;\n}\n.report-analytics-container .export-button:hover {\n  background-color: #d9363e !important;\n  color: #fff !important;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n  border-radius: 8px;\n}\n.ant-card .ant-card-head {\n  border-bottom: 1px solid #f0f0f0;\n}\n.ant-card .ant-card-head .ant-card-head-title {\n  font-size: 16px;\n  font-weight: 600;\n  color: #333;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-card .ant-card-body {\n  padding: 16px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n  font-size: 20px;\n  font-weight: 600;\n}\n\n.ant-layout-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0;\n}\n.ant-layout-header .ant-btn-text {\n  font-size: 16px;\n  width: 64px;\n  height: 64px;\n  color: #333;\n}\n.ant-layout-header .ant-typography {\n  font-size: 14px;\n  color: #595959;\n  margin-right: 24px;\n  font-family: \"Montserrat\", sans-serif;\n}\n\n.ant-space-horizontal {\n  width: 100%;\n  justify-content: space-between;\n}\n.ant-space-horizontal .ant-input-search {\n  max-width: 200px;\n}\n.ant-space-horizontal .ant-input-search .ant-input {\n  border-radius: 4px;\n  border: 1px solid #d9d9d9;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-space-horizontal .ant-input-search .ant-input:hover, .ant-space-horizontal .ant-input-search .ant-input:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);\n}\n.ant-space-horizontal .ant-picker-range {\n  border-radius: 4px;\n  border: 1px solid #d9d9d9;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-space-horizontal .ant-picker-range:hover, .ant-space-horizontal .ant-picker-range.ant-picker-focused {\n  border-color: #1890ff;\n  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);\n}\n.ant-space-horizontal .export-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n  color: #fff;\n  border-radius: 4px;\n  padding: 4px 16px;\n  height: 32px;\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 500;\n}\n.ant-space-horizontal .export-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n\n.chart-wrapper {\n  display: flex;\n  flex-direction: row;\n  align-items: flex-start;\n  gap: 24px;\n}\n.chart-wrapper .chart-container {\n  flex: 1;\n  max-width: 70%;\n  height: 400px;\n}\n.chart-wrapper .chart-container canvas {\n  width: 100% !important;\n  height: 100% !important;\n}\n.chart-wrapper .course-legend {\n  flex: 0 0 30%;\n  padding: 16px;\n  border-left: 1px solid #f0f0f0;\n}\n.chart-wrapper .course-legend .ant-typography-level-5 {\n  margin-bottom: 12px;\n  color: #333;\n  font-weight: 600;\n}\n.chart-wrapper .course-legend .legend-item {\n  display: flex;\n  align-items: center;\n  margin-bottom: 8px;\n}\n.chart-wrapper .course-legend .legend-item .color-indicator {\n  width: 16px;\n  height: 16px;\n  border-radius: 50%;\n  margin-right: 8px;\n}\n.chart-wrapper .course-legend .legend-item .ant-typography {\n  font-size: 12px;\n  color: #595959;\n}\n.chart-wrapper .chartjs-legend-title {\n  font-family: \"Montserrat\", sans-serif !important;\n  font-size: 14px !important;\n  font-weight: bold !important;\n  color: #333 !important;\n  margin-bottom: 8px !important;\n}\n.chart-wrapper .chartjs-legend {\n  font-family: \"Montserrat\", sans-serif !important;\n  font-size: 12px !important;\n  color: #595959 !important;\n}\n\n.ant-table {\n  font-size: 14px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-table .ant-table-thead > tr > th {\n  background: #fafafa;\n  font-weight: 600;\n  color: #333;\n  border-bottom: 1px solid #f0f0f0;\n}\n.ant-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #f0f0f0;\n  color: #595959;\n}\n.ant-table .ant-table-tbody > tr:hover > td {\n  background: #e6f7ff;\n}\n.ant-table .ant-btn-link {\n  color: #1890ff;\n  padding: 0;\n}\n.ant-table .ant-btn-link .fa-eye {\n  font-size: 16px;\n}\n.ant-table .ant-btn-link:hover {\n  color: #40a9ff;\n}\n\n.ant-card[title=\"Total Applicants\"] {\n  text-align: center;\n}\n.ant-card[title=\"Total Applicants\"] .ant-typography-strong {\n  font-size: 24px;\n  color: #1890ff;\n  font-family: \"Montserrat\", sans-serif;\n}\n\n.ant-card[title=\"Top Examinees\"] .ant-table-tbody > tr:nth-child(1) > td {\n  background: #e6f7ff;\n  font-weight: 600;\n}\n\n.view-modal .info-box {\n  padding: 16px;\n  border: 1px solid #d9d9d9;\n  border-radius: 4px;\n  margin-bottom: 16px;\n}\n.view-modal .score-box,\n.view-modal .recommendation-box,\n.view-modal .chosen-box {\n  margin-bottom: 16px;\n}\n.view-modal .box-header {\n  background-color: #001b60;\n  color: white;\n  padding: 8px 16px;\n  margin-bottom: 8px;\n  border-radius: 4px;\n}\n.view-modal .ant-table {\n  margin-bottom: 8px;\n}\n.view-modal p {\n  margin-bottom: 8px;\n}\n.view-modal .progress-text {\n  color: white !important;\n}\n\n@media (max-width: 768px) {\n  .ant-space-horizontal {\n    flex-direction: column;\n    align-items: flex-start;\n  }\n  .ant-space-horizontal .ant-space-item {\n    margin-bottom: 12px;\n    width: 100%;\n  }\n  .ant-space-horizontal .ant-input-search,\n  .ant-space-horizontal .ant-picker-range,\n  .ant-space-horizontal .export-button {\n    width: 100%;\n    max-width: none;\n  }\n  .chart-wrapper {\n    flex-direction: column;\n  }\n  .chart-wrapper .chart-container {\n    max-width: 100%;\n    height: 300px;\n  }\n  .chart-wrapper .course-legend {\n    border-left: none;\n    border-top: 1px solid #f0f0f0;\n    padding-top: 16px;\n  }\n  .ant-row .ant-col {\n    width: 100%;\n  }\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118812,9 +118130,8 @@ __webpack_require__.r(__webpack_exports__);
 // Imports
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".system-settings-container {\n  padding: 24px;\n  background: #f0f2f5;\n  min-height: 100%;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .header-container {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 16px;\n}\n.system-settings-container .header-container h1 {\n  color: #fff;\n  background: #001B60;\n  padding: 16px;\n  margin: 0;\n  border-radius: 4px;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.system-settings-container .settings-card {\n  background: #fff;\n  border-radius: 4px;\n}\n.system-settings-container .settings-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.system-settings-container .settings-card .avatar-container {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 8px;\n}\n.system-settings-container .settings-card .avatar-container .ant-avatar {\n  border: 2px solid #e8e8e8;\n  cursor: pointer;\n}\n.system-settings-container .settings-card .avatar-container .save-logo-button {\n  background-color: #001B60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .settings-card .avatar-container .save-logo-button:hover {\n  background-color: #003087 !important;\n  color: #fff !important;\n}\n.system-settings-container .settings-card .form-item {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 16px;\n}\n.system-settings-container .settings-card .form-item .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .settings-card .form-item .ant-input,\n.system-settings-container .settings-card .form-item .ant-input-number,\n.system-settings-container .settings-card .form-item .ant-btn {\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .settings-card .form-item .ant-switch.ant-switch-checked {\n  background-color: #52c41a;\n}\n.system-settings-container .settings-card .form-item .ant-switch:not(.ant-switch-checked) {\n  background-color: #ff4d4f;\n}\n.system-settings-container .settings-card .form-item .ant-switch-checked .ant-switch-inner,\n.system-settings-container .settings-card .form-item .ant-switch-unchecked .ant-switch-inner {\n  color: #fff;\n}\n.system-settings-container .settings-card .edit-button {\n  background-color: #1890ff;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .settings-card .edit-button:hover {\n  background-color: #40a9ff !important;\n  color: #fff !important;\n}\n.system-settings-container .settings-card .save-button {\n  background-color: #001B60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .settings-card .save-button:hover {\n  background-color: #003087 !important;\n  color: #fff !important;\n}\n.system-settings-container .ant-modal .ant-modal-header {\n  background: #001B60;\n  color: #fff;\n}\n.system-settings-container .ant-modal .ant-modal-header .ant-modal-title {\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.system-settings-container .ant-modal .ant-table {\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .ant-modal .ant-table .ant-table-thead > tr > th {\n  background: #001B60;\n  color: #fff;\n  font-weight: 500;\n}\n.system-settings-container .ant-modal .ant-table .ant-table-tbody > tr > td {\n  background: #fff;\n  color: #333;\n}\n.system-settings-container .ant-modal .add-subject-button {\n  background-color: #1890ff;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .ant-modal .add-subject-button:hover {\n  background-color: #40a9ff !important;\n  color: #fff !important;\n}\n.system-settings-container .ant-modal .modal-save-button {\n  background-color: #1890ff;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .ant-modal .modal-save-button:hover {\n  background-color: #40a9ff !important;\n  color: #fff !important;\n}\n.system-settings-container .ant-modal .modal-cancel-button {\n  background-color: #ff4d4f;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n}\n.system-settings-container .ant-modal .modal-cancel-button:hover {\n  background-color: #d9363e !important;\n  color: #fff !important;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n  border-radius: 8px;\n}\n.ant-card .ant-card-head {\n  border-bottom: 1px solid #f0f0f0;\n}\n.ant-card .ant-card-head .ant-card-head-title {\n  font-size: 16px;\n  font-weight: 600;\n  color: #333;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-card .ant-card-body {\n  padding: 16px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n  font-size: 20px;\n  font-weight: 600;\n}\n\n.ant-layout-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0;\n}\n.ant-layout-header .ant-btn-text {\n  font-size: 16px;\n  width: 64px;\n  height: 64px;\n  color: #333;\n}\n.ant-layout-header .ant-typography {\n  font-size: 14px;\n  color: #595959;\n  margin-right: 24px;\n  font-family: \"Montserrat\", sans-serif;\n}\n\n.ant-tabs .ant-tabs-nav {\n  margin-bottom: 16px;\n}\n.ant-tabs .ant-tabs-nav .ant-tabs-tab {\n  font-family: \"Montserrat\", sans-serif;\n  font-size: 14px;\n  font-weight: 500;\n  color: #595959;\n  padding: 8px 16px;\n}\n.ant-tabs .ant-tabs-nav .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {\n  color: #1890ff;\n  font-weight: 600;\n}\n.ant-tabs .ant-tabs-nav .ant-tabs-ink-bar {\n  background-color: #1890ff;\n}\n.ant-tabs .ant-tabs-content .ant-card {\n  margin-bottom: 16px;\n}\n\n.form-item {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 16px;\n}\n.form-item .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Montserrat\", sans-serif;\n}\n.form-item .ant-input,\n.form-item .ant-input-number,\n.form-item .ant-switch {\n  width: 200px;\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.form-item .ant-input:hover, .form-item .ant-input:focus,\n.form-item .ant-input-number:hover,\n.form-item .ant-input-number:focus,\n.form-item .ant-switch:hover,\n.form-item .ant-switch:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);\n}\n.form-item .ant-btn {\n  width: 200px;\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n}\n\n.enable-text {\n  color: #52c41a;\n  font-family: \"Montserrat\", sans-serif;\n  font-size: 14px;\n}\n\n.disable-text {\n  color: #f5222d;\n  font-family: \"Montserrat\", sans-serif;\n  font-size: 14px;\n}\n\n.switch-enable {\n  background-color: #52c41a;\n}\n.switch-enable .ant-switch-handle::before {\n  background-color: #fff;\n}\n\n.switch-disable {\n  background-color: #f5222d;\n}\n.switch-disable .ant-switch-handle::before {\n  background-color: #fff;\n}\n\n.avatar-container {\n  display: flex;\n  justify-content: center;\n  margin-bottom: 16px;\n}\n.avatar-container .avatar-wrapper {\n  position: relative;\n  display: inline-block;\n}\n.avatar-container .ant-avatar {\n  border: 2px solid #d9d9d9;\n  cursor: pointer;\n}\n.avatar-container .ant-avatar:hover {\n  border-color: #1890ff;\n}\n.avatar-container .avatar-edit-icon {\n  position: absolute;\n  bottom: 0;\n  right: 0;\n  background: #1890ff;\n  border-radius: 50%;\n  width: 24px;\n  height: 24px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  color: #fff;\n  font-size: 12px;\n  border: 2px solid #fff;\n}\n\n.add-subject-button,\n.view-archive-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n  color: #fff;\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 500;\n}\n.add-subject-button:hover,\n.view-archive-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n\n.ant-table {\n  font-size: 14px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-table .ant-table-thead > tr > th {\n  background: #fafafa;\n  font-weight: 600;\n  color: #333;\n  border-bottom: 1px solid #f0f0f0;\n}\n.ant-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #f0f0f0;\n  color: #595959;\n}\n.ant-table .ant-table-tbody > tr:hover > td {\n  background: #e6f7ff;\n}\n.ant-table .ant-btn-link {\n  color: #1890ff;\n}\n.ant-table .ant-btn-link:hover {\n  color: #40a9ff;\n}\n\n.ant-input-search {\n  width: 200px;\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-input-search .ant-input:hover, .ant-input-search .ant-input:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);\n}\n\n.ant-modal .ant-modal-header .ant-modal-title {\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 600;\n  color: #333;\n}\n.ant-modal .ant-modal-body {\n  padding: 16px;\n}\n.ant-modal .ant-modal-body .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-modal .ant-modal-body .ant-input,\n.ant-modal .ant-modal-body .ant-input-number {\n  border-radius: 4px;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-modal .ant-modal-body .ant-input:hover, .ant-modal .ant-modal-body .ant-input:focus,\n.ant-modal .ant-modal-body .ant-input-number:hover,\n.ant-modal .ant-modal-body .ant-input-number:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);\n}\n.ant-modal .ant-modal-body .form-item .ant-typography {\n  width: 150px;\n}\n.ant-modal .ant-modal-body .form-item .ant-input {\n  width: 200px;\n}\n.ant-modal .ant-modal-body .form-item .ant-input-number {\n  width: 100px;\n}\n.ant-modal .modal-save-button {\n  background-color: #1890ff;\n  border-color: #1890ff;\n  color: #fff;\n  font-family: \"Montserrat\", sans-serif;\n  font-weight: 500;\n}\n.ant-modal .modal-save-button:hover {\n  background-color: #40a9ff;\n  border-color: #40a9ff;\n}\n.ant-modal .modal-cancel-button {\n  border-color: #d9d9d9;\n  color: #595959;\n  font-family: \"Montserrat\", sans-serif;\n}\n.ant-modal .modal-cancel-button:hover {\n  border-color: #1890ff;\n  color: #1890ff;\n}\n\n@media (max-width: 768px) {\n  .form-item {\n    flex-direction: column;\n    align-items: flex-start;\n    gap: 8px;\n  }\n  .form-item .ant-typography,\n  .form-item .ant-input,\n  .form-item .ant-input-number,\n  .form-item .ant-btn,\n  .form-item .ant-switch {\n    width: 100%;\n  }\n  .ant-input-search {\n    width: 100%;\n  }\n  .avatar-container {\n    flex-direction: column;\n    align-items: center;\n  }\n  .ant-tabs-nav .ant-tabs-tab {\n    padding: 8px 12px;\n    font-size: 12px;\n  }\n  .ant-table .ant-table-tbody > tr > td {\n    padding: 8px;\n  }\n  .ant-space-horizontal {\n    flex-direction: column;\n    align-items: stretch;\n    gap: 8px;\n  }\n  .ant-space-horizontal .ant-btn {\n    width: 100%;\n  }\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118969,31 +118286,6 @@ ___CSS_LOADER_EXPORT___.push([module.id, ".login-container {\n  display: flex;\n
 
 /***/ }),
 
-/***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/applicationForm.scss":
-/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/applicationForm.scss ***!
-  \***********************************************************************************************************************************************************************************************************************************************************************************/
-/***/ ((module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../node_modules/css-loader/dist/runtime/api.js */ "./node_modules/css-loader/dist/runtime/api.js");
-/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__);
-// Imports
-
-var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=University&display=swap);"]);
-// Module
-___CSS_LOADER_EXPORT___.push([module.id, ".application-form-container {\n  padding: 24px;\n  background: #001B60;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  font-family: \"Roboto\", sans-serif;\n  color: #fff;\n}\n.application-form-container .header-container {\n  display: flex;\n  align-items: center;\n  margin-bottom: 24px;\n  background: #001B60;\n  padding: 16px;\n  justify-content: center;\n}\n.application-form-container .header-container .logo {\n  width: 80px;\n  height: 80px;\n  margin-right: 16px;\n}\n.application-form-container .header-container .centered-title {\n  color: #fff;\n  font-family: \"University\", serif;\n  font-weight: 500;\n  margin: 0;\n  font-size: 28px;\n  text-align: center;\n}\n.application-form-container .form-card {\n  background: #ffffff;\n  border-radius: 8px;\n  max-width: 600px;\n  width: 100%;\n  margin: 0 auto;\n  padding: 24px;\n  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for formality */\n}\n.application-form-container .form-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  text-align: center;\n  border-radius: 4px 4px 0 0;\n}\n.application-form-container .form-card .form-item {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.application-form-container .form-card .form-item .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 400;\n}\n.application-form-container .form-card .form-item .ant-input,\n.application-form-container .form-card .form-item .ant-select,\n.application-form-container .form-card .form-item .ant-picker {\n  font-family: \"Roboto\", sans-serif;\n  color: #333;\n  height: 40px;\n  border: 1px solid #d9d9d9;\n  border-radius: 4px;\n}\n.application-form-container .form-card .custom-calendar {\n  width: 100%;\n  max-width: 400px;\n  margin: 0 auto;\n  font-size: 14px;\n  border: 1px solid #e8e8e8;\n  border-radius: 4px;\n  background: #ffffff;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__navigation {\n  background: #f0f0f0;\n  padding: 10px;\n  border-bottom: 1px solid #e8e8e8;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__month-view__days {\n  padding: 10px;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile {\n  width: 100%;\n  height: 40px;\n  line-height: 40px;\n  font-size: 14px;\n  text-align: center;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  border: 1px solid #e8e8e8;\n  margin: 2px 0;\n  border-radius: 4px;\n  transition: background-color 0.3s, color 0.3s;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.available {\n  background-color: #52c41a;\n  color: #fff;\n  border-color: #52c41a;\n  cursor: pointer;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.available:hover {\n  background-color: #73d13d;\n  border-color: #73d13d;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.unavailable {\n  background-color: #ff4d4f;\n  color: #fff;\n  border-color: #ff4d4f;\n  cursor: not-allowed;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.unavailable:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--now {\n  border: 2px solid #1890ff;\n  background-color: #e6f7ff;\n  color: #1890ff;\n  font-weight: 500;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--weekend {\n  color: #666;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__month-view__days__day--neighboringMonth {\n  color: #999;\n  background: #f9f9f9;\n}\n.application-form-container .form-card .availability-legend {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-between;\n  gap: 20px;\n  margin-top: 12px;\n  padding: 8px;\n  background: #f9f9f9;\n  border-radius: 4px;\n}\n.application-form-container .form-card .availability-legend .ant-typography {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  color: #333;\n  font-size: 12px;\n  font-weight: 500;\n}\n.application-form-container .form-card .availability-legend .legend-indicator {\n  width: 12px;\n  height: 12px;\n  display: inline-block;\n  border-radius: 2px;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.available {\n  background-color: #52c41a;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.unavailable {\n  background-color: #ff4d4f;\n}\n.application-form-container .form-card .submit-button {\n  background-color: #001B60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  width: 200px;\n  height: 40px;\n  border-radius: 4px;\n}\n.application-form-container .form-card .submit-button:hover {\n  background-color: #003087;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-modal-header {\n  background: #001B60;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-modal-header .ant-modal-title {\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.application-form-container .ant-modal .ant-modal-content {\n  border-radius: 8px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper {\n  display: flex;\n  align-items: center;\n  margin-bottom: 12px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio {\n  margin-right: 8px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner {\n  border-color: #d9d9d9;\n  width: 16px;\n  height: 16px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner:after {\n  background-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-checked .ant-radio-inner {\n  border-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-inner {\n  border-color: #ff4d4f;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-input:focus + .ant-radio-inner {\n  box-shadow: none;\n}", ""]);
-// Exports
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
-
-
-/***/ }),
-
 /***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/sidebar.scss":
 /*!***************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/sidebar.scss ***!
@@ -119011,7 +118303,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".sidebar-container {\n  display: flex;\n  flex-direction: column;\n  height: 100vh;\n  background: #001529;\n  justify-content: space-between;\n}\n.sidebar-container .menu-container {\n  display: flex;\n  flex-direction: column;\n  flex-grow: 1;\n}\n.sidebar-container .logo {\n  height: 64px;\n  margin: 16px;\n  background: rgba(255, 255, 255, 0.2);\n}\n.sidebar-container .ant-menu-dark {\n  background: #001529;\n  flex-grow: 1;\n}\n.sidebar-container .bottom-buttons {\n  display: flex;\n  flex-direction: column;\n  margin-bottom: 16px;\n}\n.sidebar-container .logout-button {\n  margin: 4px 16px;\n  background-color: #ff4d4f;\n  border: none;\n  color: #fff;\n  font-size: 14px;\n  text-align: left;\n  padding-left: 24px;\n  height: 40px;\n  display: flex;\n  align-items: center;\n  position: sticky;\n  bottom: 16px;\n}\n.sidebar-container .logout-button:hover {\n  background-color: #d9363e !important;\n  color: #fff !important;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".sidebar-container {\n  display: flex;\n  flex-direction: column;\n  height: 100vh;\n  background: #001529;\n  position: fixed; /* Make sidebar fixed */\n  top: 0;\n  left: 0;\n  width: 200px; /* Default width when not collapsed */\n  transition: width 0.2s; /* Smooth transition for collapse */\n  z-index: 1000; /* Ensure sidebar stays above content */\n}\n.sidebar-container.collapsed {\n  width: 80px; /* Width when collapsed */\n}\n.sidebar-container .menu-container {\n  display: flex;\n  flex-direction: column;\n  flex-grow: 1;\n  overflow-y: auto; /* Allow scrolling if menu items overflow */\n}\n.sidebar-container .logo {\n  height: 64px;\n  margin: 16px;\n  background: rgba(255, 255, 255, 0.2);\n}\n.sidebar-container .ant-menu-dark {\n  background: #001529;\n  flex-grow: 1;\n}\n.sidebar-container .bottom-buttons {\n  padding: 16px;\n  background: #001529;\n}\n.sidebar-container .logout-button {\n  background-color: #ff4d4f;\n  border: none;\n  color: #fff;\n  font-size: 14px;\n  height: 40px;\n  display: flex;\n  align-items: center;\n  width: 100%;\n  justify-content: flex-start;\n  padding-left: 24px;\n}\n.sidebar-container .logout-button:hover {\n  background-color: #d9363e !important;\n  color: #fff !important;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -120312,77 +119604,6 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 
 /***/ }),
 
-/***/ "./node_modules/get-user-locale/dist/esm/index.js":
-/*!********************************************************!*\
-  !*** ./node_modules/get-user-locale/dist/esm/index.js ***!
-  \********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__),
-/* harmony export */   getUserLocale: () => (/* binding */ getUserLocale),
-/* harmony export */   getUserLocales: () => (/* binding */ getUserLocales)
-/* harmony export */ });
-/* harmony import */ var lodash_memoize__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! lodash.memoize */ "./node_modules/lodash.memoize/index.js");
-/* harmony import */ var lodash_memoize__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(lodash_memoize__WEBPACK_IMPORTED_MODULE_0__);
-
-
-function resolver(options) {
-  return JSON.stringify(options);
-}
-
-function uniqDefined(arr) {
-  return arr.filter(function (el, index) {
-    return el && arr.indexOf(el) === index;
-  });
-}
-
-function normalizeLocales(arr) {
-  return arr.map(function (el) {
-    if (!el || el.indexOf('-') === -1 || el.toLowerCase() !== el) {
-      return el;
-    }
-
-    var splitEl = el.split('-');
-    return splitEl[0] + "-" + splitEl[1].toUpperCase();
-  });
-}
-
-function getUserLocalesInternal(_temp) {
-  var _ref = _temp === void 0 ? {} : _temp,
-      _ref$useFallbackLocal = _ref.useFallbackLocale,
-      useFallbackLocale = _ref$useFallbackLocal === void 0 ? true : _ref$useFallbackLocal,
-      _ref$fallbackLocale = _ref.fallbackLocale,
-      fallbackLocale = _ref$fallbackLocale === void 0 ? 'en-US' : _ref$fallbackLocale;
-
-  var languageList = [];
-
-  if (typeof window !== 'undefined') {
-    var _window = window,
-        navigator = _window.navigator;
-    languageList = languageList.concat(navigator.languages, navigator.language, navigator.userLanguage, navigator.browserLanguage, navigator.systemLanguage);
-  }
-
-  if (useFallbackLocale) {
-    languageList.push(fallbackLocale);
-  }
-
-  return normalizeLocales(uniqDefined(languageList));
-}
-
-var getUserLocales = lodash_memoize__WEBPACK_IMPORTED_MODULE_0___default()(getUserLocalesInternal, resolver);
-
-function getUserLocaleInternal(options) {
-  return getUserLocales(options)[0] || null;
-}
-
-var getUserLocale = lodash_memoize__WEBPACK_IMPORTED_MODULE_0___default()(getUserLocaleInternal, resolver);
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (getUserLocale);
-
-/***/ }),
-
 /***/ "./node_modules/history/index.js":
 /*!***************************************!*\
   !*** ./node_modules/history/index.js ***!
@@ -121316,692 +120537,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
 !function(e){if(true)module.exports=e();else // removed by dead control flow
 {}}(function(){return function s(a,o,h){function u(r,e){if(!o[r]){if(!a[r]){var t=undefined;if(!e&&t)return require(r,!0);if(l)return l(r,!0);var n=new Error("Cannot find module '"+r+"'");throw n.code="MODULE_NOT_FOUND",n}var i=o[r]={exports:{}};a[r][0].call(i.exports,function(e){var t=a[r][1][e];return u(t||e)},i,i.exports,s,a,o,h)}return o[r].exports}for(var l=undefined,e=0;e<h.length;e++)u(h[e]);return u}({1:[function(e,t,r){"use strict";var d=e("./utils"),c=e("./support"),p="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";r.encode=function(e){for(var t,r,n,i,s,a,o,h=[],u=0,l=e.length,f=l,c="string"!==d.getTypeOf(e);u<e.length;)f=l-u,n=c?(t=e[u++],r=u<l?e[u++]:0,u<l?e[u++]:0):(t=e.charCodeAt(u++),r=u<l?e.charCodeAt(u++):0,u<l?e.charCodeAt(u++):0),i=t>>2,s=(3&t)<<4|r>>4,a=1<f?(15&r)<<2|n>>6:64,o=2<f?63&n:64,h.push(p.charAt(i)+p.charAt(s)+p.charAt(a)+p.charAt(o));return h.join("")},r.decode=function(e){var t,r,n,i,s,a,o=0,h=0,u="data:";if(e.substr(0,u.length)===u)throw new Error("Invalid base64 input, it looks like a data url.");var l,f=3*(e=e.replace(/[^A-Za-z0-9+/=]/g,"")).length/4;if(e.charAt(e.length-1)===p.charAt(64)&&f--,e.charAt(e.length-2)===p.charAt(64)&&f--,f%1!=0)throw new Error("Invalid base64 input, bad content length.");for(l=c.uint8array?new Uint8Array(0|f):new Array(0|f);o<e.length;)t=p.indexOf(e.charAt(o++))<<2|(i=p.indexOf(e.charAt(o++)))>>4,r=(15&i)<<4|(s=p.indexOf(e.charAt(o++)))>>2,n=(3&s)<<6|(a=p.indexOf(e.charAt(o++))),l[h++]=t,64!==s&&(l[h++]=r),64!==a&&(l[h++]=n);return l}},{"./support":30,"./utils":32}],2:[function(e,t,r){"use strict";var n=e("./external"),i=e("./stream/DataWorker"),s=e("./stream/Crc32Probe"),a=e("./stream/DataLengthProbe");function o(e,t,r,n,i){this.compressedSize=e,this.uncompressedSize=t,this.crc32=r,this.compression=n,this.compressedContent=i}o.prototype={getContentWorker:function(){var e=new i(n.Promise.resolve(this.compressedContent)).pipe(this.compression.uncompressWorker()).pipe(new a("data_length")),t=this;return e.on("end",function(){if(this.streamInfo.data_length!==t.uncompressedSize)throw new Error("Bug : uncompressed data size mismatch")}),e},getCompressedWorker:function(){return new i(n.Promise.resolve(this.compressedContent)).withStreamInfo("compressedSize",this.compressedSize).withStreamInfo("uncompressedSize",this.uncompressedSize).withStreamInfo("crc32",this.crc32).withStreamInfo("compression",this.compression)}},o.createWorkerFrom=function(e,t,r){return e.pipe(new s).pipe(new a("uncompressedSize")).pipe(t.compressWorker(r)).pipe(new a("compressedSize")).withStreamInfo("compression",t)},t.exports=o},{"./external":6,"./stream/Crc32Probe":25,"./stream/DataLengthProbe":26,"./stream/DataWorker":27}],3:[function(e,t,r){"use strict";var n=e("./stream/GenericWorker");r.STORE={magic:"\0\0",compressWorker:function(){return new n("STORE compression")},uncompressWorker:function(){return new n("STORE decompression")}},r.DEFLATE=e("./flate")},{"./flate":7,"./stream/GenericWorker":28}],4:[function(e,t,r){"use strict";var n=e("./utils");var o=function(){for(var e,t=[],r=0;r<256;r++){e=r;for(var n=0;n<8;n++)e=1&e?3988292384^e>>>1:e>>>1;t[r]=e}return t}();t.exports=function(e,t){return void 0!==e&&e.length?"string"!==n.getTypeOf(e)?function(e,t,r,n){var i=o,s=n+r;e^=-1;for(var a=n;a<s;a++)e=e>>>8^i[255&(e^t[a])];return-1^e}(0|t,e,e.length,0):function(e,t,r,n){var i=o,s=n+r;e^=-1;for(var a=n;a<s;a++)e=e>>>8^i[255&(e^t.charCodeAt(a))];return-1^e}(0|t,e,e.length,0):0}},{"./utils":32}],5:[function(e,t,r){"use strict";r.base64=!1,r.binary=!1,r.dir=!1,r.createFolders=!0,r.date=null,r.compression=null,r.compressionOptions=null,r.comment=null,r.unixPermissions=null,r.dosPermissions=null},{}],6:[function(e,t,r){"use strict";var n=null;n="undefined"!=typeof Promise?Promise:e("lie"),t.exports={Promise:n}},{lie:37}],7:[function(e,t,r){"use strict";var n="undefined"!=typeof Uint8Array&&"undefined"!=typeof Uint16Array&&"undefined"!=typeof Uint32Array,i=e("pako"),s=e("./utils"),a=e("./stream/GenericWorker"),o=n?"uint8array":"array";function h(e,t){a.call(this,"FlateWorker/"+e),this._pako=null,this._pakoAction=e,this._pakoOptions=t,this.meta={}}r.magic="\b\0",s.inherits(h,a),h.prototype.processChunk=function(e){this.meta=e.meta,null===this._pako&&this._createPako(),this._pako.push(s.transformTo(o,e.data),!1)},h.prototype.flush=function(){a.prototype.flush.call(this),null===this._pako&&this._createPako(),this._pako.push([],!0)},h.prototype.cleanUp=function(){a.prototype.cleanUp.call(this),this._pako=null},h.prototype._createPako=function(){this._pako=new i[this._pakoAction]({raw:!0,level:this._pakoOptions.level||-1});var t=this;this._pako.onData=function(e){t.push({data:e,meta:t.meta})}},r.compressWorker=function(e){return new h("Deflate",e)},r.uncompressWorker=function(){return new h("Inflate",{})}},{"./stream/GenericWorker":28,"./utils":32,pako:38}],8:[function(e,t,r){"use strict";function A(e,t){var r,n="";for(r=0;r<t;r++)n+=String.fromCharCode(255&e),e>>>=8;return n}function n(e,t,r,n,i,s){var a,o,h=e.file,u=e.compression,l=s!==O.utf8encode,f=I.transformTo("string",s(h.name)),c=I.transformTo("string",O.utf8encode(h.name)),d=h.comment,p=I.transformTo("string",s(d)),m=I.transformTo("string",O.utf8encode(d)),_=c.length!==h.name.length,g=m.length!==d.length,b="",v="",y="",w=h.dir,k=h.date,x={crc32:0,compressedSize:0,uncompressedSize:0};t&&!r||(x.crc32=e.crc32,x.compressedSize=e.compressedSize,x.uncompressedSize=e.uncompressedSize);var S=0;t&&(S|=8),l||!_&&!g||(S|=2048);var z=0,C=0;w&&(z|=16),"UNIX"===i?(C=798,z|=function(e,t){var r=e;return e||(r=t?16893:33204),(65535&r)<<16}(h.unixPermissions,w)):(C=20,z|=function(e){return 63&(e||0)}(h.dosPermissions)),a=k.getUTCHours(),a<<=6,a|=k.getUTCMinutes(),a<<=5,a|=k.getUTCSeconds()/2,o=k.getUTCFullYear()-1980,o<<=4,o|=k.getUTCMonth()+1,o<<=5,o|=k.getUTCDate(),_&&(v=A(1,1)+A(B(f),4)+c,b+="up"+A(v.length,2)+v),g&&(y=A(1,1)+A(B(p),4)+m,b+="uc"+A(y.length,2)+y);var E="";return E+="\n\0",E+=A(S,2),E+=u.magic,E+=A(a,2),E+=A(o,2),E+=A(x.crc32,4),E+=A(x.compressedSize,4),E+=A(x.uncompressedSize,4),E+=A(f.length,2),E+=A(b.length,2),{fileRecord:R.LOCAL_FILE_HEADER+E+f+b,dirRecord:R.CENTRAL_FILE_HEADER+A(C,2)+E+A(p.length,2)+"\0\0\0\0"+A(z,4)+A(n,4)+f+b+p}}var I=e("../utils"),i=e("../stream/GenericWorker"),O=e("../utf8"),B=e("../crc32"),R=e("../signature");function s(e,t,r,n){i.call(this,"ZipFileWorker"),this.bytesWritten=0,this.zipComment=t,this.zipPlatform=r,this.encodeFileName=n,this.streamFiles=e,this.accumulate=!1,this.contentBuffer=[],this.dirRecords=[],this.currentSourceOffset=0,this.entriesCount=0,this.currentFile=null,this._sources=[]}I.inherits(s,i),s.prototype.push=function(e){var t=e.meta.percent||0,r=this.entriesCount,n=this._sources.length;this.accumulate?this.contentBuffer.push(e):(this.bytesWritten+=e.data.length,i.prototype.push.call(this,{data:e.data,meta:{currentFile:this.currentFile,percent:r?(t+100*(r-n-1))/r:100}}))},s.prototype.openedSource=function(e){this.currentSourceOffset=this.bytesWritten,this.currentFile=e.file.name;var t=this.streamFiles&&!e.file.dir;if(t){var r=n(e,t,!1,this.currentSourceOffset,this.zipPlatform,this.encodeFileName);this.push({data:r.fileRecord,meta:{percent:0}})}else this.accumulate=!0},s.prototype.closedSource=function(e){this.accumulate=!1;var t=this.streamFiles&&!e.file.dir,r=n(e,t,!0,this.currentSourceOffset,this.zipPlatform,this.encodeFileName);if(this.dirRecords.push(r.dirRecord),t)this.push({data:function(e){return R.DATA_DESCRIPTOR+A(e.crc32,4)+A(e.compressedSize,4)+A(e.uncompressedSize,4)}(e),meta:{percent:100}});else for(this.push({data:r.fileRecord,meta:{percent:0}});this.contentBuffer.length;)this.push(this.contentBuffer.shift());this.currentFile=null},s.prototype.flush=function(){for(var e=this.bytesWritten,t=0;t<this.dirRecords.length;t++)this.push({data:this.dirRecords[t],meta:{percent:100}});var r=this.bytesWritten-e,n=function(e,t,r,n,i){var s=I.transformTo("string",i(n));return R.CENTRAL_DIRECTORY_END+"\0\0\0\0"+A(e,2)+A(e,2)+A(t,4)+A(r,4)+A(s.length,2)+s}(this.dirRecords.length,r,e,this.zipComment,this.encodeFileName);this.push({data:n,meta:{percent:100}})},s.prototype.prepareNextSource=function(){this.previous=this._sources.shift(),this.openedSource(this.previous.streamInfo),this.isPaused?this.previous.pause():this.previous.resume()},s.prototype.registerPrevious=function(e){this._sources.push(e);var t=this;return e.on("data",function(e){t.processChunk(e)}),e.on("end",function(){t.closedSource(t.previous.streamInfo),t._sources.length?t.prepareNextSource():t.end()}),e.on("error",function(e){t.error(e)}),this},s.prototype.resume=function(){return!!i.prototype.resume.call(this)&&(!this.previous&&this._sources.length?(this.prepareNextSource(),!0):this.previous||this._sources.length||this.generatedError?void 0:(this.end(),!0))},s.prototype.error=function(e){var t=this._sources;if(!i.prototype.error.call(this,e))return!1;for(var r=0;r<t.length;r++)try{t[r].error(e)}catch(e){}return!0},s.prototype.lock=function(){i.prototype.lock.call(this);for(var e=this._sources,t=0;t<e.length;t++)e[t].lock()},t.exports=s},{"../crc32":4,"../signature":23,"../stream/GenericWorker":28,"../utf8":31,"../utils":32}],9:[function(e,t,r){"use strict";var u=e("../compressions"),n=e("./ZipFileWorker");r.generateWorker=function(e,a,t){var o=new n(a.streamFiles,t,a.platform,a.encodeFileName),h=0;try{e.forEach(function(e,t){h++;var r=function(e,t){var r=e||t,n=u[r];if(!n)throw new Error(r+" is not a valid compression method !");return n}(t.options.compression,a.compression),n=t.options.compressionOptions||a.compressionOptions||{},i=t.dir,s=t.date;t._compressWorker(r,n).withStreamInfo("file",{name:e,dir:i,date:s,comment:t.comment||"",unixPermissions:t.unixPermissions,dosPermissions:t.dosPermissions}).pipe(o)}),o.entriesCount=h}catch(e){o.error(e)}return o}},{"../compressions":3,"./ZipFileWorker":8}],10:[function(e,t,r){"use strict";function n(){if(!(this instanceof n))return new n;if(arguments.length)throw new Error("The constructor with parameters has been removed in JSZip 3.0, please check the upgrade guide.");this.files=Object.create(null),this.comment=null,this.root="",this.clone=function(){var e=new n;for(var t in this)"function"!=typeof this[t]&&(e[t]=this[t]);return e}}(n.prototype=e("./object")).loadAsync=e("./load"),n.support=e("./support"),n.defaults=e("./defaults"),n.version="3.10.1",n.loadAsync=function(e,t){return(new n).loadAsync(e,t)},n.external=e("./external"),t.exports=n},{"./defaults":5,"./external":6,"./load":11,"./object":15,"./support":30}],11:[function(e,t,r){"use strict";var u=e("./utils"),i=e("./external"),n=e("./utf8"),s=e("./zipEntries"),a=e("./stream/Crc32Probe"),l=e("./nodejsUtils");function f(n){return new i.Promise(function(e,t){var r=n.decompressed.getContentWorker().pipe(new a);r.on("error",function(e){t(e)}).on("end",function(){r.streamInfo.crc32!==n.decompressed.crc32?t(new Error("Corrupted zip : CRC32 mismatch")):e()}).resume()})}t.exports=function(e,o){var h=this;return o=u.extend(o||{},{base64:!1,checkCRC32:!1,optimizedBinaryString:!1,createFolders:!1,decodeFileName:n.utf8decode}),l.isNode&&l.isStream(e)?i.Promise.reject(new Error("JSZip can't accept a stream when loading a zip file.")):u.prepareContent("the loaded zip file",e,!0,o.optimizedBinaryString,o.base64).then(function(e){var t=new s(o);return t.load(e),t}).then(function(e){var t=[i.Promise.resolve(e)],r=e.files;if(o.checkCRC32)for(var n=0;n<r.length;n++)t.push(f(r[n]));return i.Promise.all(t)}).then(function(e){for(var t=e.shift(),r=t.files,n=0;n<r.length;n++){var i=r[n],s=i.fileNameStr,a=u.resolve(i.fileNameStr);h.file(a,i.decompressed,{binary:!0,optimizedBinaryString:!0,date:i.date,dir:i.dir,comment:i.fileCommentStr.length?i.fileCommentStr:null,unixPermissions:i.unixPermissions,dosPermissions:i.dosPermissions,createFolders:o.createFolders}),i.dir||(h.file(a).unsafeOriginalName=s)}return t.zipComment.length&&(h.comment=t.zipComment),h})}},{"./external":6,"./nodejsUtils":14,"./stream/Crc32Probe":25,"./utf8":31,"./utils":32,"./zipEntries":33}],12:[function(e,t,r){"use strict";var n=e("../utils"),i=e("../stream/GenericWorker");function s(e,t){i.call(this,"Nodejs stream input adapter for "+e),this._upstreamEnded=!1,this._bindStream(t)}n.inherits(s,i),s.prototype._bindStream=function(e){var t=this;(this._stream=e).pause(),e.on("data",function(e){t.push({data:e,meta:{percent:0}})}).on("error",function(e){t.isPaused?this.generatedError=e:t.error(e)}).on("end",function(){t.isPaused?t._upstreamEnded=!0:t.end()})},s.prototype.pause=function(){return!!i.prototype.pause.call(this)&&(this._stream.pause(),!0)},s.prototype.resume=function(){return!!i.prototype.resume.call(this)&&(this._upstreamEnded?this.end():this._stream.resume(),!0)},t.exports=s},{"../stream/GenericWorker":28,"../utils":32}],13:[function(e,t,r){"use strict";var i=e("readable-stream").Readable;function n(e,t,r){i.call(this,t),this._helper=e;var n=this;e.on("data",function(e,t){n.push(e)||n._helper.pause(),r&&r(t)}).on("error",function(e){n.emit("error",e)}).on("end",function(){n.push(null)})}e("../utils").inherits(n,i),n.prototype._read=function(){this._helper.resume()},t.exports=n},{"../utils":32,"readable-stream":16}],14:[function(e,t,r){"use strict";t.exports={isNode:"undefined"!=typeof Buffer,newBufferFrom:function(e,t){if(Buffer.from&&Buffer.from!==Uint8Array.from)return Buffer.from(e,t);if("number"==typeof e)throw new Error('The "data" argument must not be a number');return new Buffer(e,t)},allocBuffer:function(e){if(Buffer.alloc)return Buffer.alloc(e);var t=new Buffer(e);return t.fill(0),t},isBuffer:function(e){return Buffer.isBuffer(e)},isStream:function(e){return e&&"function"==typeof e.on&&"function"==typeof e.pause&&"function"==typeof e.resume}}},{}],15:[function(e,t,r){"use strict";function s(e,t,r){var n,i=u.getTypeOf(t),s=u.extend(r||{},f);s.date=s.date||new Date,null!==s.compression&&(s.compression=s.compression.toUpperCase()),"string"==typeof s.unixPermissions&&(s.unixPermissions=parseInt(s.unixPermissions,8)),s.unixPermissions&&16384&s.unixPermissions&&(s.dir=!0),s.dosPermissions&&16&s.dosPermissions&&(s.dir=!0),s.dir&&(e=g(e)),s.createFolders&&(n=_(e))&&b.call(this,n,!0);var a="string"===i&&!1===s.binary&&!1===s.base64;r&&void 0!==r.binary||(s.binary=!a),(t instanceof c&&0===t.uncompressedSize||s.dir||!t||0===t.length)&&(s.base64=!1,s.binary=!0,t="",s.compression="STORE",i="string");var o=null;o=t instanceof c||t instanceof l?t:p.isNode&&p.isStream(t)?new m(e,t):u.prepareContent(e,t,s.binary,s.optimizedBinaryString,s.base64);var h=new d(e,o,s);this.files[e]=h}var i=e("./utf8"),u=e("./utils"),l=e("./stream/GenericWorker"),a=e("./stream/StreamHelper"),f=e("./defaults"),c=e("./compressedObject"),d=e("./zipObject"),o=e("./generate"),p=e("./nodejsUtils"),m=e("./nodejs/NodejsStreamInputAdapter"),_=function(e){"/"===e.slice(-1)&&(e=e.substring(0,e.length-1));var t=e.lastIndexOf("/");return 0<t?e.substring(0,t):""},g=function(e){return"/"!==e.slice(-1)&&(e+="/"),e},b=function(e,t){return t=void 0!==t?t:f.createFolders,e=g(e),this.files[e]||s.call(this,e,null,{dir:!0,createFolders:t}),this.files[e]};function h(e){return"[object RegExp]"===Object.prototype.toString.call(e)}var n={load:function(){throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.")},forEach:function(e){var t,r,n;for(t in this.files)n=this.files[t],(r=t.slice(this.root.length,t.length))&&t.slice(0,this.root.length)===this.root&&e(r,n)},filter:function(r){var n=[];return this.forEach(function(e,t){r(e,t)&&n.push(t)}),n},file:function(e,t,r){if(1!==arguments.length)return e=this.root+e,s.call(this,e,t,r),this;if(h(e)){var n=e;return this.filter(function(e,t){return!t.dir&&n.test(e)})}var i=this.files[this.root+e];return i&&!i.dir?i:null},folder:function(r){if(!r)return this;if(h(r))return this.filter(function(e,t){return t.dir&&r.test(e)});var e=this.root+r,t=b.call(this,e),n=this.clone();return n.root=t.name,n},remove:function(r){r=this.root+r;var e=this.files[r];if(e||("/"!==r.slice(-1)&&(r+="/"),e=this.files[r]),e&&!e.dir)delete this.files[r];else for(var t=this.filter(function(e,t){return t.name.slice(0,r.length)===r}),n=0;n<t.length;n++)delete this.files[t[n].name];return this},generate:function(){throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.")},generateInternalStream:function(e){var t,r={};try{if((r=u.extend(e||{},{streamFiles:!1,compression:"STORE",compressionOptions:null,type:"",platform:"DOS",comment:null,mimeType:"application/zip",encodeFileName:i.utf8encode})).type=r.type.toLowerCase(),r.compression=r.compression.toUpperCase(),"binarystring"===r.type&&(r.type="string"),!r.type)throw new Error("No output type specified.");u.checkSupport(r.type),"darwin"!==r.platform&&"freebsd"!==r.platform&&"linux"!==r.platform&&"sunos"!==r.platform||(r.platform="UNIX"),"win32"===r.platform&&(r.platform="DOS");var n=r.comment||this.comment||"";t=o.generateWorker(this,r,n)}catch(e){(t=new l("error")).error(e)}return new a(t,r.type||"string",r.mimeType)},generateAsync:function(e,t){return this.generateInternalStream(e).accumulate(t)},generateNodeStream:function(e,t){return(e=e||{}).type||(e.type="nodebuffer"),this.generateInternalStream(e).toNodejsStream(t)}};t.exports=n},{"./compressedObject":2,"./defaults":5,"./generate":9,"./nodejs/NodejsStreamInputAdapter":12,"./nodejsUtils":14,"./stream/GenericWorker":28,"./stream/StreamHelper":29,"./utf8":31,"./utils":32,"./zipObject":35}],16:[function(e,t,r){"use strict";t.exports=e("stream")},{stream:void 0}],17:[function(e,t,r){"use strict";var n=e("./DataReader");function i(e){n.call(this,e);for(var t=0;t<this.data.length;t++)e[t]=255&e[t]}e("../utils").inherits(i,n),i.prototype.byteAt=function(e){return this.data[this.zero+e]},i.prototype.lastIndexOfSignature=function(e){for(var t=e.charCodeAt(0),r=e.charCodeAt(1),n=e.charCodeAt(2),i=e.charCodeAt(3),s=this.length-4;0<=s;--s)if(this.data[s]===t&&this.data[s+1]===r&&this.data[s+2]===n&&this.data[s+3]===i)return s-this.zero;return-1},i.prototype.readAndCheckSignature=function(e){var t=e.charCodeAt(0),r=e.charCodeAt(1),n=e.charCodeAt(2),i=e.charCodeAt(3),s=this.readData(4);return t===s[0]&&r===s[1]&&n===s[2]&&i===s[3]},i.prototype.readData=function(e){if(this.checkOffset(e),0===e)return[];var t=this.data.slice(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./DataReader":18}],18:[function(e,t,r){"use strict";var n=e("../utils");function i(e){this.data=e,this.length=e.length,this.index=0,this.zero=0}i.prototype={checkOffset:function(e){this.checkIndex(this.index+e)},checkIndex:function(e){if(this.length<this.zero+e||e<0)throw new Error("End of data reached (data length = "+this.length+", asked index = "+e+"). Corrupted zip ?")},setIndex:function(e){this.checkIndex(e),this.index=e},skip:function(e){this.setIndex(this.index+e)},byteAt:function(){},readInt:function(e){var t,r=0;for(this.checkOffset(e),t=this.index+e-1;t>=this.index;t--)r=(r<<8)+this.byteAt(t);return this.index+=e,r},readString:function(e){return n.transformTo("string",this.readData(e))},readData:function(){},lastIndexOfSignature:function(){},readAndCheckSignature:function(){},readDate:function(){var e=this.readInt(4);return new Date(Date.UTC(1980+(e>>25&127),(e>>21&15)-1,e>>16&31,e>>11&31,e>>5&63,(31&e)<<1))}},t.exports=i},{"../utils":32}],19:[function(e,t,r){"use strict";var n=e("./Uint8ArrayReader");function i(e){n.call(this,e)}e("../utils").inherits(i,n),i.prototype.readData=function(e){this.checkOffset(e);var t=this.data.slice(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./Uint8ArrayReader":21}],20:[function(e,t,r){"use strict";var n=e("./DataReader");function i(e){n.call(this,e)}e("../utils").inherits(i,n),i.prototype.byteAt=function(e){return this.data.charCodeAt(this.zero+e)},i.prototype.lastIndexOfSignature=function(e){return this.data.lastIndexOf(e)-this.zero},i.prototype.readAndCheckSignature=function(e){return e===this.readData(4)},i.prototype.readData=function(e){this.checkOffset(e);var t=this.data.slice(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./DataReader":18}],21:[function(e,t,r){"use strict";var n=e("./ArrayReader");function i(e){n.call(this,e)}e("../utils").inherits(i,n),i.prototype.readData=function(e){if(this.checkOffset(e),0===e)return new Uint8Array(0);var t=this.data.subarray(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./ArrayReader":17}],22:[function(e,t,r){"use strict";var n=e("../utils"),i=e("../support"),s=e("./ArrayReader"),a=e("./StringReader"),o=e("./NodeBufferReader"),h=e("./Uint8ArrayReader");t.exports=function(e){var t=n.getTypeOf(e);return n.checkSupport(t),"string"!==t||i.uint8array?"nodebuffer"===t?new o(e):i.uint8array?new h(n.transformTo("uint8array",e)):new s(n.transformTo("array",e)):new a(e)}},{"../support":30,"../utils":32,"./ArrayReader":17,"./NodeBufferReader":19,"./StringReader":20,"./Uint8ArrayReader":21}],23:[function(e,t,r){"use strict";r.LOCAL_FILE_HEADER="PK",r.CENTRAL_FILE_HEADER="PK",r.CENTRAL_DIRECTORY_END="PK",r.ZIP64_CENTRAL_DIRECTORY_LOCATOR="PK",r.ZIP64_CENTRAL_DIRECTORY_END="PK",r.DATA_DESCRIPTOR="PK\b"},{}],24:[function(e,t,r){"use strict";var n=e("./GenericWorker"),i=e("../utils");function s(e){n.call(this,"ConvertWorker to "+e),this.destType=e}i.inherits(s,n),s.prototype.processChunk=function(e){this.push({data:i.transformTo(this.destType,e.data),meta:e.meta})},t.exports=s},{"../utils":32,"./GenericWorker":28}],25:[function(e,t,r){"use strict";var n=e("./GenericWorker"),i=e("../crc32");function s(){n.call(this,"Crc32Probe"),this.withStreamInfo("crc32",0)}e("../utils").inherits(s,n),s.prototype.processChunk=function(e){this.streamInfo.crc32=i(e.data,this.streamInfo.crc32||0),this.push(e)},t.exports=s},{"../crc32":4,"../utils":32,"./GenericWorker":28}],26:[function(e,t,r){"use strict";var n=e("../utils"),i=e("./GenericWorker");function s(e){i.call(this,"DataLengthProbe for "+e),this.propName=e,this.withStreamInfo(e,0)}n.inherits(s,i),s.prototype.processChunk=function(e){if(e){var t=this.streamInfo[this.propName]||0;this.streamInfo[this.propName]=t+e.data.length}i.prototype.processChunk.call(this,e)},t.exports=s},{"../utils":32,"./GenericWorker":28}],27:[function(e,t,r){"use strict";var n=e("../utils"),i=e("./GenericWorker");function s(e){i.call(this,"DataWorker");var t=this;this.dataIsReady=!1,this.index=0,this.max=0,this.data=null,this.type="",this._tickScheduled=!1,e.then(function(e){t.dataIsReady=!0,t.data=e,t.max=e&&e.length||0,t.type=n.getTypeOf(e),t.isPaused||t._tickAndRepeat()},function(e){t.error(e)})}n.inherits(s,i),s.prototype.cleanUp=function(){i.prototype.cleanUp.call(this),this.data=null},s.prototype.resume=function(){return!!i.prototype.resume.call(this)&&(!this._tickScheduled&&this.dataIsReady&&(this._tickScheduled=!0,n.delay(this._tickAndRepeat,[],this)),!0)},s.prototype._tickAndRepeat=function(){this._tickScheduled=!1,this.isPaused||this.isFinished||(this._tick(),this.isFinished||(n.delay(this._tickAndRepeat,[],this),this._tickScheduled=!0))},s.prototype._tick=function(){if(this.isPaused||this.isFinished)return!1;var e=null,t=Math.min(this.max,this.index+16384);if(this.index>=this.max)return this.end();switch(this.type){case"string":e=this.data.substring(this.index,t);break;case"uint8array":e=this.data.subarray(this.index,t);break;case"array":case"nodebuffer":e=this.data.slice(this.index,t)}return this.index=t,this.push({data:e,meta:{percent:this.max?this.index/this.max*100:0}})},t.exports=s},{"../utils":32,"./GenericWorker":28}],28:[function(e,t,r){"use strict";function n(e){this.name=e||"default",this.streamInfo={},this.generatedError=null,this.extraStreamInfo={},this.isPaused=!0,this.isFinished=!1,this.isLocked=!1,this._listeners={data:[],end:[],error:[]},this.previous=null}n.prototype={push:function(e){this.emit("data",e)},end:function(){if(this.isFinished)return!1;this.flush();try{this.emit("end"),this.cleanUp(),this.isFinished=!0}catch(e){this.emit("error",e)}return!0},error:function(e){return!this.isFinished&&(this.isPaused?this.generatedError=e:(this.isFinished=!0,this.emit("error",e),this.previous&&this.previous.error(e),this.cleanUp()),!0)},on:function(e,t){return this._listeners[e].push(t),this},cleanUp:function(){this.streamInfo=this.generatedError=this.extraStreamInfo=null,this._listeners=[]},emit:function(e,t){if(this._listeners[e])for(var r=0;r<this._listeners[e].length;r++)this._listeners[e][r].call(this,t)},pipe:function(e){return e.registerPrevious(this)},registerPrevious:function(e){if(this.isLocked)throw new Error("The stream '"+this+"' has already been used.");this.streamInfo=e.streamInfo,this.mergeStreamInfo(),this.previous=e;var t=this;return e.on("data",function(e){t.processChunk(e)}),e.on("end",function(){t.end()}),e.on("error",function(e){t.error(e)}),this},pause:function(){return!this.isPaused&&!this.isFinished&&(this.isPaused=!0,this.previous&&this.previous.pause(),!0)},resume:function(){if(!this.isPaused||this.isFinished)return!1;var e=this.isPaused=!1;return this.generatedError&&(this.error(this.generatedError),e=!0),this.previous&&this.previous.resume(),!e},flush:function(){},processChunk:function(e){this.push(e)},withStreamInfo:function(e,t){return this.extraStreamInfo[e]=t,this.mergeStreamInfo(),this},mergeStreamInfo:function(){for(var e in this.extraStreamInfo)Object.prototype.hasOwnProperty.call(this.extraStreamInfo,e)&&(this.streamInfo[e]=this.extraStreamInfo[e])},lock:function(){if(this.isLocked)throw new Error("The stream '"+this+"' has already been used.");this.isLocked=!0,this.previous&&this.previous.lock()},toString:function(){var e="Worker "+this.name;return this.previous?this.previous+" -> "+e:e}},t.exports=n},{}],29:[function(e,t,r){"use strict";var h=e("../utils"),i=e("./ConvertWorker"),s=e("./GenericWorker"),u=e("../base64"),n=e("../support"),a=e("../external"),o=null;if(n.nodestream)try{o=e("../nodejs/NodejsStreamOutputAdapter")}catch(e){}function l(e,o){return new a.Promise(function(t,r){var n=[],i=e._internalType,s=e._outputType,a=e._mimeType;e.on("data",function(e,t){n.push(e),o&&o(t)}).on("error",function(e){n=[],r(e)}).on("end",function(){try{var e=function(e,t,r){switch(e){case"blob":return h.newBlob(h.transformTo("arraybuffer",t),r);case"base64":return u.encode(t);default:return h.transformTo(e,t)}}(s,function(e,t){var r,n=0,i=null,s=0;for(r=0;r<t.length;r++)s+=t[r].length;switch(e){case"string":return t.join("");case"array":return Array.prototype.concat.apply([],t);case"uint8array":for(i=new Uint8Array(s),r=0;r<t.length;r++)i.set(t[r],n),n+=t[r].length;return i;case"nodebuffer":return Buffer.concat(t);default:throw new Error("concat : unsupported type '"+e+"'")}}(i,n),a);t(e)}catch(e){r(e)}n=[]}).resume()})}function f(e,t,r){var n=t;switch(t){case"blob":case"arraybuffer":n="uint8array";break;case"base64":n="string"}try{this._internalType=n,this._outputType=t,this._mimeType=r,h.checkSupport(n),this._worker=e.pipe(new i(n)),e.lock()}catch(e){this._worker=new s("error"),this._worker.error(e)}}f.prototype={accumulate:function(e){return l(this,e)},on:function(e,t){var r=this;return"data"===e?this._worker.on(e,function(e){t.call(r,e.data,e.meta)}):this._worker.on(e,function(){h.delay(t,arguments,r)}),this},resume:function(){return h.delay(this._worker.resume,[],this._worker),this},pause:function(){return this._worker.pause(),this},toNodejsStream:function(e){if(h.checkSupport("nodestream"),"nodebuffer"!==this._outputType)throw new Error(this._outputType+" is not supported by this method");return new o(this,{objectMode:"nodebuffer"!==this._outputType},e)}},t.exports=f},{"../base64":1,"../external":6,"../nodejs/NodejsStreamOutputAdapter":13,"../support":30,"../utils":32,"./ConvertWorker":24,"./GenericWorker":28}],30:[function(e,t,r){"use strict";if(r.base64=!0,r.array=!0,r.string=!0,r.arraybuffer="undefined"!=typeof ArrayBuffer&&"undefined"!=typeof Uint8Array,r.nodebuffer="undefined"!=typeof Buffer,r.uint8array="undefined"!=typeof Uint8Array,"undefined"==typeof ArrayBuffer)r.blob=!1;else{var n=new ArrayBuffer(0);try{r.blob=0===new Blob([n],{type:"application/zip"}).size}catch(e){try{var i=new(self.BlobBuilder||self.WebKitBlobBuilder||self.MozBlobBuilder||self.MSBlobBuilder);i.append(n),r.blob=0===i.getBlob("application/zip").size}catch(e){r.blob=!1}}}try{r.nodestream=!!e("readable-stream").Readable}catch(e){r.nodestream=!1}},{"readable-stream":16}],31:[function(e,t,s){"use strict";for(var o=e("./utils"),h=e("./support"),r=e("./nodejsUtils"),n=e("./stream/GenericWorker"),u=new Array(256),i=0;i<256;i++)u[i]=252<=i?6:248<=i?5:240<=i?4:224<=i?3:192<=i?2:1;u[254]=u[254]=1;function a(){n.call(this,"utf-8 decode"),this.leftOver=null}function l(){n.call(this,"utf-8 encode")}s.utf8encode=function(e){return h.nodebuffer?r.newBufferFrom(e,"utf-8"):function(e){var t,r,n,i,s,a=e.length,o=0;for(i=0;i<a;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),o+=r<128?1:r<2048?2:r<65536?3:4;for(t=h.uint8array?new Uint8Array(o):new Array(o),i=s=0;s<o;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),r<128?t[s++]=r:(r<2048?t[s++]=192|r>>>6:(r<65536?t[s++]=224|r>>>12:(t[s++]=240|r>>>18,t[s++]=128|r>>>12&63),t[s++]=128|r>>>6&63),t[s++]=128|63&r);return t}(e)},s.utf8decode=function(e){return h.nodebuffer?o.transformTo("nodebuffer",e).toString("utf-8"):function(e){var t,r,n,i,s=e.length,a=new Array(2*s);for(t=r=0;t<s;)if((n=e[t++])<128)a[r++]=n;else if(4<(i=u[n]))a[r++]=65533,t+=i-1;else{for(n&=2===i?31:3===i?15:7;1<i&&t<s;)n=n<<6|63&e[t++],i--;1<i?a[r++]=65533:n<65536?a[r++]=n:(n-=65536,a[r++]=55296|n>>10&1023,a[r++]=56320|1023&n)}return a.length!==r&&(a.subarray?a=a.subarray(0,r):a.length=r),o.applyFromCharCode(a)}(e=o.transformTo(h.uint8array?"uint8array":"array",e))},o.inherits(a,n),a.prototype.processChunk=function(e){var t=o.transformTo(h.uint8array?"uint8array":"array",e.data);if(this.leftOver&&this.leftOver.length){if(h.uint8array){var r=t;(t=new Uint8Array(r.length+this.leftOver.length)).set(this.leftOver,0),t.set(r,this.leftOver.length)}else t=this.leftOver.concat(t);this.leftOver=null}var n=function(e,t){var r;for((t=t||e.length)>e.length&&(t=e.length),r=t-1;0<=r&&128==(192&e[r]);)r--;return r<0?t:0===r?t:r+u[e[r]]>t?r:t}(t),i=t;n!==t.length&&(h.uint8array?(i=t.subarray(0,n),this.leftOver=t.subarray(n,t.length)):(i=t.slice(0,n),this.leftOver=t.slice(n,t.length))),this.push({data:s.utf8decode(i),meta:e.meta})},a.prototype.flush=function(){this.leftOver&&this.leftOver.length&&(this.push({data:s.utf8decode(this.leftOver),meta:{}}),this.leftOver=null)},s.Utf8DecodeWorker=a,o.inherits(l,n),l.prototype.processChunk=function(e){this.push({data:s.utf8encode(e.data),meta:e.meta})},s.Utf8EncodeWorker=l},{"./nodejsUtils":14,"./stream/GenericWorker":28,"./support":30,"./utils":32}],32:[function(e,t,a){"use strict";var o=e("./support"),h=e("./base64"),r=e("./nodejsUtils"),u=e("./external");function n(e){return e}function l(e,t){for(var r=0;r<e.length;++r)t[r]=255&e.charCodeAt(r);return t}e("setimmediate"),a.newBlob=function(t,r){a.checkSupport("blob");try{return new Blob([t],{type:r})}catch(e){try{var n=new(self.BlobBuilder||self.WebKitBlobBuilder||self.MozBlobBuilder||self.MSBlobBuilder);return n.append(t),n.getBlob(r)}catch(e){throw new Error("Bug : can't construct the Blob.")}}};var i={stringifyByChunk:function(e,t,r){var n=[],i=0,s=e.length;if(s<=r)return String.fromCharCode.apply(null,e);for(;i<s;)"array"===t||"nodebuffer"===t?n.push(String.fromCharCode.apply(null,e.slice(i,Math.min(i+r,s)))):n.push(String.fromCharCode.apply(null,e.subarray(i,Math.min(i+r,s)))),i+=r;return n.join("")},stringifyByChar:function(e){for(var t="",r=0;r<e.length;r++)t+=String.fromCharCode(e[r]);return t},applyCanBeUsed:{uint8array:function(){try{return o.uint8array&&1===String.fromCharCode.apply(null,new Uint8Array(1)).length}catch(e){return!1}}(),nodebuffer:function(){try{return o.nodebuffer&&1===String.fromCharCode.apply(null,r.allocBuffer(1)).length}catch(e){return!1}}()}};function s(e){var t=65536,r=a.getTypeOf(e),n=!0;if("uint8array"===r?n=i.applyCanBeUsed.uint8array:"nodebuffer"===r&&(n=i.applyCanBeUsed.nodebuffer),n)for(;1<t;)try{return i.stringifyByChunk(e,r,t)}catch(e){t=Math.floor(t/2)}return i.stringifyByChar(e)}function f(e,t){for(var r=0;r<e.length;r++)t[r]=e[r];return t}a.applyFromCharCode=s;var c={};c.string={string:n,array:function(e){return l(e,new Array(e.length))},arraybuffer:function(e){return c.string.uint8array(e).buffer},uint8array:function(e){return l(e,new Uint8Array(e.length))},nodebuffer:function(e){return l(e,r.allocBuffer(e.length))}},c.array={string:s,array:n,arraybuffer:function(e){return new Uint8Array(e).buffer},uint8array:function(e){return new Uint8Array(e)},nodebuffer:function(e){return r.newBufferFrom(e)}},c.arraybuffer={string:function(e){return s(new Uint8Array(e))},array:function(e){return f(new Uint8Array(e),new Array(e.byteLength))},arraybuffer:n,uint8array:function(e){return new Uint8Array(e)},nodebuffer:function(e){return r.newBufferFrom(new Uint8Array(e))}},c.uint8array={string:s,array:function(e){return f(e,new Array(e.length))},arraybuffer:function(e){return e.buffer},uint8array:n,nodebuffer:function(e){return r.newBufferFrom(e)}},c.nodebuffer={string:s,array:function(e){return f(e,new Array(e.length))},arraybuffer:function(e){return c.nodebuffer.uint8array(e).buffer},uint8array:function(e){return f(e,new Uint8Array(e.length))},nodebuffer:n},a.transformTo=function(e,t){if(t=t||"",!e)return t;a.checkSupport(e);var r=a.getTypeOf(t);return c[r][e](t)},a.resolve=function(e){for(var t=e.split("/"),r=[],n=0;n<t.length;n++){var i=t[n];"."===i||""===i&&0!==n&&n!==t.length-1||(".."===i?r.pop():r.push(i))}return r.join("/")},a.getTypeOf=function(e){return"string"==typeof e?"string":"[object Array]"===Object.prototype.toString.call(e)?"array":o.nodebuffer&&r.isBuffer(e)?"nodebuffer":o.uint8array&&e instanceof Uint8Array?"uint8array":o.arraybuffer&&e instanceof ArrayBuffer?"arraybuffer":void 0},a.checkSupport=function(e){if(!o[e.toLowerCase()])throw new Error(e+" is not supported by this platform")},a.MAX_VALUE_16BITS=65535,a.MAX_VALUE_32BITS=-1,a.pretty=function(e){var t,r,n="";for(r=0;r<(e||"").length;r++)n+="\\x"+((t=e.charCodeAt(r))<16?"0":"")+t.toString(16).toUpperCase();return n},a.delay=function(e,t,r){setImmediate(function(){e.apply(r||null,t||[])})},a.inherits=function(e,t){function r(){}r.prototype=t.prototype,e.prototype=new r},a.extend=function(){var e,t,r={};for(e=0;e<arguments.length;e++)for(t in arguments[e])Object.prototype.hasOwnProperty.call(arguments[e],t)&&void 0===r[t]&&(r[t]=arguments[e][t]);return r},a.prepareContent=function(r,e,n,i,s){return u.Promise.resolve(e).then(function(n){return o.blob&&(n instanceof Blob||-1!==["[object File]","[object Blob]"].indexOf(Object.prototype.toString.call(n)))&&"undefined"!=typeof FileReader?new u.Promise(function(t,r){var e=new FileReader;e.onload=function(e){t(e.target.result)},e.onerror=function(e){r(e.target.error)},e.readAsArrayBuffer(n)}):n}).then(function(e){var t=a.getTypeOf(e);return t?("arraybuffer"===t?e=a.transformTo("uint8array",e):"string"===t&&(s?e=h.decode(e):n&&!0!==i&&(e=function(e){return l(e,o.uint8array?new Uint8Array(e.length):new Array(e.length))}(e))),e):u.Promise.reject(new Error("Can't read the data of '"+r+"'. Is it in a supported JavaScript type (String, Blob, ArrayBuffer, etc) ?"))})}},{"./base64":1,"./external":6,"./nodejsUtils":14,"./support":30,setimmediate:54}],33:[function(e,t,r){"use strict";var n=e("./reader/readerFor"),i=e("./utils"),s=e("./signature"),a=e("./zipEntry"),o=e("./support");function h(e){this.files=[],this.loadOptions=e}h.prototype={checkSignature:function(e){if(!this.reader.readAndCheckSignature(e)){this.reader.index-=4;var t=this.reader.readString(4);throw new Error("Corrupted zip or bug: unexpected signature ("+i.pretty(t)+", expected "+i.pretty(e)+")")}},isSignature:function(e,t){var r=this.reader.index;this.reader.setIndex(e);var n=this.reader.readString(4)===t;return this.reader.setIndex(r),n},readBlockEndOfCentral:function(){this.diskNumber=this.reader.readInt(2),this.diskWithCentralDirStart=this.reader.readInt(2),this.centralDirRecordsOnThisDisk=this.reader.readInt(2),this.centralDirRecords=this.reader.readInt(2),this.centralDirSize=this.reader.readInt(4),this.centralDirOffset=this.reader.readInt(4),this.zipCommentLength=this.reader.readInt(2);var e=this.reader.readData(this.zipCommentLength),t=o.uint8array?"uint8array":"array",r=i.transformTo(t,e);this.zipComment=this.loadOptions.decodeFileName(r)},readBlockZip64EndOfCentral:function(){this.zip64EndOfCentralSize=this.reader.readInt(8),this.reader.skip(4),this.diskNumber=this.reader.readInt(4),this.diskWithCentralDirStart=this.reader.readInt(4),this.centralDirRecordsOnThisDisk=this.reader.readInt(8),this.centralDirRecords=this.reader.readInt(8),this.centralDirSize=this.reader.readInt(8),this.centralDirOffset=this.reader.readInt(8),this.zip64ExtensibleData={};for(var e,t,r,n=this.zip64EndOfCentralSize-44;0<n;)e=this.reader.readInt(2),t=this.reader.readInt(4),r=this.reader.readData(t),this.zip64ExtensibleData[e]={id:e,length:t,value:r}},readBlockZip64EndOfCentralLocator:function(){if(this.diskWithZip64CentralDirStart=this.reader.readInt(4),this.relativeOffsetEndOfZip64CentralDir=this.reader.readInt(8),this.disksCount=this.reader.readInt(4),1<this.disksCount)throw new Error("Multi-volumes zip are not supported")},readLocalFiles:function(){var e,t;for(e=0;e<this.files.length;e++)t=this.files[e],this.reader.setIndex(t.localHeaderOffset),this.checkSignature(s.LOCAL_FILE_HEADER),t.readLocalPart(this.reader),t.handleUTF8(),t.processAttributes()},readCentralDir:function(){var e;for(this.reader.setIndex(this.centralDirOffset);this.reader.readAndCheckSignature(s.CENTRAL_FILE_HEADER);)(e=new a({zip64:this.zip64},this.loadOptions)).readCentralPart(this.reader),this.files.push(e);if(this.centralDirRecords!==this.files.length&&0!==this.centralDirRecords&&0===this.files.length)throw new Error("Corrupted zip or bug: expected "+this.centralDirRecords+" records in central dir, got "+this.files.length)},readEndOfCentral:function(){var e=this.reader.lastIndexOfSignature(s.CENTRAL_DIRECTORY_END);if(e<0)throw!this.isSignature(0,s.LOCAL_FILE_HEADER)?new Error("Can't find end of central directory : is this a zip file ? If it is, see https://stuk.github.io/jszip/documentation/howto/read_zip.html"):new Error("Corrupted zip: can't find end of central directory");this.reader.setIndex(e);var t=e;if(this.checkSignature(s.CENTRAL_DIRECTORY_END),this.readBlockEndOfCentral(),this.diskNumber===i.MAX_VALUE_16BITS||this.diskWithCentralDirStart===i.MAX_VALUE_16BITS||this.centralDirRecordsOnThisDisk===i.MAX_VALUE_16BITS||this.centralDirRecords===i.MAX_VALUE_16BITS||this.centralDirSize===i.MAX_VALUE_32BITS||this.centralDirOffset===i.MAX_VALUE_32BITS){if(this.zip64=!0,(e=this.reader.lastIndexOfSignature(s.ZIP64_CENTRAL_DIRECTORY_LOCATOR))<0)throw new Error("Corrupted zip: can't find the ZIP64 end of central directory locator");if(this.reader.setIndex(e),this.checkSignature(s.ZIP64_CENTRAL_DIRECTORY_LOCATOR),this.readBlockZip64EndOfCentralLocator(),!this.isSignature(this.relativeOffsetEndOfZip64CentralDir,s.ZIP64_CENTRAL_DIRECTORY_END)&&(this.relativeOffsetEndOfZip64CentralDir=this.reader.lastIndexOfSignature(s.ZIP64_CENTRAL_DIRECTORY_END),this.relativeOffsetEndOfZip64CentralDir<0))throw new Error("Corrupted zip: can't find the ZIP64 end of central directory");this.reader.setIndex(this.relativeOffsetEndOfZip64CentralDir),this.checkSignature(s.ZIP64_CENTRAL_DIRECTORY_END),this.readBlockZip64EndOfCentral()}var r=this.centralDirOffset+this.centralDirSize;this.zip64&&(r+=20,r+=12+this.zip64EndOfCentralSize);var n=t-r;if(0<n)this.isSignature(t,s.CENTRAL_FILE_HEADER)||(this.reader.zero=n);else if(n<0)throw new Error("Corrupted zip: missing "+Math.abs(n)+" bytes.")},prepareReader:function(e){this.reader=n(e)},load:function(e){this.prepareReader(e),this.readEndOfCentral(),this.readCentralDir(),this.readLocalFiles()}},t.exports=h},{"./reader/readerFor":22,"./signature":23,"./support":30,"./utils":32,"./zipEntry":34}],34:[function(e,t,r){"use strict";var n=e("./reader/readerFor"),s=e("./utils"),i=e("./compressedObject"),a=e("./crc32"),o=e("./utf8"),h=e("./compressions"),u=e("./support");function l(e,t){this.options=e,this.loadOptions=t}l.prototype={isEncrypted:function(){return 1==(1&this.bitFlag)},useUTF8:function(){return 2048==(2048&this.bitFlag)},readLocalPart:function(e){var t,r;if(e.skip(22),this.fileNameLength=e.readInt(2),r=e.readInt(2),this.fileName=e.readData(this.fileNameLength),e.skip(r),-1===this.compressedSize||-1===this.uncompressedSize)throw new Error("Bug or corrupted zip : didn't get enough information from the central directory (compressedSize === -1 || uncompressedSize === -1)");if(null===(t=function(e){for(var t in h)if(Object.prototype.hasOwnProperty.call(h,t)&&h[t].magic===e)return h[t];return null}(this.compressionMethod)))throw new Error("Corrupted zip : compression "+s.pretty(this.compressionMethod)+" unknown (inner file : "+s.transformTo("string",this.fileName)+")");this.decompressed=new i(this.compressedSize,this.uncompressedSize,this.crc32,t,e.readData(this.compressedSize))},readCentralPart:function(e){this.versionMadeBy=e.readInt(2),e.skip(2),this.bitFlag=e.readInt(2),this.compressionMethod=e.readString(2),this.date=e.readDate(),this.crc32=e.readInt(4),this.compressedSize=e.readInt(4),this.uncompressedSize=e.readInt(4);var t=e.readInt(2);if(this.extraFieldsLength=e.readInt(2),this.fileCommentLength=e.readInt(2),this.diskNumberStart=e.readInt(2),this.internalFileAttributes=e.readInt(2),this.externalFileAttributes=e.readInt(4),this.localHeaderOffset=e.readInt(4),this.isEncrypted())throw new Error("Encrypted zip are not supported");e.skip(t),this.readExtraFields(e),this.parseZIP64ExtraField(e),this.fileComment=e.readData(this.fileCommentLength)},processAttributes:function(){this.unixPermissions=null,this.dosPermissions=null;var e=this.versionMadeBy>>8;this.dir=!!(16&this.externalFileAttributes),0==e&&(this.dosPermissions=63&this.externalFileAttributes),3==e&&(this.unixPermissions=this.externalFileAttributes>>16&65535),this.dir||"/"!==this.fileNameStr.slice(-1)||(this.dir=!0)},parseZIP64ExtraField:function(){if(this.extraFields[1]){var e=n(this.extraFields[1].value);this.uncompressedSize===s.MAX_VALUE_32BITS&&(this.uncompressedSize=e.readInt(8)),this.compressedSize===s.MAX_VALUE_32BITS&&(this.compressedSize=e.readInt(8)),this.localHeaderOffset===s.MAX_VALUE_32BITS&&(this.localHeaderOffset=e.readInt(8)),this.diskNumberStart===s.MAX_VALUE_32BITS&&(this.diskNumberStart=e.readInt(4))}},readExtraFields:function(e){var t,r,n,i=e.index+this.extraFieldsLength;for(this.extraFields||(this.extraFields={});e.index+4<i;)t=e.readInt(2),r=e.readInt(2),n=e.readData(r),this.extraFields[t]={id:t,length:r,value:n};e.setIndex(i)},handleUTF8:function(){var e=u.uint8array?"uint8array":"array";if(this.useUTF8())this.fileNameStr=o.utf8decode(this.fileName),this.fileCommentStr=o.utf8decode(this.fileComment);else{var t=this.findExtraFieldUnicodePath();if(null!==t)this.fileNameStr=t;else{var r=s.transformTo(e,this.fileName);this.fileNameStr=this.loadOptions.decodeFileName(r)}var n=this.findExtraFieldUnicodeComment();if(null!==n)this.fileCommentStr=n;else{var i=s.transformTo(e,this.fileComment);this.fileCommentStr=this.loadOptions.decodeFileName(i)}}},findExtraFieldUnicodePath:function(){var e=this.extraFields[28789];if(e){var t=n(e.value);return 1!==t.readInt(1)?null:a(this.fileName)!==t.readInt(4)?null:o.utf8decode(t.readData(e.length-5))}return null},findExtraFieldUnicodeComment:function(){var e=this.extraFields[25461];if(e){var t=n(e.value);return 1!==t.readInt(1)?null:a(this.fileComment)!==t.readInt(4)?null:o.utf8decode(t.readData(e.length-5))}return null}},t.exports=l},{"./compressedObject":2,"./compressions":3,"./crc32":4,"./reader/readerFor":22,"./support":30,"./utf8":31,"./utils":32}],35:[function(e,t,r){"use strict";function n(e,t,r){this.name=e,this.dir=r.dir,this.date=r.date,this.comment=r.comment,this.unixPermissions=r.unixPermissions,this.dosPermissions=r.dosPermissions,this._data=t,this._dataBinary=r.binary,this.options={compression:r.compression,compressionOptions:r.compressionOptions}}var s=e("./stream/StreamHelper"),i=e("./stream/DataWorker"),a=e("./utf8"),o=e("./compressedObject"),h=e("./stream/GenericWorker");n.prototype={internalStream:function(e){var t=null,r="string";try{if(!e)throw new Error("No output type specified.");var n="string"===(r=e.toLowerCase())||"text"===r;"binarystring"!==r&&"text"!==r||(r="string"),t=this._decompressWorker();var i=!this._dataBinary;i&&!n&&(t=t.pipe(new a.Utf8EncodeWorker)),!i&&n&&(t=t.pipe(new a.Utf8DecodeWorker))}catch(e){(t=new h("error")).error(e)}return new s(t,r,"")},async:function(e,t){return this.internalStream(e).accumulate(t)},nodeStream:function(e,t){return this.internalStream(e||"nodebuffer").toNodejsStream(t)},_compressWorker:function(e,t){if(this._data instanceof o&&this._data.compression.magic===e.magic)return this._data.getCompressedWorker();var r=this._decompressWorker();return this._dataBinary||(r=r.pipe(new a.Utf8EncodeWorker)),o.createWorkerFrom(r,e,t)},_decompressWorker:function(){return this._data instanceof o?this._data.getContentWorker():this._data instanceof h?this._data:new i(this._data)}};for(var u=["asText","asBinary","asNodeBuffer","asUint8Array","asArrayBuffer"],l=function(){throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.")},f=0;f<u.length;f++)n.prototype[u[f]]=l;t.exports=n},{"./compressedObject":2,"./stream/DataWorker":27,"./stream/GenericWorker":28,"./stream/StreamHelper":29,"./utf8":31}],36:[function(e,l,t){(function(t){"use strict";var r,n,e=t.MutationObserver||t.WebKitMutationObserver;if(e){var i=0,s=new e(u),a=t.document.createTextNode("");s.observe(a,{characterData:!0}),r=function(){a.data=i=++i%2}}else if(t.setImmediate||void 0===t.MessageChannel)r="document"in t&&"onreadystatechange"in t.document.createElement("script")?function(){var e=t.document.createElement("script");e.onreadystatechange=function(){u(),e.onreadystatechange=null,e.parentNode.removeChild(e),e=null},t.document.documentElement.appendChild(e)}:function(){setTimeout(u,0)};else{var o=new t.MessageChannel;o.port1.onmessage=u,r=function(){o.port2.postMessage(0)}}var h=[];function u(){var e,t;n=!0;for(var r=h.length;r;){for(t=h,h=[],e=-1;++e<r;)t[e]();r=h.length}n=!1}l.exports=function(e){1!==h.push(e)||n||r()}}).call(this,"undefined"!=typeof __webpack_require__.g?__webpack_require__.g:"undefined"!=typeof self?self:"undefined"!=typeof window?window:{})},{}],37:[function(e,t,r){"use strict";var i=e("immediate");function u(){}var l={},s=["REJECTED"],a=["FULFILLED"],n=["PENDING"];function o(e){if("function"!=typeof e)throw new TypeError("resolver must be a function");this.state=n,this.queue=[],this.outcome=void 0,e!==u&&d(this,e)}function h(e,t,r){this.promise=e,"function"==typeof t&&(this.onFulfilled=t,this.callFulfilled=this.otherCallFulfilled),"function"==typeof r&&(this.onRejected=r,this.callRejected=this.otherCallRejected)}function f(t,r,n){i(function(){var e;try{e=r(n)}catch(e){return l.reject(t,e)}e===t?l.reject(t,new TypeError("Cannot resolve promise with itself")):l.resolve(t,e)})}function c(e){var t=e&&e.then;if(e&&("object"==typeof e||"function"==typeof e)&&"function"==typeof t)return function(){t.apply(e,arguments)}}function d(t,e){var r=!1;function n(e){r||(r=!0,l.reject(t,e))}function i(e){r||(r=!0,l.resolve(t,e))}var s=p(function(){e(i,n)});"error"===s.status&&n(s.value)}function p(e,t){var r={};try{r.value=e(t),r.status="success"}catch(e){r.status="error",r.value=e}return r}(t.exports=o).prototype.finally=function(t){if("function"!=typeof t)return this;var r=this.constructor;return this.then(function(e){return r.resolve(t()).then(function(){return e})},function(e){return r.resolve(t()).then(function(){throw e})})},o.prototype.catch=function(e){return this.then(null,e)},o.prototype.then=function(e,t){if("function"!=typeof e&&this.state===a||"function"!=typeof t&&this.state===s)return this;var r=new this.constructor(u);this.state!==n?f(r,this.state===a?e:t,this.outcome):this.queue.push(new h(r,e,t));return r},h.prototype.callFulfilled=function(e){l.resolve(this.promise,e)},h.prototype.otherCallFulfilled=function(e){f(this.promise,this.onFulfilled,e)},h.prototype.callRejected=function(e){l.reject(this.promise,e)},h.prototype.otherCallRejected=function(e){f(this.promise,this.onRejected,e)},l.resolve=function(e,t){var r=p(c,t);if("error"===r.status)return l.reject(e,r.value);var n=r.value;if(n)d(e,n);else{e.state=a,e.outcome=t;for(var i=-1,s=e.queue.length;++i<s;)e.queue[i].callFulfilled(t)}return e},l.reject=function(e,t){e.state=s,e.outcome=t;for(var r=-1,n=e.queue.length;++r<n;)e.queue[r].callRejected(t);return e},o.resolve=function(e){if(e instanceof this)return e;return l.resolve(new this(u),e)},o.reject=function(e){var t=new this(u);return l.reject(t,e)},o.all=function(e){var r=this;if("[object Array]"!==Object.prototype.toString.call(e))return this.reject(new TypeError("must be an array"));var n=e.length,i=!1;if(!n)return this.resolve([]);var s=new Array(n),a=0,t=-1,o=new this(u);for(;++t<n;)h(e[t],t);return o;function h(e,t){r.resolve(e).then(function(e){s[t]=e,++a!==n||i||(i=!0,l.resolve(o,s))},function(e){i||(i=!0,l.reject(o,e))})}},o.race=function(e){var t=this;if("[object Array]"!==Object.prototype.toString.call(e))return this.reject(new TypeError("must be an array"));var r=e.length,n=!1;if(!r)return this.resolve([]);var i=-1,s=new this(u);for(;++i<r;)a=e[i],t.resolve(a).then(function(e){n||(n=!0,l.resolve(s,e))},function(e){n||(n=!0,l.reject(s,e))});var a;return s}},{immediate:36}],38:[function(e,t,r){"use strict";var n={};(0,e("./lib/utils/common").assign)(n,e("./lib/deflate"),e("./lib/inflate"),e("./lib/zlib/constants")),t.exports=n},{"./lib/deflate":39,"./lib/inflate":40,"./lib/utils/common":41,"./lib/zlib/constants":44}],39:[function(e,t,r){"use strict";var a=e("./zlib/deflate"),o=e("./utils/common"),h=e("./utils/strings"),i=e("./zlib/messages"),s=e("./zlib/zstream"),u=Object.prototype.toString,l=0,f=-1,c=0,d=8;function p(e){if(!(this instanceof p))return new p(e);this.options=o.assign({level:f,method:d,chunkSize:16384,windowBits:15,memLevel:8,strategy:c,to:""},e||{});var t=this.options;t.raw&&0<t.windowBits?t.windowBits=-t.windowBits:t.gzip&&0<t.windowBits&&t.windowBits<16&&(t.windowBits+=16),this.err=0,this.msg="",this.ended=!1,this.chunks=[],this.strm=new s,this.strm.avail_out=0;var r=a.deflateInit2(this.strm,t.level,t.method,t.windowBits,t.memLevel,t.strategy);if(r!==l)throw new Error(i[r]);if(t.header&&a.deflateSetHeader(this.strm,t.header),t.dictionary){var n;if(n="string"==typeof t.dictionary?h.string2buf(t.dictionary):"[object ArrayBuffer]"===u.call(t.dictionary)?new Uint8Array(t.dictionary):t.dictionary,(r=a.deflateSetDictionary(this.strm,n))!==l)throw new Error(i[r]);this._dict_set=!0}}function n(e,t){var r=new p(t);if(r.push(e,!0),r.err)throw r.msg||i[r.err];return r.result}p.prototype.push=function(e,t){var r,n,i=this.strm,s=this.options.chunkSize;if(this.ended)return!1;n=t===~~t?t:!0===t?4:0,"string"==typeof e?i.input=h.string2buf(e):"[object ArrayBuffer]"===u.call(e)?i.input=new Uint8Array(e):i.input=e,i.next_in=0,i.avail_in=i.input.length;do{if(0===i.avail_out&&(i.output=new o.Buf8(s),i.next_out=0,i.avail_out=s),1!==(r=a.deflate(i,n))&&r!==l)return this.onEnd(r),!(this.ended=!0);0!==i.avail_out&&(0!==i.avail_in||4!==n&&2!==n)||("string"===this.options.to?this.onData(h.buf2binstring(o.shrinkBuf(i.output,i.next_out))):this.onData(o.shrinkBuf(i.output,i.next_out)))}while((0<i.avail_in||0===i.avail_out)&&1!==r);return 4===n?(r=a.deflateEnd(this.strm),this.onEnd(r),this.ended=!0,r===l):2!==n||(this.onEnd(l),!(i.avail_out=0))},p.prototype.onData=function(e){this.chunks.push(e)},p.prototype.onEnd=function(e){e===l&&("string"===this.options.to?this.result=this.chunks.join(""):this.result=o.flattenChunks(this.chunks)),this.chunks=[],this.err=e,this.msg=this.strm.msg},r.Deflate=p,r.deflate=n,r.deflateRaw=function(e,t){return(t=t||{}).raw=!0,n(e,t)},r.gzip=function(e,t){return(t=t||{}).gzip=!0,n(e,t)}},{"./utils/common":41,"./utils/strings":42,"./zlib/deflate":46,"./zlib/messages":51,"./zlib/zstream":53}],40:[function(e,t,r){"use strict";var c=e("./zlib/inflate"),d=e("./utils/common"),p=e("./utils/strings"),m=e("./zlib/constants"),n=e("./zlib/messages"),i=e("./zlib/zstream"),s=e("./zlib/gzheader"),_=Object.prototype.toString;function a(e){if(!(this instanceof a))return new a(e);this.options=d.assign({chunkSize:16384,windowBits:0,to:""},e||{});var t=this.options;t.raw&&0<=t.windowBits&&t.windowBits<16&&(t.windowBits=-t.windowBits,0===t.windowBits&&(t.windowBits=-15)),!(0<=t.windowBits&&t.windowBits<16)||e&&e.windowBits||(t.windowBits+=32),15<t.windowBits&&t.windowBits<48&&0==(15&t.windowBits)&&(t.windowBits|=15),this.err=0,this.msg="",this.ended=!1,this.chunks=[],this.strm=new i,this.strm.avail_out=0;var r=c.inflateInit2(this.strm,t.windowBits);if(r!==m.Z_OK)throw new Error(n[r]);this.header=new s,c.inflateGetHeader(this.strm,this.header)}function o(e,t){var r=new a(t);if(r.push(e,!0),r.err)throw r.msg||n[r.err];return r.result}a.prototype.push=function(e,t){var r,n,i,s,a,o,h=this.strm,u=this.options.chunkSize,l=this.options.dictionary,f=!1;if(this.ended)return!1;n=t===~~t?t:!0===t?m.Z_FINISH:m.Z_NO_FLUSH,"string"==typeof e?h.input=p.binstring2buf(e):"[object ArrayBuffer]"===_.call(e)?h.input=new Uint8Array(e):h.input=e,h.next_in=0,h.avail_in=h.input.length;do{if(0===h.avail_out&&(h.output=new d.Buf8(u),h.next_out=0,h.avail_out=u),(r=c.inflate(h,m.Z_NO_FLUSH))===m.Z_NEED_DICT&&l&&(o="string"==typeof l?p.string2buf(l):"[object ArrayBuffer]"===_.call(l)?new Uint8Array(l):l,r=c.inflateSetDictionary(this.strm,o)),r===m.Z_BUF_ERROR&&!0===f&&(r=m.Z_OK,f=!1),r!==m.Z_STREAM_END&&r!==m.Z_OK)return this.onEnd(r),!(this.ended=!0);h.next_out&&(0!==h.avail_out&&r!==m.Z_STREAM_END&&(0!==h.avail_in||n!==m.Z_FINISH&&n!==m.Z_SYNC_FLUSH)||("string"===this.options.to?(i=p.utf8border(h.output,h.next_out),s=h.next_out-i,a=p.buf2string(h.output,i),h.next_out=s,h.avail_out=u-s,s&&d.arraySet(h.output,h.output,i,s,0),this.onData(a)):this.onData(d.shrinkBuf(h.output,h.next_out)))),0===h.avail_in&&0===h.avail_out&&(f=!0)}while((0<h.avail_in||0===h.avail_out)&&r!==m.Z_STREAM_END);return r===m.Z_STREAM_END&&(n=m.Z_FINISH),n===m.Z_FINISH?(r=c.inflateEnd(this.strm),this.onEnd(r),this.ended=!0,r===m.Z_OK):n!==m.Z_SYNC_FLUSH||(this.onEnd(m.Z_OK),!(h.avail_out=0))},a.prototype.onData=function(e){this.chunks.push(e)},a.prototype.onEnd=function(e){e===m.Z_OK&&("string"===this.options.to?this.result=this.chunks.join(""):this.result=d.flattenChunks(this.chunks)),this.chunks=[],this.err=e,this.msg=this.strm.msg},r.Inflate=a,r.inflate=o,r.inflateRaw=function(e,t){return(t=t||{}).raw=!0,o(e,t)},r.ungzip=o},{"./utils/common":41,"./utils/strings":42,"./zlib/constants":44,"./zlib/gzheader":47,"./zlib/inflate":49,"./zlib/messages":51,"./zlib/zstream":53}],41:[function(e,t,r){"use strict";var n="undefined"!=typeof Uint8Array&&"undefined"!=typeof Uint16Array&&"undefined"!=typeof Int32Array;r.assign=function(e){for(var t=Array.prototype.slice.call(arguments,1);t.length;){var r=t.shift();if(r){if("object"!=typeof r)throw new TypeError(r+"must be non-object");for(var n in r)r.hasOwnProperty(n)&&(e[n]=r[n])}}return e},r.shrinkBuf=function(e,t){return e.length===t?e:e.subarray?e.subarray(0,t):(e.length=t,e)};var i={arraySet:function(e,t,r,n,i){if(t.subarray&&e.subarray)e.set(t.subarray(r,r+n),i);else for(var s=0;s<n;s++)e[i+s]=t[r+s]},flattenChunks:function(e){var t,r,n,i,s,a;for(t=n=0,r=e.length;t<r;t++)n+=e[t].length;for(a=new Uint8Array(n),t=i=0,r=e.length;t<r;t++)s=e[t],a.set(s,i),i+=s.length;return a}},s={arraySet:function(e,t,r,n,i){for(var s=0;s<n;s++)e[i+s]=t[r+s]},flattenChunks:function(e){return[].concat.apply([],e)}};r.setTyped=function(e){e?(r.Buf8=Uint8Array,r.Buf16=Uint16Array,r.Buf32=Int32Array,r.assign(r,i)):(r.Buf8=Array,r.Buf16=Array,r.Buf32=Array,r.assign(r,s))},r.setTyped(n)},{}],42:[function(e,t,r){"use strict";var h=e("./common"),i=!0,s=!0;try{String.fromCharCode.apply(null,[0])}catch(e){i=!1}try{String.fromCharCode.apply(null,new Uint8Array(1))}catch(e){s=!1}for(var u=new h.Buf8(256),n=0;n<256;n++)u[n]=252<=n?6:248<=n?5:240<=n?4:224<=n?3:192<=n?2:1;function l(e,t){if(t<65537&&(e.subarray&&s||!e.subarray&&i))return String.fromCharCode.apply(null,h.shrinkBuf(e,t));for(var r="",n=0;n<t;n++)r+=String.fromCharCode(e[n]);return r}u[254]=u[254]=1,r.string2buf=function(e){var t,r,n,i,s,a=e.length,o=0;for(i=0;i<a;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),o+=r<128?1:r<2048?2:r<65536?3:4;for(t=new h.Buf8(o),i=s=0;s<o;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),r<128?t[s++]=r:(r<2048?t[s++]=192|r>>>6:(r<65536?t[s++]=224|r>>>12:(t[s++]=240|r>>>18,t[s++]=128|r>>>12&63),t[s++]=128|r>>>6&63),t[s++]=128|63&r);return t},r.buf2binstring=function(e){return l(e,e.length)},r.binstring2buf=function(e){for(var t=new h.Buf8(e.length),r=0,n=t.length;r<n;r++)t[r]=e.charCodeAt(r);return t},r.buf2string=function(e,t){var r,n,i,s,a=t||e.length,o=new Array(2*a);for(r=n=0;r<a;)if((i=e[r++])<128)o[n++]=i;else if(4<(s=u[i]))o[n++]=65533,r+=s-1;else{for(i&=2===s?31:3===s?15:7;1<s&&r<a;)i=i<<6|63&e[r++],s--;1<s?o[n++]=65533:i<65536?o[n++]=i:(i-=65536,o[n++]=55296|i>>10&1023,o[n++]=56320|1023&i)}return l(o,n)},r.utf8border=function(e,t){var r;for((t=t||e.length)>e.length&&(t=e.length),r=t-1;0<=r&&128==(192&e[r]);)r--;return r<0?t:0===r?t:r+u[e[r]]>t?r:t}},{"./common":41}],43:[function(e,t,r){"use strict";t.exports=function(e,t,r,n){for(var i=65535&e|0,s=e>>>16&65535|0,a=0;0!==r;){for(r-=a=2e3<r?2e3:r;s=s+(i=i+t[n++]|0)|0,--a;);i%=65521,s%=65521}return i|s<<16|0}},{}],44:[function(e,t,r){"use strict";t.exports={Z_NO_FLUSH:0,Z_PARTIAL_FLUSH:1,Z_SYNC_FLUSH:2,Z_FULL_FLUSH:3,Z_FINISH:4,Z_BLOCK:5,Z_TREES:6,Z_OK:0,Z_STREAM_END:1,Z_NEED_DICT:2,Z_ERRNO:-1,Z_STREAM_ERROR:-2,Z_DATA_ERROR:-3,Z_BUF_ERROR:-5,Z_NO_COMPRESSION:0,Z_BEST_SPEED:1,Z_BEST_COMPRESSION:9,Z_DEFAULT_COMPRESSION:-1,Z_FILTERED:1,Z_HUFFMAN_ONLY:2,Z_RLE:3,Z_FIXED:4,Z_DEFAULT_STRATEGY:0,Z_BINARY:0,Z_TEXT:1,Z_UNKNOWN:2,Z_DEFLATED:8}},{}],45:[function(e,t,r){"use strict";var o=function(){for(var e,t=[],r=0;r<256;r++){e=r;for(var n=0;n<8;n++)e=1&e?3988292384^e>>>1:e>>>1;t[r]=e}return t}();t.exports=function(e,t,r,n){var i=o,s=n+r;e^=-1;for(var a=n;a<s;a++)e=e>>>8^i[255&(e^t[a])];return-1^e}},{}],46:[function(e,t,r){"use strict";var h,c=e("../utils/common"),u=e("./trees"),d=e("./adler32"),p=e("./crc32"),n=e("./messages"),l=0,f=4,m=0,_=-2,g=-1,b=4,i=2,v=8,y=9,s=286,a=30,o=19,w=2*s+1,k=15,x=3,S=258,z=S+x+1,C=42,E=113,A=1,I=2,O=3,B=4;function R(e,t){return e.msg=n[t],t}function T(e){return(e<<1)-(4<e?9:0)}function D(e){for(var t=e.length;0<=--t;)e[t]=0}function F(e){var t=e.state,r=t.pending;r>e.avail_out&&(r=e.avail_out),0!==r&&(c.arraySet(e.output,t.pending_buf,t.pending_out,r,e.next_out),e.next_out+=r,t.pending_out+=r,e.total_out+=r,e.avail_out-=r,t.pending-=r,0===t.pending&&(t.pending_out=0))}function N(e,t){u._tr_flush_block(e,0<=e.block_start?e.block_start:-1,e.strstart-e.block_start,t),e.block_start=e.strstart,F(e.strm)}function U(e,t){e.pending_buf[e.pending++]=t}function P(e,t){e.pending_buf[e.pending++]=t>>>8&255,e.pending_buf[e.pending++]=255&t}function L(e,t){var r,n,i=e.max_chain_length,s=e.strstart,a=e.prev_length,o=e.nice_match,h=e.strstart>e.w_size-z?e.strstart-(e.w_size-z):0,u=e.window,l=e.w_mask,f=e.prev,c=e.strstart+S,d=u[s+a-1],p=u[s+a];e.prev_length>=e.good_match&&(i>>=2),o>e.lookahead&&(o=e.lookahead);do{if(u[(r=t)+a]===p&&u[r+a-1]===d&&u[r]===u[s]&&u[++r]===u[s+1]){s+=2,r++;do{}while(u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&s<c);if(n=S-(c-s),s=c-S,a<n){if(e.match_start=t,o<=(a=n))break;d=u[s+a-1],p=u[s+a]}}}while((t=f[t&l])>h&&0!=--i);return a<=e.lookahead?a:e.lookahead}function j(e){var t,r,n,i,s,a,o,h,u,l,f=e.w_size;do{if(i=e.window_size-e.lookahead-e.strstart,e.strstart>=f+(f-z)){for(c.arraySet(e.window,e.window,f,f,0),e.match_start-=f,e.strstart-=f,e.block_start-=f,t=r=e.hash_size;n=e.head[--t],e.head[t]=f<=n?n-f:0,--r;);for(t=r=f;n=e.prev[--t],e.prev[t]=f<=n?n-f:0,--r;);i+=f}if(0===e.strm.avail_in)break;if(a=e.strm,o=e.window,h=e.strstart+e.lookahead,u=i,l=void 0,l=a.avail_in,u<l&&(l=u),r=0===l?0:(a.avail_in-=l,c.arraySet(o,a.input,a.next_in,l,h),1===a.state.wrap?a.adler=d(a.adler,o,l,h):2===a.state.wrap&&(a.adler=p(a.adler,o,l,h)),a.next_in+=l,a.total_in+=l,l),e.lookahead+=r,e.lookahead+e.insert>=x)for(s=e.strstart-e.insert,e.ins_h=e.window[s],e.ins_h=(e.ins_h<<e.hash_shift^e.window[s+1])&e.hash_mask;e.insert&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[s+x-1])&e.hash_mask,e.prev[s&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=s,s++,e.insert--,!(e.lookahead+e.insert<x)););}while(e.lookahead<z&&0!==e.strm.avail_in)}function Z(e,t){for(var r,n;;){if(e.lookahead<z){if(j(e),e.lookahead<z&&t===l)return A;if(0===e.lookahead)break}if(r=0,e.lookahead>=x&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart),0!==r&&e.strstart-r<=e.w_size-z&&(e.match_length=L(e,r)),e.match_length>=x)if(n=u._tr_tally(e,e.strstart-e.match_start,e.match_length-x),e.lookahead-=e.match_length,e.match_length<=e.max_lazy_match&&e.lookahead>=x){for(e.match_length--;e.strstart++,e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart,0!=--e.match_length;);e.strstart++}else e.strstart+=e.match_length,e.match_length=0,e.ins_h=e.window[e.strstart],e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+1])&e.hash_mask;else n=u._tr_tally(e,0,e.window[e.strstart]),e.lookahead--,e.strstart++;if(n&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=e.strstart<x-1?e.strstart:x-1,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}function W(e,t){for(var r,n,i;;){if(e.lookahead<z){if(j(e),e.lookahead<z&&t===l)return A;if(0===e.lookahead)break}if(r=0,e.lookahead>=x&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart),e.prev_length=e.match_length,e.prev_match=e.match_start,e.match_length=x-1,0!==r&&e.prev_length<e.max_lazy_match&&e.strstart-r<=e.w_size-z&&(e.match_length=L(e,r),e.match_length<=5&&(1===e.strategy||e.match_length===x&&4096<e.strstart-e.match_start)&&(e.match_length=x-1)),e.prev_length>=x&&e.match_length<=e.prev_length){for(i=e.strstart+e.lookahead-x,n=u._tr_tally(e,e.strstart-1-e.prev_match,e.prev_length-x),e.lookahead-=e.prev_length-1,e.prev_length-=2;++e.strstart<=i&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart),0!=--e.prev_length;);if(e.match_available=0,e.match_length=x-1,e.strstart++,n&&(N(e,!1),0===e.strm.avail_out))return A}else if(e.match_available){if((n=u._tr_tally(e,0,e.window[e.strstart-1]))&&N(e,!1),e.strstart++,e.lookahead--,0===e.strm.avail_out)return A}else e.match_available=1,e.strstart++,e.lookahead--}return e.match_available&&(n=u._tr_tally(e,0,e.window[e.strstart-1]),e.match_available=0),e.insert=e.strstart<x-1?e.strstart:x-1,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}function M(e,t,r,n,i){this.good_length=e,this.max_lazy=t,this.nice_length=r,this.max_chain=n,this.func=i}function H(){this.strm=null,this.status=0,this.pending_buf=null,this.pending_buf_size=0,this.pending_out=0,this.pending=0,this.wrap=0,this.gzhead=null,this.gzindex=0,this.method=v,this.last_flush=-1,this.w_size=0,this.w_bits=0,this.w_mask=0,this.window=null,this.window_size=0,this.prev=null,this.head=null,this.ins_h=0,this.hash_size=0,this.hash_bits=0,this.hash_mask=0,this.hash_shift=0,this.block_start=0,this.match_length=0,this.prev_match=0,this.match_available=0,this.strstart=0,this.match_start=0,this.lookahead=0,this.prev_length=0,this.max_chain_length=0,this.max_lazy_match=0,this.level=0,this.strategy=0,this.good_match=0,this.nice_match=0,this.dyn_ltree=new c.Buf16(2*w),this.dyn_dtree=new c.Buf16(2*(2*a+1)),this.bl_tree=new c.Buf16(2*(2*o+1)),D(this.dyn_ltree),D(this.dyn_dtree),D(this.bl_tree),this.l_desc=null,this.d_desc=null,this.bl_desc=null,this.bl_count=new c.Buf16(k+1),this.heap=new c.Buf16(2*s+1),D(this.heap),this.heap_len=0,this.heap_max=0,this.depth=new c.Buf16(2*s+1),D(this.depth),this.l_buf=0,this.lit_bufsize=0,this.last_lit=0,this.d_buf=0,this.opt_len=0,this.static_len=0,this.matches=0,this.insert=0,this.bi_buf=0,this.bi_valid=0}function G(e){var t;return e&&e.state?(e.total_in=e.total_out=0,e.data_type=i,(t=e.state).pending=0,t.pending_out=0,t.wrap<0&&(t.wrap=-t.wrap),t.status=t.wrap?C:E,e.adler=2===t.wrap?0:1,t.last_flush=l,u._tr_init(t),m):R(e,_)}function K(e){var t=G(e);return t===m&&function(e){e.window_size=2*e.w_size,D(e.head),e.max_lazy_match=h[e.level].max_lazy,e.good_match=h[e.level].good_length,e.nice_match=h[e.level].nice_length,e.max_chain_length=h[e.level].max_chain,e.strstart=0,e.block_start=0,e.lookahead=0,e.insert=0,e.match_length=e.prev_length=x-1,e.match_available=0,e.ins_h=0}(e.state),t}function Y(e,t,r,n,i,s){if(!e)return _;var a=1;if(t===g&&(t=6),n<0?(a=0,n=-n):15<n&&(a=2,n-=16),i<1||y<i||r!==v||n<8||15<n||t<0||9<t||s<0||b<s)return R(e,_);8===n&&(n=9);var o=new H;return(e.state=o).strm=e,o.wrap=a,o.gzhead=null,o.w_bits=n,o.w_size=1<<o.w_bits,o.w_mask=o.w_size-1,o.hash_bits=i+7,o.hash_size=1<<o.hash_bits,o.hash_mask=o.hash_size-1,o.hash_shift=~~((o.hash_bits+x-1)/x),o.window=new c.Buf8(2*o.w_size),o.head=new c.Buf16(o.hash_size),o.prev=new c.Buf16(o.w_size),o.lit_bufsize=1<<i+6,o.pending_buf_size=4*o.lit_bufsize,o.pending_buf=new c.Buf8(o.pending_buf_size),o.d_buf=1*o.lit_bufsize,o.l_buf=3*o.lit_bufsize,o.level=t,o.strategy=s,o.method=r,K(e)}h=[new M(0,0,0,0,function(e,t){var r=65535;for(r>e.pending_buf_size-5&&(r=e.pending_buf_size-5);;){if(e.lookahead<=1){if(j(e),0===e.lookahead&&t===l)return A;if(0===e.lookahead)break}e.strstart+=e.lookahead,e.lookahead=0;var n=e.block_start+r;if((0===e.strstart||e.strstart>=n)&&(e.lookahead=e.strstart-n,e.strstart=n,N(e,!1),0===e.strm.avail_out))return A;if(e.strstart-e.block_start>=e.w_size-z&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=0,t===f?(N(e,!0),0===e.strm.avail_out?O:B):(e.strstart>e.block_start&&(N(e,!1),e.strm.avail_out),A)}),new M(4,4,8,4,Z),new M(4,5,16,8,Z),new M(4,6,32,32,Z),new M(4,4,16,16,W),new M(8,16,32,32,W),new M(8,16,128,128,W),new M(8,32,128,256,W),new M(32,128,258,1024,W),new M(32,258,258,4096,W)],r.deflateInit=function(e,t){return Y(e,t,v,15,8,0)},r.deflateInit2=Y,r.deflateReset=K,r.deflateResetKeep=G,r.deflateSetHeader=function(e,t){return e&&e.state?2!==e.state.wrap?_:(e.state.gzhead=t,m):_},r.deflate=function(e,t){var r,n,i,s;if(!e||!e.state||5<t||t<0)return e?R(e,_):_;if(n=e.state,!e.output||!e.input&&0!==e.avail_in||666===n.status&&t!==f)return R(e,0===e.avail_out?-5:_);if(n.strm=e,r=n.last_flush,n.last_flush=t,n.status===C)if(2===n.wrap)e.adler=0,U(n,31),U(n,139),U(n,8),n.gzhead?(U(n,(n.gzhead.text?1:0)+(n.gzhead.hcrc?2:0)+(n.gzhead.extra?4:0)+(n.gzhead.name?8:0)+(n.gzhead.comment?16:0)),U(n,255&n.gzhead.time),U(n,n.gzhead.time>>8&255),U(n,n.gzhead.time>>16&255),U(n,n.gzhead.time>>24&255),U(n,9===n.level?2:2<=n.strategy||n.level<2?4:0),U(n,255&n.gzhead.os),n.gzhead.extra&&n.gzhead.extra.length&&(U(n,255&n.gzhead.extra.length),U(n,n.gzhead.extra.length>>8&255)),n.gzhead.hcrc&&(e.adler=p(e.adler,n.pending_buf,n.pending,0)),n.gzindex=0,n.status=69):(U(n,0),U(n,0),U(n,0),U(n,0),U(n,0),U(n,9===n.level?2:2<=n.strategy||n.level<2?4:0),U(n,3),n.status=E);else{var a=v+(n.w_bits-8<<4)<<8;a|=(2<=n.strategy||n.level<2?0:n.level<6?1:6===n.level?2:3)<<6,0!==n.strstart&&(a|=32),a+=31-a%31,n.status=E,P(n,a),0!==n.strstart&&(P(n,e.adler>>>16),P(n,65535&e.adler)),e.adler=1}if(69===n.status)if(n.gzhead.extra){for(i=n.pending;n.gzindex<(65535&n.gzhead.extra.length)&&(n.pending!==n.pending_buf_size||(n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),F(e),i=n.pending,n.pending!==n.pending_buf_size));)U(n,255&n.gzhead.extra[n.gzindex]),n.gzindex++;n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),n.gzindex===n.gzhead.extra.length&&(n.gzindex=0,n.status=73)}else n.status=73;if(73===n.status)if(n.gzhead.name){i=n.pending;do{if(n.pending===n.pending_buf_size&&(n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),F(e),i=n.pending,n.pending===n.pending_buf_size)){s=1;break}s=n.gzindex<n.gzhead.name.length?255&n.gzhead.name.charCodeAt(n.gzindex++):0,U(n,s)}while(0!==s);n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),0===s&&(n.gzindex=0,n.status=91)}else n.status=91;if(91===n.status)if(n.gzhead.comment){i=n.pending;do{if(n.pending===n.pending_buf_size&&(n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),F(e),i=n.pending,n.pending===n.pending_buf_size)){s=1;break}s=n.gzindex<n.gzhead.comment.length?255&n.gzhead.comment.charCodeAt(n.gzindex++):0,U(n,s)}while(0!==s);n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),0===s&&(n.status=103)}else n.status=103;if(103===n.status&&(n.gzhead.hcrc?(n.pending+2>n.pending_buf_size&&F(e),n.pending+2<=n.pending_buf_size&&(U(n,255&e.adler),U(n,e.adler>>8&255),e.adler=0,n.status=E)):n.status=E),0!==n.pending){if(F(e),0===e.avail_out)return n.last_flush=-1,m}else if(0===e.avail_in&&T(t)<=T(r)&&t!==f)return R(e,-5);if(666===n.status&&0!==e.avail_in)return R(e,-5);if(0!==e.avail_in||0!==n.lookahead||t!==l&&666!==n.status){var o=2===n.strategy?function(e,t){for(var r;;){if(0===e.lookahead&&(j(e),0===e.lookahead)){if(t===l)return A;break}if(e.match_length=0,r=u._tr_tally(e,0,e.window[e.strstart]),e.lookahead--,e.strstart++,r&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=0,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}(n,t):3===n.strategy?function(e,t){for(var r,n,i,s,a=e.window;;){if(e.lookahead<=S){if(j(e),e.lookahead<=S&&t===l)return A;if(0===e.lookahead)break}if(e.match_length=0,e.lookahead>=x&&0<e.strstart&&(n=a[i=e.strstart-1])===a[++i]&&n===a[++i]&&n===a[++i]){s=e.strstart+S;do{}while(n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&i<s);e.match_length=S-(s-i),e.match_length>e.lookahead&&(e.match_length=e.lookahead)}if(e.match_length>=x?(r=u._tr_tally(e,1,e.match_length-x),e.lookahead-=e.match_length,e.strstart+=e.match_length,e.match_length=0):(r=u._tr_tally(e,0,e.window[e.strstart]),e.lookahead--,e.strstart++),r&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=0,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}(n,t):h[n.level].func(n,t);if(o!==O&&o!==B||(n.status=666),o===A||o===O)return 0===e.avail_out&&(n.last_flush=-1),m;if(o===I&&(1===t?u._tr_align(n):5!==t&&(u._tr_stored_block(n,0,0,!1),3===t&&(D(n.head),0===n.lookahead&&(n.strstart=0,n.block_start=0,n.insert=0))),F(e),0===e.avail_out))return n.last_flush=-1,m}return t!==f?m:n.wrap<=0?1:(2===n.wrap?(U(n,255&e.adler),U(n,e.adler>>8&255),U(n,e.adler>>16&255),U(n,e.adler>>24&255),U(n,255&e.total_in),U(n,e.total_in>>8&255),U(n,e.total_in>>16&255),U(n,e.total_in>>24&255)):(P(n,e.adler>>>16),P(n,65535&e.adler)),F(e),0<n.wrap&&(n.wrap=-n.wrap),0!==n.pending?m:1)},r.deflateEnd=function(e){var t;return e&&e.state?(t=e.state.status)!==C&&69!==t&&73!==t&&91!==t&&103!==t&&t!==E&&666!==t?R(e,_):(e.state=null,t===E?R(e,-3):m):_},r.deflateSetDictionary=function(e,t){var r,n,i,s,a,o,h,u,l=t.length;if(!e||!e.state)return _;if(2===(s=(r=e.state).wrap)||1===s&&r.status!==C||r.lookahead)return _;for(1===s&&(e.adler=d(e.adler,t,l,0)),r.wrap=0,l>=r.w_size&&(0===s&&(D(r.head),r.strstart=0,r.block_start=0,r.insert=0),u=new c.Buf8(r.w_size),c.arraySet(u,t,l-r.w_size,r.w_size,0),t=u,l=r.w_size),a=e.avail_in,o=e.next_in,h=e.input,e.avail_in=l,e.next_in=0,e.input=t,j(r);r.lookahead>=x;){for(n=r.strstart,i=r.lookahead-(x-1);r.ins_h=(r.ins_h<<r.hash_shift^r.window[n+x-1])&r.hash_mask,r.prev[n&r.w_mask]=r.head[r.ins_h],r.head[r.ins_h]=n,n++,--i;);r.strstart=n,r.lookahead=x-1,j(r)}return r.strstart+=r.lookahead,r.block_start=r.strstart,r.insert=r.lookahead,r.lookahead=0,r.match_length=r.prev_length=x-1,r.match_available=0,e.next_in=o,e.input=h,e.avail_in=a,r.wrap=s,m},r.deflateInfo="pako deflate (from Nodeca project)"},{"../utils/common":41,"./adler32":43,"./crc32":45,"./messages":51,"./trees":52}],47:[function(e,t,r){"use strict";t.exports=function(){this.text=0,this.time=0,this.xflags=0,this.os=0,this.extra=null,this.extra_len=0,this.name="",this.comment="",this.hcrc=0,this.done=!1}},{}],48:[function(e,t,r){"use strict";t.exports=function(e,t){var r,n,i,s,a,o,h,u,l,f,c,d,p,m,_,g,b,v,y,w,k,x,S,z,C;r=e.state,n=e.next_in,z=e.input,i=n+(e.avail_in-5),s=e.next_out,C=e.output,a=s-(t-e.avail_out),o=s+(e.avail_out-257),h=r.dmax,u=r.wsize,l=r.whave,f=r.wnext,c=r.window,d=r.hold,p=r.bits,m=r.lencode,_=r.distcode,g=(1<<r.lenbits)-1,b=(1<<r.distbits)-1;e:do{p<15&&(d+=z[n++]<<p,p+=8,d+=z[n++]<<p,p+=8),v=m[d&g];t:for(;;){if(d>>>=y=v>>>24,p-=y,0===(y=v>>>16&255))C[s++]=65535&v;else{if(!(16&y)){if(0==(64&y)){v=m[(65535&v)+(d&(1<<y)-1)];continue t}if(32&y){r.mode=12;break e}e.msg="invalid literal/length code",r.mode=30;break e}w=65535&v,(y&=15)&&(p<y&&(d+=z[n++]<<p,p+=8),w+=d&(1<<y)-1,d>>>=y,p-=y),p<15&&(d+=z[n++]<<p,p+=8,d+=z[n++]<<p,p+=8),v=_[d&b];r:for(;;){if(d>>>=y=v>>>24,p-=y,!(16&(y=v>>>16&255))){if(0==(64&y)){v=_[(65535&v)+(d&(1<<y)-1)];continue r}e.msg="invalid distance code",r.mode=30;break e}if(k=65535&v,p<(y&=15)&&(d+=z[n++]<<p,(p+=8)<y&&(d+=z[n++]<<p,p+=8)),h<(k+=d&(1<<y)-1)){e.msg="invalid distance too far back",r.mode=30;break e}if(d>>>=y,p-=y,(y=s-a)<k){if(l<(y=k-y)&&r.sane){e.msg="invalid distance too far back",r.mode=30;break e}if(S=c,(x=0)===f){if(x+=u-y,y<w){for(w-=y;C[s++]=c[x++],--y;);x=s-k,S=C}}else if(f<y){if(x+=u+f-y,(y-=f)<w){for(w-=y;C[s++]=c[x++],--y;);if(x=0,f<w){for(w-=y=f;C[s++]=c[x++],--y;);x=s-k,S=C}}}else if(x+=f-y,y<w){for(w-=y;C[s++]=c[x++],--y;);x=s-k,S=C}for(;2<w;)C[s++]=S[x++],C[s++]=S[x++],C[s++]=S[x++],w-=3;w&&(C[s++]=S[x++],1<w&&(C[s++]=S[x++]))}else{for(x=s-k;C[s++]=C[x++],C[s++]=C[x++],C[s++]=C[x++],2<(w-=3););w&&(C[s++]=C[x++],1<w&&(C[s++]=C[x++]))}break}}break}}while(n<i&&s<o);n-=w=p>>3,d&=(1<<(p-=w<<3))-1,e.next_in=n,e.next_out=s,e.avail_in=n<i?i-n+5:5-(n-i),e.avail_out=s<o?o-s+257:257-(s-o),r.hold=d,r.bits=p}},{}],49:[function(e,t,r){"use strict";var I=e("../utils/common"),O=e("./adler32"),B=e("./crc32"),R=e("./inffast"),T=e("./inftrees"),D=1,F=2,N=0,U=-2,P=1,n=852,i=592;function L(e){return(e>>>24&255)+(e>>>8&65280)+((65280&e)<<8)+((255&e)<<24)}function s(){this.mode=0,this.last=!1,this.wrap=0,this.havedict=!1,this.flags=0,this.dmax=0,this.check=0,this.total=0,this.head=null,this.wbits=0,this.wsize=0,this.whave=0,this.wnext=0,this.window=null,this.hold=0,this.bits=0,this.length=0,this.offset=0,this.extra=0,this.lencode=null,this.distcode=null,this.lenbits=0,this.distbits=0,this.ncode=0,this.nlen=0,this.ndist=0,this.have=0,this.next=null,this.lens=new I.Buf16(320),this.work=new I.Buf16(288),this.lendyn=null,this.distdyn=null,this.sane=0,this.back=0,this.was=0}function a(e){var t;return e&&e.state?(t=e.state,e.total_in=e.total_out=t.total=0,e.msg="",t.wrap&&(e.adler=1&t.wrap),t.mode=P,t.last=0,t.havedict=0,t.dmax=32768,t.head=null,t.hold=0,t.bits=0,t.lencode=t.lendyn=new I.Buf32(n),t.distcode=t.distdyn=new I.Buf32(i),t.sane=1,t.back=-1,N):U}function o(e){var t;return e&&e.state?((t=e.state).wsize=0,t.whave=0,t.wnext=0,a(e)):U}function h(e,t){var r,n;return e&&e.state?(n=e.state,t<0?(r=0,t=-t):(r=1+(t>>4),t<48&&(t&=15)),t&&(t<8||15<t)?U:(null!==n.window&&n.wbits!==t&&(n.window=null),n.wrap=r,n.wbits=t,o(e))):U}function u(e,t){var r,n;return e?(n=new s,(e.state=n).window=null,(r=h(e,t))!==N&&(e.state=null),r):U}var l,f,c=!0;function j(e){if(c){var t;for(l=new I.Buf32(512),f=new I.Buf32(32),t=0;t<144;)e.lens[t++]=8;for(;t<256;)e.lens[t++]=9;for(;t<280;)e.lens[t++]=7;for(;t<288;)e.lens[t++]=8;for(T(D,e.lens,0,288,l,0,e.work,{bits:9}),t=0;t<32;)e.lens[t++]=5;T(F,e.lens,0,32,f,0,e.work,{bits:5}),c=!1}e.lencode=l,e.lenbits=9,e.distcode=f,e.distbits=5}function Z(e,t,r,n){var i,s=e.state;return null===s.window&&(s.wsize=1<<s.wbits,s.wnext=0,s.whave=0,s.window=new I.Buf8(s.wsize)),n>=s.wsize?(I.arraySet(s.window,t,r-s.wsize,s.wsize,0),s.wnext=0,s.whave=s.wsize):(n<(i=s.wsize-s.wnext)&&(i=n),I.arraySet(s.window,t,r-n,i,s.wnext),(n-=i)?(I.arraySet(s.window,t,r-n,n,0),s.wnext=n,s.whave=s.wsize):(s.wnext+=i,s.wnext===s.wsize&&(s.wnext=0),s.whave<s.wsize&&(s.whave+=i))),0}r.inflateReset=o,r.inflateReset2=h,r.inflateResetKeep=a,r.inflateInit=function(e){return u(e,15)},r.inflateInit2=u,r.inflate=function(e,t){var r,n,i,s,a,o,h,u,l,f,c,d,p,m,_,g,b,v,y,w,k,x,S,z,C=0,E=new I.Buf8(4),A=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];if(!e||!e.state||!e.output||!e.input&&0!==e.avail_in)return U;12===(r=e.state).mode&&(r.mode=13),a=e.next_out,i=e.output,h=e.avail_out,s=e.next_in,n=e.input,o=e.avail_in,u=r.hold,l=r.bits,f=o,c=h,x=N;e:for(;;)switch(r.mode){case P:if(0===r.wrap){r.mode=13;break}for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(2&r.wrap&&35615===u){E[r.check=0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0),l=u=0,r.mode=2;break}if(r.flags=0,r.head&&(r.head.done=!1),!(1&r.wrap)||(((255&u)<<8)+(u>>8))%31){e.msg="incorrect header check",r.mode=30;break}if(8!=(15&u)){e.msg="unknown compression method",r.mode=30;break}if(l-=4,k=8+(15&(u>>>=4)),0===r.wbits)r.wbits=k;else if(k>r.wbits){e.msg="invalid window size",r.mode=30;break}r.dmax=1<<k,e.adler=r.check=1,r.mode=512&u?10:12,l=u=0;break;case 2:for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(r.flags=u,8!=(255&r.flags)){e.msg="unknown compression method",r.mode=30;break}if(57344&r.flags){e.msg="unknown header flags set",r.mode=30;break}r.head&&(r.head.text=u>>8&1),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0)),l=u=0,r.mode=3;case 3:for(;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.head&&(r.head.time=u),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,E[2]=u>>>16&255,E[3]=u>>>24&255,r.check=B(r.check,E,4,0)),l=u=0,r.mode=4;case 4:for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.head&&(r.head.xflags=255&u,r.head.os=u>>8),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0)),l=u=0,r.mode=5;case 5:if(1024&r.flags){for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.length=u,r.head&&(r.head.extra_len=u),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0)),l=u=0}else r.head&&(r.head.extra=null);r.mode=6;case 6:if(1024&r.flags&&(o<(d=r.length)&&(d=o),d&&(r.head&&(k=r.head.extra_len-r.length,r.head.extra||(r.head.extra=new Array(r.head.extra_len)),I.arraySet(r.head.extra,n,s,d,k)),512&r.flags&&(r.check=B(r.check,n,d,s)),o-=d,s+=d,r.length-=d),r.length))break e;r.length=0,r.mode=7;case 7:if(2048&r.flags){if(0===o)break e;for(d=0;k=n[s+d++],r.head&&k&&r.length<65536&&(r.head.name+=String.fromCharCode(k)),k&&d<o;);if(512&r.flags&&(r.check=B(r.check,n,d,s)),o-=d,s+=d,k)break e}else r.head&&(r.head.name=null);r.length=0,r.mode=8;case 8:if(4096&r.flags){if(0===o)break e;for(d=0;k=n[s+d++],r.head&&k&&r.length<65536&&(r.head.comment+=String.fromCharCode(k)),k&&d<o;);if(512&r.flags&&(r.check=B(r.check,n,d,s)),o-=d,s+=d,k)break e}else r.head&&(r.head.comment=null);r.mode=9;case 9:if(512&r.flags){for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(u!==(65535&r.check)){e.msg="header crc mismatch",r.mode=30;break}l=u=0}r.head&&(r.head.hcrc=r.flags>>9&1,r.head.done=!0),e.adler=r.check=0,r.mode=12;break;case 10:for(;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}e.adler=r.check=L(u),l=u=0,r.mode=11;case 11:if(0===r.havedict)return e.next_out=a,e.avail_out=h,e.next_in=s,e.avail_in=o,r.hold=u,r.bits=l,2;e.adler=r.check=1,r.mode=12;case 12:if(5===t||6===t)break e;case 13:if(r.last){u>>>=7&l,l-=7&l,r.mode=27;break}for(;l<3;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}switch(r.last=1&u,l-=1,3&(u>>>=1)){case 0:r.mode=14;break;case 1:if(j(r),r.mode=20,6!==t)break;u>>>=2,l-=2;break e;case 2:r.mode=17;break;case 3:e.msg="invalid block type",r.mode=30}u>>>=2,l-=2;break;case 14:for(u>>>=7&l,l-=7&l;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if((65535&u)!=(u>>>16^65535)){e.msg="invalid stored block lengths",r.mode=30;break}if(r.length=65535&u,l=u=0,r.mode=15,6===t)break e;case 15:r.mode=16;case 16:if(d=r.length){if(o<d&&(d=o),h<d&&(d=h),0===d)break e;I.arraySet(i,n,s,d,a),o-=d,s+=d,h-=d,a+=d,r.length-=d;break}r.mode=12;break;case 17:for(;l<14;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(r.nlen=257+(31&u),u>>>=5,l-=5,r.ndist=1+(31&u),u>>>=5,l-=5,r.ncode=4+(15&u),u>>>=4,l-=4,286<r.nlen||30<r.ndist){e.msg="too many length or distance symbols",r.mode=30;break}r.have=0,r.mode=18;case 18:for(;r.have<r.ncode;){for(;l<3;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.lens[A[r.have++]]=7&u,u>>>=3,l-=3}for(;r.have<19;)r.lens[A[r.have++]]=0;if(r.lencode=r.lendyn,r.lenbits=7,S={bits:r.lenbits},x=T(0,r.lens,0,19,r.lencode,0,r.work,S),r.lenbits=S.bits,x){e.msg="invalid code lengths set",r.mode=30;break}r.have=0,r.mode=19;case 19:for(;r.have<r.nlen+r.ndist;){for(;g=(C=r.lencode[u&(1<<r.lenbits)-1])>>>16&255,b=65535&C,!((_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(b<16)u>>>=_,l-=_,r.lens[r.have++]=b;else{if(16===b){for(z=_+2;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(u>>>=_,l-=_,0===r.have){e.msg="invalid bit length repeat",r.mode=30;break}k=r.lens[r.have-1],d=3+(3&u),u>>>=2,l-=2}else if(17===b){for(z=_+3;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}l-=_,k=0,d=3+(7&(u>>>=_)),u>>>=3,l-=3}else{for(z=_+7;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}l-=_,k=0,d=11+(127&(u>>>=_)),u>>>=7,l-=7}if(r.have+d>r.nlen+r.ndist){e.msg="invalid bit length repeat",r.mode=30;break}for(;d--;)r.lens[r.have++]=k}}if(30===r.mode)break;if(0===r.lens[256]){e.msg="invalid code -- missing end-of-block",r.mode=30;break}if(r.lenbits=9,S={bits:r.lenbits},x=T(D,r.lens,0,r.nlen,r.lencode,0,r.work,S),r.lenbits=S.bits,x){e.msg="invalid literal/lengths set",r.mode=30;break}if(r.distbits=6,r.distcode=r.distdyn,S={bits:r.distbits},x=T(F,r.lens,r.nlen,r.ndist,r.distcode,0,r.work,S),r.distbits=S.bits,x){e.msg="invalid distances set",r.mode=30;break}if(r.mode=20,6===t)break e;case 20:r.mode=21;case 21:if(6<=o&&258<=h){e.next_out=a,e.avail_out=h,e.next_in=s,e.avail_in=o,r.hold=u,r.bits=l,R(e,c),a=e.next_out,i=e.output,h=e.avail_out,s=e.next_in,n=e.input,o=e.avail_in,u=r.hold,l=r.bits,12===r.mode&&(r.back=-1);break}for(r.back=0;g=(C=r.lencode[u&(1<<r.lenbits)-1])>>>16&255,b=65535&C,!((_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(g&&0==(240&g)){for(v=_,y=g,w=b;g=(C=r.lencode[w+((u&(1<<v+y)-1)>>v)])>>>16&255,b=65535&C,!(v+(_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}u>>>=v,l-=v,r.back+=v}if(u>>>=_,l-=_,r.back+=_,r.length=b,0===g){r.mode=26;break}if(32&g){r.back=-1,r.mode=12;break}if(64&g){e.msg="invalid literal/length code",r.mode=30;break}r.extra=15&g,r.mode=22;case 22:if(r.extra){for(z=r.extra;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.length+=u&(1<<r.extra)-1,u>>>=r.extra,l-=r.extra,r.back+=r.extra}r.was=r.length,r.mode=23;case 23:for(;g=(C=r.distcode[u&(1<<r.distbits)-1])>>>16&255,b=65535&C,!((_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(0==(240&g)){for(v=_,y=g,w=b;g=(C=r.distcode[w+((u&(1<<v+y)-1)>>v)])>>>16&255,b=65535&C,!(v+(_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}u>>>=v,l-=v,r.back+=v}if(u>>>=_,l-=_,r.back+=_,64&g){e.msg="invalid distance code",r.mode=30;break}r.offset=b,r.extra=15&g,r.mode=24;case 24:if(r.extra){for(z=r.extra;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.offset+=u&(1<<r.extra)-1,u>>>=r.extra,l-=r.extra,r.back+=r.extra}if(r.offset>r.dmax){e.msg="invalid distance too far back",r.mode=30;break}r.mode=25;case 25:if(0===h)break e;if(d=c-h,r.offset>d){if((d=r.offset-d)>r.whave&&r.sane){e.msg="invalid distance too far back",r.mode=30;break}p=d>r.wnext?(d-=r.wnext,r.wsize-d):r.wnext-d,d>r.length&&(d=r.length),m=r.window}else m=i,p=a-r.offset,d=r.length;for(h<d&&(d=h),h-=d,r.length-=d;i[a++]=m[p++],--d;);0===r.length&&(r.mode=21);break;case 26:if(0===h)break e;i[a++]=r.length,h--,r.mode=21;break;case 27:if(r.wrap){for(;l<32;){if(0===o)break e;o--,u|=n[s++]<<l,l+=8}if(c-=h,e.total_out+=c,r.total+=c,c&&(e.adler=r.check=r.flags?B(r.check,i,c,a-c):O(r.check,i,c,a-c)),c=h,(r.flags?u:L(u))!==r.check){e.msg="incorrect data check",r.mode=30;break}l=u=0}r.mode=28;case 28:if(r.wrap&&r.flags){for(;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(u!==(4294967295&r.total)){e.msg="incorrect length check",r.mode=30;break}l=u=0}r.mode=29;case 29:x=1;break e;case 30:x=-3;break e;case 31:return-4;case 32:default:return U}return e.next_out=a,e.avail_out=h,e.next_in=s,e.avail_in=o,r.hold=u,r.bits=l,(r.wsize||c!==e.avail_out&&r.mode<30&&(r.mode<27||4!==t))&&Z(e,e.output,e.next_out,c-e.avail_out)?(r.mode=31,-4):(f-=e.avail_in,c-=e.avail_out,e.total_in+=f,e.total_out+=c,r.total+=c,r.wrap&&c&&(e.adler=r.check=r.flags?B(r.check,i,c,e.next_out-c):O(r.check,i,c,e.next_out-c)),e.data_type=r.bits+(r.last?64:0)+(12===r.mode?128:0)+(20===r.mode||15===r.mode?256:0),(0==f&&0===c||4===t)&&x===N&&(x=-5),x)},r.inflateEnd=function(e){if(!e||!e.state)return U;var t=e.state;return t.window&&(t.window=null),e.state=null,N},r.inflateGetHeader=function(e,t){var r;return e&&e.state?0==(2&(r=e.state).wrap)?U:((r.head=t).done=!1,N):U},r.inflateSetDictionary=function(e,t){var r,n=t.length;return e&&e.state?0!==(r=e.state).wrap&&11!==r.mode?U:11===r.mode&&O(1,t,n,0)!==r.check?-3:Z(e,t,n,n)?(r.mode=31,-4):(r.havedict=1,N):U},r.inflateInfo="pako inflate (from Nodeca project)"},{"../utils/common":41,"./adler32":43,"./crc32":45,"./inffast":48,"./inftrees":50}],50:[function(e,t,r){"use strict";var D=e("../utils/common"),F=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258,0,0],N=[16,16,16,16,16,16,16,16,17,17,17,17,18,18,18,18,19,19,19,19,20,20,20,20,21,21,21,21,16,72,78],U=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577,0,0],P=[16,16,16,16,17,17,18,18,19,19,20,20,21,21,22,22,23,23,24,24,25,25,26,26,27,27,28,28,29,29,64,64];t.exports=function(e,t,r,n,i,s,a,o){var h,u,l,f,c,d,p,m,_,g=o.bits,b=0,v=0,y=0,w=0,k=0,x=0,S=0,z=0,C=0,E=0,A=null,I=0,O=new D.Buf16(16),B=new D.Buf16(16),R=null,T=0;for(b=0;b<=15;b++)O[b]=0;for(v=0;v<n;v++)O[t[r+v]]++;for(k=g,w=15;1<=w&&0===O[w];w--);if(w<k&&(k=w),0===w)return i[s++]=20971520,i[s++]=20971520,o.bits=1,0;for(y=1;y<w&&0===O[y];y++);for(k<y&&(k=y),b=z=1;b<=15;b++)if(z<<=1,(z-=O[b])<0)return-1;if(0<z&&(0===e||1!==w))return-1;for(B[1]=0,b=1;b<15;b++)B[b+1]=B[b]+O[b];for(v=0;v<n;v++)0!==t[r+v]&&(a[B[t[r+v]]++]=v);if(d=0===e?(A=R=a,19):1===e?(A=F,I-=257,R=N,T-=257,256):(A=U,R=P,-1),b=y,c=s,S=v=E=0,l=-1,f=(C=1<<(x=k))-1,1===e&&852<C||2===e&&592<C)return 1;for(;;){for(p=b-S,_=a[v]<d?(m=0,a[v]):a[v]>d?(m=R[T+a[v]],A[I+a[v]]):(m=96,0),h=1<<b-S,y=u=1<<x;i[c+(E>>S)+(u-=h)]=p<<24|m<<16|_|0,0!==u;);for(h=1<<b-1;E&h;)h>>=1;if(0!==h?(E&=h-1,E+=h):E=0,v++,0==--O[b]){if(b===w)break;b=t[r+a[v]]}if(k<b&&(E&f)!==l){for(0===S&&(S=k),c+=y,z=1<<(x=b-S);x+S<w&&!((z-=O[x+S])<=0);)x++,z<<=1;if(C+=1<<x,1===e&&852<C||2===e&&592<C)return 1;i[l=E&f]=k<<24|x<<16|c-s|0}}return 0!==E&&(i[c+E]=b-S<<24|64<<16|0),o.bits=k,0}},{"../utils/common":41}],51:[function(e,t,r){"use strict";t.exports={2:"need dictionary",1:"stream end",0:"","-1":"file error","-2":"stream error","-3":"data error","-4":"insufficient memory","-5":"buffer error","-6":"incompatible version"}},{}],52:[function(e,t,r){"use strict";var i=e("../utils/common"),o=0,h=1;function n(e){for(var t=e.length;0<=--t;)e[t]=0}var s=0,a=29,u=256,l=u+1+a,f=30,c=19,_=2*l+1,g=15,d=16,p=7,m=256,b=16,v=17,y=18,w=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],k=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13],x=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,7],S=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],z=new Array(2*(l+2));n(z);var C=new Array(2*f);n(C);var E=new Array(512);n(E);var A=new Array(256);n(A);var I=new Array(a);n(I);var O,B,R,T=new Array(f);function D(e,t,r,n,i){this.static_tree=e,this.extra_bits=t,this.extra_base=r,this.elems=n,this.max_length=i,this.has_stree=e&&e.length}function F(e,t){this.dyn_tree=e,this.max_code=0,this.stat_desc=t}function N(e){return e<256?E[e]:E[256+(e>>>7)]}function U(e,t){e.pending_buf[e.pending++]=255&t,e.pending_buf[e.pending++]=t>>>8&255}function P(e,t,r){e.bi_valid>d-r?(e.bi_buf|=t<<e.bi_valid&65535,U(e,e.bi_buf),e.bi_buf=t>>d-e.bi_valid,e.bi_valid+=r-d):(e.bi_buf|=t<<e.bi_valid&65535,e.bi_valid+=r)}function L(e,t,r){P(e,r[2*t],r[2*t+1])}function j(e,t){for(var r=0;r|=1&e,e>>>=1,r<<=1,0<--t;);return r>>>1}function Z(e,t,r){var n,i,s=new Array(g+1),a=0;for(n=1;n<=g;n++)s[n]=a=a+r[n-1]<<1;for(i=0;i<=t;i++){var o=e[2*i+1];0!==o&&(e[2*i]=j(s[o]++,o))}}function W(e){var t;for(t=0;t<l;t++)e.dyn_ltree[2*t]=0;for(t=0;t<f;t++)e.dyn_dtree[2*t]=0;for(t=0;t<c;t++)e.bl_tree[2*t]=0;e.dyn_ltree[2*m]=1,e.opt_len=e.static_len=0,e.last_lit=e.matches=0}function M(e){8<e.bi_valid?U(e,e.bi_buf):0<e.bi_valid&&(e.pending_buf[e.pending++]=e.bi_buf),e.bi_buf=0,e.bi_valid=0}function H(e,t,r,n){var i=2*t,s=2*r;return e[i]<e[s]||e[i]===e[s]&&n[t]<=n[r]}function G(e,t,r){for(var n=e.heap[r],i=r<<1;i<=e.heap_len&&(i<e.heap_len&&H(t,e.heap[i+1],e.heap[i],e.depth)&&i++,!H(t,n,e.heap[i],e.depth));)e.heap[r]=e.heap[i],r=i,i<<=1;e.heap[r]=n}function K(e,t,r){var n,i,s,a,o=0;if(0!==e.last_lit)for(;n=e.pending_buf[e.d_buf+2*o]<<8|e.pending_buf[e.d_buf+2*o+1],i=e.pending_buf[e.l_buf+o],o++,0===n?L(e,i,t):(L(e,(s=A[i])+u+1,t),0!==(a=w[s])&&P(e,i-=I[s],a),L(e,s=N(--n),r),0!==(a=k[s])&&P(e,n-=T[s],a)),o<e.last_lit;);L(e,m,t)}function Y(e,t){var r,n,i,s=t.dyn_tree,a=t.stat_desc.static_tree,o=t.stat_desc.has_stree,h=t.stat_desc.elems,u=-1;for(e.heap_len=0,e.heap_max=_,r=0;r<h;r++)0!==s[2*r]?(e.heap[++e.heap_len]=u=r,e.depth[r]=0):s[2*r+1]=0;for(;e.heap_len<2;)s[2*(i=e.heap[++e.heap_len]=u<2?++u:0)]=1,e.depth[i]=0,e.opt_len--,o&&(e.static_len-=a[2*i+1]);for(t.max_code=u,r=e.heap_len>>1;1<=r;r--)G(e,s,r);for(i=h;r=e.heap[1],e.heap[1]=e.heap[e.heap_len--],G(e,s,1),n=e.heap[1],e.heap[--e.heap_max]=r,e.heap[--e.heap_max]=n,s[2*i]=s[2*r]+s[2*n],e.depth[i]=(e.depth[r]>=e.depth[n]?e.depth[r]:e.depth[n])+1,s[2*r+1]=s[2*n+1]=i,e.heap[1]=i++,G(e,s,1),2<=e.heap_len;);e.heap[--e.heap_max]=e.heap[1],function(e,t){var r,n,i,s,a,o,h=t.dyn_tree,u=t.max_code,l=t.stat_desc.static_tree,f=t.stat_desc.has_stree,c=t.stat_desc.extra_bits,d=t.stat_desc.extra_base,p=t.stat_desc.max_length,m=0;for(s=0;s<=g;s++)e.bl_count[s]=0;for(h[2*e.heap[e.heap_max]+1]=0,r=e.heap_max+1;r<_;r++)p<(s=h[2*h[2*(n=e.heap[r])+1]+1]+1)&&(s=p,m++),h[2*n+1]=s,u<n||(e.bl_count[s]++,a=0,d<=n&&(a=c[n-d]),o=h[2*n],e.opt_len+=o*(s+a),f&&(e.static_len+=o*(l[2*n+1]+a)));if(0!==m){do{for(s=p-1;0===e.bl_count[s];)s--;e.bl_count[s]--,e.bl_count[s+1]+=2,e.bl_count[p]--,m-=2}while(0<m);for(s=p;0!==s;s--)for(n=e.bl_count[s];0!==n;)u<(i=e.heap[--r])||(h[2*i+1]!==s&&(e.opt_len+=(s-h[2*i+1])*h[2*i],h[2*i+1]=s),n--)}}(e,t),Z(s,u,e.bl_count)}function X(e,t,r){var n,i,s=-1,a=t[1],o=0,h=7,u=4;for(0===a&&(h=138,u=3),t[2*(r+1)+1]=65535,n=0;n<=r;n++)i=a,a=t[2*(n+1)+1],++o<h&&i===a||(o<u?e.bl_tree[2*i]+=o:0!==i?(i!==s&&e.bl_tree[2*i]++,e.bl_tree[2*b]++):o<=10?e.bl_tree[2*v]++:e.bl_tree[2*y]++,s=i,u=(o=0)===a?(h=138,3):i===a?(h=6,3):(h=7,4))}function V(e,t,r){var n,i,s=-1,a=t[1],o=0,h=7,u=4;for(0===a&&(h=138,u=3),n=0;n<=r;n++)if(i=a,a=t[2*(n+1)+1],!(++o<h&&i===a)){if(o<u)for(;L(e,i,e.bl_tree),0!=--o;);else 0!==i?(i!==s&&(L(e,i,e.bl_tree),o--),L(e,b,e.bl_tree),P(e,o-3,2)):o<=10?(L(e,v,e.bl_tree),P(e,o-3,3)):(L(e,y,e.bl_tree),P(e,o-11,7));s=i,u=(o=0)===a?(h=138,3):i===a?(h=6,3):(h=7,4)}}n(T);var q=!1;function J(e,t,r,n){P(e,(s<<1)+(n?1:0),3),function(e,t,r,n){M(e),n&&(U(e,r),U(e,~r)),i.arraySet(e.pending_buf,e.window,t,r,e.pending),e.pending+=r}(e,t,r,!0)}r._tr_init=function(e){q||(function(){var e,t,r,n,i,s=new Array(g+1);for(n=r=0;n<a-1;n++)for(I[n]=r,e=0;e<1<<w[n];e++)A[r++]=n;for(A[r-1]=n,n=i=0;n<16;n++)for(T[n]=i,e=0;e<1<<k[n];e++)E[i++]=n;for(i>>=7;n<f;n++)for(T[n]=i<<7,e=0;e<1<<k[n]-7;e++)E[256+i++]=n;for(t=0;t<=g;t++)s[t]=0;for(e=0;e<=143;)z[2*e+1]=8,e++,s[8]++;for(;e<=255;)z[2*e+1]=9,e++,s[9]++;for(;e<=279;)z[2*e+1]=7,e++,s[7]++;for(;e<=287;)z[2*e+1]=8,e++,s[8]++;for(Z(z,l+1,s),e=0;e<f;e++)C[2*e+1]=5,C[2*e]=j(e,5);O=new D(z,w,u+1,l,g),B=new D(C,k,0,f,g),R=new D(new Array(0),x,0,c,p)}(),q=!0),e.l_desc=new F(e.dyn_ltree,O),e.d_desc=new F(e.dyn_dtree,B),e.bl_desc=new F(e.bl_tree,R),e.bi_buf=0,e.bi_valid=0,W(e)},r._tr_stored_block=J,r._tr_flush_block=function(e,t,r,n){var i,s,a=0;0<e.level?(2===e.strm.data_type&&(e.strm.data_type=function(e){var t,r=4093624447;for(t=0;t<=31;t++,r>>>=1)if(1&r&&0!==e.dyn_ltree[2*t])return o;if(0!==e.dyn_ltree[18]||0!==e.dyn_ltree[20]||0!==e.dyn_ltree[26])return h;for(t=32;t<u;t++)if(0!==e.dyn_ltree[2*t])return h;return o}(e)),Y(e,e.l_desc),Y(e,e.d_desc),a=function(e){var t;for(X(e,e.dyn_ltree,e.l_desc.max_code),X(e,e.dyn_dtree,e.d_desc.max_code),Y(e,e.bl_desc),t=c-1;3<=t&&0===e.bl_tree[2*S[t]+1];t--);return e.opt_len+=3*(t+1)+5+5+4,t}(e),i=e.opt_len+3+7>>>3,(s=e.static_len+3+7>>>3)<=i&&(i=s)):i=s=r+5,r+4<=i&&-1!==t?J(e,t,r,n):4===e.strategy||s===i?(P(e,2+(n?1:0),3),K(e,z,C)):(P(e,4+(n?1:0),3),function(e,t,r,n){var i;for(P(e,t-257,5),P(e,r-1,5),P(e,n-4,4),i=0;i<n;i++)P(e,e.bl_tree[2*S[i]+1],3);V(e,e.dyn_ltree,t-1),V(e,e.dyn_dtree,r-1)}(e,e.l_desc.max_code+1,e.d_desc.max_code+1,a+1),K(e,e.dyn_ltree,e.dyn_dtree)),W(e),n&&M(e)},r._tr_tally=function(e,t,r){return e.pending_buf[e.d_buf+2*e.last_lit]=t>>>8&255,e.pending_buf[e.d_buf+2*e.last_lit+1]=255&t,e.pending_buf[e.l_buf+e.last_lit]=255&r,e.last_lit++,0===t?e.dyn_ltree[2*r]++:(e.matches++,t--,e.dyn_ltree[2*(A[r]+u+1)]++,e.dyn_dtree[2*N(t)]++),e.last_lit===e.lit_bufsize-1},r._tr_align=function(e){P(e,2,3),L(e,m,z),function(e){16===e.bi_valid?(U(e,e.bi_buf),e.bi_buf=0,e.bi_valid=0):8<=e.bi_valid&&(e.pending_buf[e.pending++]=255&e.bi_buf,e.bi_buf>>=8,e.bi_valid-=8)}(e)}},{"../utils/common":41}],53:[function(e,t,r){"use strict";t.exports=function(){this.input=null,this.next_in=0,this.avail_in=0,this.total_in=0,this.output=null,this.next_out=0,this.avail_out=0,this.total_out=0,this.msg="",this.state=null,this.data_type=2,this.adler=0}},{}],54:[function(e,t,r){(function(e){!function(r,n){"use strict";if(!r.setImmediate){var i,s,t,a,o=1,h={},u=!1,l=r.document,e=Object.getPrototypeOf&&Object.getPrototypeOf(r);e=e&&e.setTimeout?e:r,i="[object process]"==={}.toString.call(r.process)?function(e){process.nextTick(function(){c(e)})}:function(){if(r.postMessage&&!r.importScripts){var e=!0,t=r.onmessage;return r.onmessage=function(){e=!1},r.postMessage("","*"),r.onmessage=t,e}}()?(a="setImmediate$"+Math.random()+"$",r.addEventListener?r.addEventListener("message",d,!1):r.attachEvent("onmessage",d),function(e){r.postMessage(a+e,"*")}):r.MessageChannel?((t=new MessageChannel).port1.onmessage=function(e){c(e.data)},function(e){t.port2.postMessage(e)}):l&&"onreadystatechange"in l.createElement("script")?(s=l.documentElement,function(e){var t=l.createElement("script");t.onreadystatechange=function(){c(e),t.onreadystatechange=null,s.removeChild(t),t=null},s.appendChild(t)}):function(e){setTimeout(c,0,e)},e.setImmediate=function(e){"function"!=typeof e&&(e=new Function(""+e));for(var t=new Array(arguments.length-1),r=0;r<t.length;r++)t[r]=arguments[r+1];var n={callback:e,args:t};return h[o]=n,i(o),o++},e.clearImmediate=f}function f(e){delete h[e]}function c(e){if(u)setTimeout(c,0,e);else{var t=h[e];if(t){u=!0;try{!function(e){var t=e.callback,r=e.args;switch(r.length){case 0:t();break;case 1:t(r[0]);break;case 2:t(r[0],r[1]);break;case 3:t(r[0],r[1],r[2]);break;default:t.apply(n,r)}}(t)}finally{f(e),u=!1}}}}function d(e){e.source===r&&"string"==typeof e.data&&0===e.data.indexOf(a)&&c(+e.data.slice(a.length))}}("undefined"==typeof self?void 0===e?this:e:self)}).call(this,"undefined"!=typeof __webpack_require__.g?__webpack_require__.g:"undefined"!=typeof self?self:"undefined"!=typeof window?window:{})},{}]},{},[10])(10)});
-
-/***/ }),
-
-/***/ "./node_modules/lodash.memoize/index.js":
-/*!**********************************************!*\
-  !*** ./node_modules/lodash.memoize/index.js ***!
-  \**********************************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
-
-/**
- * lodash (Custom Build) <https://lodash.com/>
- * Build: `lodash modularize exports="npm" -o ./`
- * Copyright jQuery Foundation and other contributors <https://jquery.org/>
- * Released under MIT license <https://lodash.com/license>
- * Based on Underscore.js 1.8.3 <http://underscorejs.org/LICENSE>
- * Copyright Jeremy Ashkenas, DocumentCloud and Investigative Reporters & Editors
- */
-
-/** Used as the `TypeError` message for "Functions" methods. */
-var FUNC_ERROR_TEXT = 'Expected a function';
-
-/** Used to stand-in for `undefined` hash values. */
-var HASH_UNDEFINED = '__lodash_hash_undefined__';
-
-/** `Object#toString` result references. */
-var funcTag = '[object Function]',
-    genTag = '[object GeneratorFunction]';
-
-/**
- * Used to match `RegExp`
- * [syntax characters](http://ecma-international.org/ecma-262/7.0/#sec-patterns).
- */
-var reRegExpChar = /[\\^$.*+?()[\]{}|]/g;
-
-/** Used to detect host constructors (Safari). */
-var reIsHostCtor = /^\[object .+?Constructor\]$/;
-
-/** Detect free variable `global` from Node.js. */
-var freeGlobal = typeof __webpack_require__.g == 'object' && __webpack_require__.g && __webpack_require__.g.Object === Object && __webpack_require__.g;
-
-/** Detect free variable `self`. */
-var freeSelf = typeof self == 'object' && self && self.Object === Object && self;
-
-/** Used as a reference to the global object. */
-var root = freeGlobal || freeSelf || Function('return this')();
-
-/**
- * Gets the value at `key` of `object`.
- *
- * @private
- * @param {Object} [object] The object to query.
- * @param {string} key The key of the property to get.
- * @returns {*} Returns the property value.
- */
-function getValue(object, key) {
-  return object == null ? undefined : object[key];
-}
-
-/**
- * Checks if `value` is a host object in IE < 9.
- *
- * @private
- * @param {*} value The value to check.
- * @returns {boolean} Returns `true` if `value` is a host object, else `false`.
- */
-function isHostObject(value) {
-  // Many host objects are `Object` objects that can coerce to strings
-  // despite having improperly defined `toString` methods.
-  var result = false;
-  if (value != null && typeof value.toString != 'function') {
-    try {
-      result = !!(value + '');
-    } catch (e) {}
-  }
-  return result;
-}
-
-/** Used for built-in method references. */
-var arrayProto = Array.prototype,
-    funcProto = Function.prototype,
-    objectProto = Object.prototype;
-
-/** Used to detect overreaching core-js shims. */
-var coreJsData = root['__core-js_shared__'];
-
-/** Used to detect methods masquerading as native. */
-var maskSrcKey = (function() {
-  var uid = /[^.]+$/.exec(coreJsData && coreJsData.keys && coreJsData.keys.IE_PROTO || '');
-  return uid ? ('Symbol(src)_1.' + uid) : '';
-}());
-
-/** Used to resolve the decompiled source of functions. */
-var funcToString = funcProto.toString;
-
-/** Used to check objects for own properties. */
-var hasOwnProperty = objectProto.hasOwnProperty;
-
-/**
- * Used to resolve the
- * [`toStringTag`](http://ecma-international.org/ecma-262/7.0/#sec-object.prototype.tostring)
- * of values.
- */
-var objectToString = objectProto.toString;
-
-/** Used to detect if a method is native. */
-var reIsNative = RegExp('^' +
-  funcToString.call(hasOwnProperty).replace(reRegExpChar, '\\$&')
-  .replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, '$1.*?') + '$'
-);
-
-/** Built-in value references. */
-var splice = arrayProto.splice;
-
-/* Built-in method references that are verified to be native. */
-var Map = getNative(root, 'Map'),
-    nativeCreate = getNative(Object, 'create');
-
-/**
- * Creates a hash object.
- *
- * @private
- * @constructor
- * @param {Array} [entries] The key-value pairs to cache.
- */
-function Hash(entries) {
-  var index = -1,
-      length = entries ? entries.length : 0;
-
-  this.clear();
-  while (++index < length) {
-    var entry = entries[index];
-    this.set(entry[0], entry[1]);
-  }
-}
-
-/**
- * Removes all key-value entries from the hash.
- *
- * @private
- * @name clear
- * @memberOf Hash
- */
-function hashClear() {
-  this.__data__ = nativeCreate ? nativeCreate(null) : {};
-}
-
-/**
- * Removes `key` and its value from the hash.
- *
- * @private
- * @name delete
- * @memberOf Hash
- * @param {Object} hash The hash to modify.
- * @param {string} key The key of the value to remove.
- * @returns {boolean} Returns `true` if the entry was removed, else `false`.
- */
-function hashDelete(key) {
-  return this.has(key) && delete this.__data__[key];
-}
-
-/**
- * Gets the hash value for `key`.
- *
- * @private
- * @name get
- * @memberOf Hash
- * @param {string} key The key of the value to get.
- * @returns {*} Returns the entry value.
- */
-function hashGet(key) {
-  var data = this.__data__;
-  if (nativeCreate) {
-    var result = data[key];
-    return result === HASH_UNDEFINED ? undefined : result;
-  }
-  return hasOwnProperty.call(data, key) ? data[key] : undefined;
-}
-
-/**
- * Checks if a hash value for `key` exists.
- *
- * @private
- * @name has
- * @memberOf Hash
- * @param {string} key The key of the entry to check.
- * @returns {boolean} Returns `true` if an entry for `key` exists, else `false`.
- */
-function hashHas(key) {
-  var data = this.__data__;
-  return nativeCreate ? data[key] !== undefined : hasOwnProperty.call(data, key);
-}
-
-/**
- * Sets the hash `key` to `value`.
- *
- * @private
- * @name set
- * @memberOf Hash
- * @param {string} key The key of the value to set.
- * @param {*} value The value to set.
- * @returns {Object} Returns the hash instance.
- */
-function hashSet(key, value) {
-  var data = this.__data__;
-  data[key] = (nativeCreate && value === undefined) ? HASH_UNDEFINED : value;
-  return this;
-}
-
-// Add methods to `Hash`.
-Hash.prototype.clear = hashClear;
-Hash.prototype['delete'] = hashDelete;
-Hash.prototype.get = hashGet;
-Hash.prototype.has = hashHas;
-Hash.prototype.set = hashSet;
-
-/**
- * Creates an list cache object.
- *
- * @private
- * @constructor
- * @param {Array} [entries] The key-value pairs to cache.
- */
-function ListCache(entries) {
-  var index = -1,
-      length = entries ? entries.length : 0;
-
-  this.clear();
-  while (++index < length) {
-    var entry = entries[index];
-    this.set(entry[0], entry[1]);
-  }
-}
-
-/**
- * Removes all key-value entries from the list cache.
- *
- * @private
- * @name clear
- * @memberOf ListCache
- */
-function listCacheClear() {
-  this.__data__ = [];
-}
-
-/**
- * Removes `key` and its value from the list cache.
- *
- * @private
- * @name delete
- * @memberOf ListCache
- * @param {string} key The key of the value to remove.
- * @returns {boolean} Returns `true` if the entry was removed, else `false`.
- */
-function listCacheDelete(key) {
-  var data = this.__data__,
-      index = assocIndexOf(data, key);
-
-  if (index < 0) {
-    return false;
-  }
-  var lastIndex = data.length - 1;
-  if (index == lastIndex) {
-    data.pop();
-  } else {
-    splice.call(data, index, 1);
-  }
-  return true;
-}
-
-/**
- * Gets the list cache value for `key`.
- *
- * @private
- * @name get
- * @memberOf ListCache
- * @param {string} key The key of the value to get.
- * @returns {*} Returns the entry value.
- */
-function listCacheGet(key) {
-  var data = this.__data__,
-      index = assocIndexOf(data, key);
-
-  return index < 0 ? undefined : data[index][1];
-}
-
-/**
- * Checks if a list cache value for `key` exists.
- *
- * @private
- * @name has
- * @memberOf ListCache
- * @param {string} key The key of the entry to check.
- * @returns {boolean} Returns `true` if an entry for `key` exists, else `false`.
- */
-function listCacheHas(key) {
-  return assocIndexOf(this.__data__, key) > -1;
-}
-
-/**
- * Sets the list cache `key` to `value`.
- *
- * @private
- * @name set
- * @memberOf ListCache
- * @param {string} key The key of the value to set.
- * @param {*} value The value to set.
- * @returns {Object} Returns the list cache instance.
- */
-function listCacheSet(key, value) {
-  var data = this.__data__,
-      index = assocIndexOf(data, key);
-
-  if (index < 0) {
-    data.push([key, value]);
-  } else {
-    data[index][1] = value;
-  }
-  return this;
-}
-
-// Add methods to `ListCache`.
-ListCache.prototype.clear = listCacheClear;
-ListCache.prototype['delete'] = listCacheDelete;
-ListCache.prototype.get = listCacheGet;
-ListCache.prototype.has = listCacheHas;
-ListCache.prototype.set = listCacheSet;
-
-/**
- * Creates a map cache object to store key-value pairs.
- *
- * @private
- * @constructor
- * @param {Array} [entries] The key-value pairs to cache.
- */
-function MapCache(entries) {
-  var index = -1,
-      length = entries ? entries.length : 0;
-
-  this.clear();
-  while (++index < length) {
-    var entry = entries[index];
-    this.set(entry[0], entry[1]);
-  }
-}
-
-/**
- * Removes all key-value entries from the map.
- *
- * @private
- * @name clear
- * @memberOf MapCache
- */
-function mapCacheClear() {
-  this.__data__ = {
-    'hash': new Hash,
-    'map': new (Map || ListCache),
-    'string': new Hash
-  };
-}
-
-/**
- * Removes `key` and its value from the map.
- *
- * @private
- * @name delete
- * @memberOf MapCache
- * @param {string} key The key of the value to remove.
- * @returns {boolean} Returns `true` if the entry was removed, else `false`.
- */
-function mapCacheDelete(key) {
-  return getMapData(this, key)['delete'](key);
-}
-
-/**
- * Gets the map value for `key`.
- *
- * @private
- * @name get
- * @memberOf MapCache
- * @param {string} key The key of the value to get.
- * @returns {*} Returns the entry value.
- */
-function mapCacheGet(key) {
-  return getMapData(this, key).get(key);
-}
-
-/**
- * Checks if a map value for `key` exists.
- *
- * @private
- * @name has
- * @memberOf MapCache
- * @param {string} key The key of the entry to check.
- * @returns {boolean} Returns `true` if an entry for `key` exists, else `false`.
- */
-function mapCacheHas(key) {
-  return getMapData(this, key).has(key);
-}
-
-/**
- * Sets the map `key` to `value`.
- *
- * @private
- * @name set
- * @memberOf MapCache
- * @param {string} key The key of the value to set.
- * @param {*} value The value to set.
- * @returns {Object} Returns the map cache instance.
- */
-function mapCacheSet(key, value) {
-  getMapData(this, key).set(key, value);
-  return this;
-}
-
-// Add methods to `MapCache`.
-MapCache.prototype.clear = mapCacheClear;
-MapCache.prototype['delete'] = mapCacheDelete;
-MapCache.prototype.get = mapCacheGet;
-MapCache.prototype.has = mapCacheHas;
-MapCache.prototype.set = mapCacheSet;
-
-/**
- * Gets the index at which the `key` is found in `array` of key-value pairs.
- *
- * @private
- * @param {Array} array The array to inspect.
- * @param {*} key The key to search for.
- * @returns {number} Returns the index of the matched value, else `-1`.
- */
-function assocIndexOf(array, key) {
-  var length = array.length;
-  while (length--) {
-    if (eq(array[length][0], key)) {
-      return length;
-    }
-  }
-  return -1;
-}
-
-/**
- * The base implementation of `_.isNative` without bad shim checks.
- *
- * @private
- * @param {*} value The value to check.
- * @returns {boolean} Returns `true` if `value` is a native function,
- *  else `false`.
- */
-function baseIsNative(value) {
-  if (!isObject(value) || isMasked(value)) {
-    return false;
-  }
-  var pattern = (isFunction(value) || isHostObject(value)) ? reIsNative : reIsHostCtor;
-  return pattern.test(toSource(value));
-}
-
-/**
- * Gets the data for `map`.
- *
- * @private
- * @param {Object} map The map to query.
- * @param {string} key The reference key.
- * @returns {*} Returns the map data.
- */
-function getMapData(map, key) {
-  var data = map.__data__;
-  return isKeyable(key)
-    ? data[typeof key == 'string' ? 'string' : 'hash']
-    : data.map;
-}
-
-/**
- * Gets the native function at `key` of `object`.
- *
- * @private
- * @param {Object} object The object to query.
- * @param {string} key The key of the method to get.
- * @returns {*} Returns the function if it's native, else `undefined`.
- */
-function getNative(object, key) {
-  var value = getValue(object, key);
-  return baseIsNative(value) ? value : undefined;
-}
-
-/**
- * Checks if `value` is suitable for use as unique object key.
- *
- * @private
- * @param {*} value The value to check.
- * @returns {boolean} Returns `true` if `value` is suitable, else `false`.
- */
-function isKeyable(value) {
-  var type = typeof value;
-  return (type == 'string' || type == 'number' || type == 'symbol' || type == 'boolean')
-    ? (value !== '__proto__')
-    : (value === null);
-}
-
-/**
- * Checks if `func` has its source masked.
- *
- * @private
- * @param {Function} func The function to check.
- * @returns {boolean} Returns `true` if `func` is masked, else `false`.
- */
-function isMasked(func) {
-  return !!maskSrcKey && (maskSrcKey in func);
-}
-
-/**
- * Converts `func` to its source code.
- *
- * @private
- * @param {Function} func The function to process.
- * @returns {string} Returns the source code.
- */
-function toSource(func) {
-  if (func != null) {
-    try {
-      return funcToString.call(func);
-    } catch (e) {}
-    try {
-      return (func + '');
-    } catch (e) {}
-  }
-  return '';
-}
-
-/**
- * Creates a function that memoizes the result of `func`. If `resolver` is
- * provided, it determines the cache key for storing the result based on the
- * arguments provided to the memoized function. By default, the first argument
- * provided to the memoized function is used as the map cache key. The `func`
- * is invoked with the `this` binding of the memoized function.
- *
- * **Note:** The cache is exposed as the `cache` property on the memoized
- * function. Its creation may be customized by replacing the `_.memoize.Cache`
- * constructor with one whose instances implement the
- * [`Map`](http://ecma-international.org/ecma-262/7.0/#sec-properties-of-the-map-prototype-object)
- * method interface of `delete`, `get`, `has`, and `set`.
- *
- * @static
- * @memberOf _
- * @since 0.1.0
- * @category Function
- * @param {Function} func The function to have its output memoized.
- * @param {Function} [resolver] The function to resolve the cache key.
- * @returns {Function} Returns the new memoized function.
- * @example
- *
- * var object = { 'a': 1, 'b': 2 };
- * var other = { 'c': 3, 'd': 4 };
- *
- * var values = _.memoize(_.values);
- * values(object);
- * // => [1, 2]
- *
- * values(other);
- * // => [3, 4]
- *
- * object.a = 2;
- * values(object);
- * // => [1, 2]
- *
- * // Modify the result cache.
- * values.cache.set(object, ['a', 'b']);
- * values(object);
- * // => ['a', 'b']
- *
- * // Replace `_.memoize.Cache`.
- * _.memoize.Cache = WeakMap;
- */
-function memoize(func, resolver) {
-  if (typeof func != 'function' || (resolver && typeof resolver != 'function')) {
-    throw new TypeError(FUNC_ERROR_TEXT);
-  }
-  var memoized = function() {
-    var args = arguments,
-        key = resolver ? resolver.apply(this, args) : args[0],
-        cache = memoized.cache;
-
-    if (cache.has(key)) {
-      return cache.get(key);
-    }
-    var result = func.apply(this, args);
-    memoized.cache = cache.set(key, result);
-    return result;
-  };
-  memoized.cache = new (memoize.Cache || MapCache);
-  return memoized;
-}
-
-// Assign cache to `_.memoize`.
-memoize.Cache = MapCache;
-
-/**
- * Performs a
- * [`SameValueZero`](http://ecma-international.org/ecma-262/7.0/#sec-samevaluezero)
- * comparison between two values to determine if they are equivalent.
- *
- * @static
- * @memberOf _
- * @since 4.0.0
- * @category Lang
- * @param {*} value The value to compare.
- * @param {*} other The other value to compare.
- * @returns {boolean} Returns `true` if the values are equivalent, else `false`.
- * @example
- *
- * var object = { 'a': 1 };
- * var other = { 'a': 1 };
- *
- * _.eq(object, object);
- * // => true
- *
- * _.eq(object, other);
- * // => false
- *
- * _.eq('a', 'a');
- * // => true
- *
- * _.eq('a', Object('a'));
- * // => false
- *
- * _.eq(NaN, NaN);
- * // => true
- */
-function eq(value, other) {
-  return value === other || (value !== value && other !== other);
-}
-
-/**
- * Checks if `value` is classified as a `Function` object.
- *
- * @static
- * @memberOf _
- * @since 0.1.0
- * @category Lang
- * @param {*} value The value to check.
- * @returns {boolean} Returns `true` if `value` is a function, else `false`.
- * @example
- *
- * _.isFunction(_);
- * // => true
- *
- * _.isFunction(/abc/);
- * // => false
- */
-function isFunction(value) {
-  // The use of `Object#toString` avoids issues with the `typeof` operator
-  // in Safari 8-9 which returns 'object' for typed array and other constructors.
-  var tag = isObject(value) ? objectToString.call(value) : '';
-  return tag == funcTag || tag == genTag;
-}
-
-/**
- * Checks if `value` is the
- * [language type](http://www.ecma-international.org/ecma-262/7.0/#sec-ecmascript-language-types)
- * of `Object`. (e.g. arrays, functions, objects, regexes, `new Number(0)`, and `new String('')`)
- *
- * @static
- * @memberOf _
- * @since 0.1.0
- * @category Lang
- * @param {*} value The value to check.
- * @returns {boolean} Returns `true` if `value` is an object, else `false`.
- * @example
- *
- * _.isObject({});
- * // => true
- *
- * _.isObject([1, 2, 3]);
- * // => true
- *
- * _.isObject(_.noop);
- * // => true
- *
- * _.isObject(null);
- * // => false
- */
-function isObject(value) {
-  var type = typeof value;
-  return !!value && (type == 'object' || type == 'function');
-}
-
-module.exports = memoize;
-
 
 /***/ }),
 
@@ -144660,27 +143195,6 @@ function joinPath() {
     return relevantPaths.join("/");
 }
 
-
-/***/ }),
-
-/***/ "./node_modules/merge-class-names/dist/esm/index.js":
-/*!**********************************************************!*\
-  !*** ./node_modules/merge-class-names/dist/esm/index.js ***!
-  \**********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ mergeClassNames)
-/* harmony export */ });
-function mergeClassNames() {
-  return Array.prototype.slice.call(arguments).reduce(function (classList, arg) {
-    return classList.concat(arg);
-  }, []).filter(function (arg) {
-    return typeof arg === 'string';
-  }).join(' ');
-}
 
 /***/ }),
 
@@ -173929,7 +172443,7 @@ async function node_utils_fetchData(url) {
 class NodeFilterFactory extends BaseFilterFactory {}
 class NodeCanvasFactory extends BaseCanvasFactory {
   _createCanvas(width, height) {
-    const require = process.getBuiltinModule("module").createRequire("file:///c:/Final/node_modules/pdfjs-dist/build/pdf.mjs");
+    const require = process.getBuiltinModule("module").createRequire("file:///C:/Exam/node_modules/pdfjs-dist/build/pdf.mjs");
     const canvas = require("@napi-rs/canvas");
     return canvas.createCanvas(width, height);
   }
@@ -231870,3120 +230384,6 @@ function getSpinSize() {
 
 /***/ }),
 
-/***/ "./node_modules/react-calendar/dist/esm/Calendar.js":
-/*!**********************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/Calendar.js ***!
-  \**********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Calendar)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var merge_class_names__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! merge-class-names */ "./node_modules/merge-class-names/dist/esm/index.js");
-/* harmony import */ var _Calendar_Navigation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./Calendar/Navigation */ "./node_modules/react-calendar/dist/esm/Calendar/Navigation.js");
-/* harmony import */ var _CenturyView__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./CenturyView */ "./node_modules/react-calendar/dist/esm/CenturyView.js");
-/* harmony import */ var _DecadeView__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./DecadeView */ "./node_modules/react-calendar/dist/esm/DecadeView.js");
-/* harmony import */ var _YearView__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./YearView */ "./node_modules/react-calendar/dist/esm/YearView.js");
-/* harmony import */ var _MonthView__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./MonthView */ "./node_modules/react-calendar/dist/esm/MonthView.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-/* harmony import */ var _shared_utils__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./shared/utils */ "./node_modules/react-calendar/dist/esm/shared/utils.js");
-var _excluded = ["activeStartDate", "defaultActiveStartDate", "defaultValue", "defaultView", "maxDetail", "minDetail", "value", "view"];
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
-
-function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
-
-function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
-
-function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
-
-function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
-
-function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
-
-function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
-
-function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
-
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-
-function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
-
-function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
-
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-
-
-
-
-
-
-
-
-
-
-
-
-var defaultMinDate = new Date();
-defaultMinDate.setFullYear(1, 0, 1);
-defaultMinDate.setHours(0, 0, 0, 0);
-var defaultMaxDate = new Date(8.64e15);
-var baseClassName = 'react-calendar';
-var allViews = ['century', 'decade', 'year', 'month'];
-var allValueTypes = [].concat(_toConsumableArray(allViews.slice(1)), ['day']);
-
-function toDate(value) {
-  if (value instanceof Date) {
-    return value;
-  }
-
-  return new Date(value);
-}
-/**
- * Returns views array with disallowed values cut off.
- */
-
-
-function getLimitedViews(minDetail, maxDetail) {
-  return allViews.slice(allViews.indexOf(minDetail), allViews.indexOf(maxDetail) + 1);
-}
-/**
- * Determines whether a given view is allowed with currently applied settings.
- */
-
-
-function isViewAllowed(view, minDetail, maxDetail) {
-  var views = getLimitedViews(minDetail, maxDetail);
-  return views.indexOf(view) !== -1;
-}
-/**
- * Gets either provided view if allowed by minDetail and maxDetail, or gets
- * the default view if not allowed.
- */
-
-
-function getView(view, minDetail, maxDetail) {
-  if (isViewAllowed(view, minDetail, maxDetail)) {
-    return view;
-  }
-
-  return maxDetail;
-}
-/**
- * Returns value type that can be returned with currently applied settings.
- */
-
-
-function getValueType(maxDetail) {
-  return allValueTypes[allViews.indexOf(maxDetail)];
-}
-
-function getValue(value, index) {
-  if (!value) {
-    return null;
-  }
-
-  var rawValue = Array.isArray(value) && value.length === 2 ? value[index] : value;
-
-  if (!rawValue) {
-    return null;
-  }
-
-  var valueDate = toDate(rawValue);
-
-  if (isNaN(valueDate.getTime())) {
-    throw new Error("Invalid date: ".concat(value));
-  }
-
-  return valueDate;
-}
-
-function getDetailValue(_ref, index) {
-  var value = _ref.value,
-      minDate = _ref.minDate,
-      maxDate = _ref.maxDate,
-      maxDetail = _ref.maxDetail;
-  var valuePiece = getValue(value, index);
-
-  if (!valuePiece) {
-    return null;
-  }
-
-  var valueType = getValueType(maxDetail);
-  var detailValueFrom = [_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBegin, _shared_dates__WEBPACK_IMPORTED_MODULE_8__.getEnd][index](valueType, valuePiece);
-  return (0,_shared_utils__WEBPACK_IMPORTED_MODULE_10__.between)(detailValueFrom, minDate, maxDate);
-}
-
-var getDetailValueFrom = function getDetailValueFrom(args) {
-  return getDetailValue(args, 0);
-};
-
-var getDetailValueTo = function getDetailValueTo(args) {
-  return getDetailValue(args, 1);
-};
-
-var getDetailValueArray = function getDetailValueArray(args) {
-  var value = args.value;
-
-  if (Array.isArray(value)) {
-    return value;
-  }
-
-  return [getDetailValueFrom, getDetailValueTo].map(function (fn) {
-    return fn(args);
-  });
-};
-
-function getActiveStartDate(props) {
-  var maxDate = props.maxDate,
-      maxDetail = props.maxDetail,
-      minDate = props.minDate,
-      minDetail = props.minDetail,
-      value = props.value,
-      view = props.view;
-  var rangeType = getView(view, minDetail, maxDetail);
-  var valueFrom = getDetailValueFrom({
-    value: value,
-    minDate: minDate,
-    maxDate: maxDate,
-    maxDetail: maxDetail
-  }) || new Date();
-  return (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBegin)(rangeType, valueFrom);
-}
-
-function getInitialActiveStartDate(props) {
-  var activeStartDate = props.activeStartDate,
-      defaultActiveStartDate = props.defaultActiveStartDate,
-      defaultValue = props.defaultValue,
-      defaultView = props.defaultView,
-      maxDetail = props.maxDetail,
-      minDetail = props.minDetail,
-      value = props.value,
-      view = props.view,
-      otherProps = _objectWithoutProperties(props, _excluded);
-
-  var rangeType = getView(view, minDetail, maxDetail);
-  var valueFrom = activeStartDate || defaultActiveStartDate;
-
-  if (valueFrom) {
-    return (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBegin)(rangeType, valueFrom);
-  }
-
-  return getActiveStartDate(_objectSpread({
-    maxDetail: maxDetail,
-    minDetail: minDetail,
-    value: value || defaultValue,
-    view: view || defaultView
-  }, otherProps));
-}
-
-var getIsSingleValue = function getIsSingleValue(value) {
-  return value && [].concat(value).length === 1;
-};
-
-var Calendar = /*#__PURE__*/function (_Component) {
-  _inherits(Calendar, _Component);
-
-  var _super = _createSuper(Calendar);
-
-  function Calendar() {
-    var _this;
-
-    _classCallCheck(this, Calendar);
-
-    for (var _len = arguments.length, _args = new Array(_len), _key = 0; _key < _len; _key++) {
-      _args[_key] = arguments[_key];
-    }
-
-    _this = _super.call.apply(_super, [this].concat(_args));
-
-    _defineProperty(_assertThisInitialized(_this), "state", {
-      activeStartDate: _this.props.defaultActiveStartDate,
-      value: _this.props.defaultValue,
-      view: _this.props.defaultView
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "setStateAndCallCallbacks", function (nextState, event, callback) {
-      var _assertThisInitialize = _assertThisInitialized(_this),
-          previousActiveStartDate = _assertThisInitialize.activeStartDate,
-          previousView = _assertThisInitialize.view;
-
-      var _this$props = _this.props,
-          allowPartialRange = _this$props.allowPartialRange,
-          onActiveStartDateChange = _this$props.onActiveStartDateChange,
-          onChange = _this$props.onChange,
-          onViewChange = _this$props.onViewChange,
-          selectRange = _this$props.selectRange;
-      var prevArgs = {
-        activeStartDate: previousActiveStartDate,
-        view: previousView
-      };
-
-      _this.setState(nextState, function () {
-        var args = {
-          action: nextState.action,
-          activeStartDate: nextState.activeStartDate || _this.activeStartDate,
-          value: nextState.value || _this.value,
-          view: nextState.view || _this.view
-        };
-
-        function shouldUpdate(key) {
-          return (// Key must exist, and…
-            key in nextState && ( // …key changed from undefined to defined or the other way around, or…
-            _typeof(nextState[key]) !== _typeof(prevArgs[key]) || ( // …value changed.
-            nextState[key] instanceof Date ? nextState[key].getTime() !== prevArgs[key].getTime() : nextState[key] !== prevArgs[key]))
-          );
-        }
-
-        if (shouldUpdate('activeStartDate')) {
-          if (onActiveStartDateChange) onActiveStartDateChange(args);
-        }
-
-        if (shouldUpdate('view')) {
-          if (onViewChange) onViewChange(args);
-        }
-
-        if (shouldUpdate('value')) {
-          if (onChange) {
-            if (selectRange) {
-              var isSingleValue = getIsSingleValue(nextState.value);
-
-              if (!isSingleValue) {
-                onChange(nextState.value, event);
-              } else if (allowPartialRange) {
-                onChange([nextState.value], event);
-              }
-            } else {
-              onChange(nextState.value, event);
-            }
-          }
-        }
-
-        if (callback) callback(args);
-      });
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "setActiveStartDate", function (nextActiveStartDate, action) {
-      _this.setStateAndCallCallbacks({
-        action: action,
-        activeStartDate: nextActiveStartDate
-      });
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "drillDown", function (nextActiveStartDate, event) {
-      if (!_this.drillDownAvailable) {
-        return;
-      }
-
-      _this.onClickTile(nextActiveStartDate, event);
-
-      var _assertThisInitialize2 = _assertThisInitialized(_this),
-          view = _assertThisInitialize2.view,
-          views = _assertThisInitialize2.views;
-
-      var onDrillDown = _this.props.onDrillDown;
-      var nextView = views[views.indexOf(view) + 1];
-
-      _this.setStateAndCallCallbacks({
-        action: 'drillDown',
-        activeStartDate: nextActiveStartDate,
-        view: nextView
-      }, undefined, onDrillDown);
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "drillUp", function () {
-      if (!_this.drillUpAvailable) {
-        return;
-      }
-
-      var _assertThisInitialize3 = _assertThisInitialized(_this),
-          activeStartDate = _assertThisInitialize3.activeStartDate,
-          view = _assertThisInitialize3.view,
-          views = _assertThisInitialize3.views;
-
-      var onDrillUp = _this.props.onDrillUp;
-      var nextView = views[views.indexOf(view) - 1];
-      var nextActiveStartDate = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBegin)(nextView, activeStartDate);
-
-      _this.setStateAndCallCallbacks({
-        action: 'drillUp',
-        activeStartDate: nextActiveStartDate,
-        view: nextView
-      }, undefined, onDrillUp);
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "onChange", function (value, event) {
-      var _assertThisInitialize4 = _assertThisInitialized(_this),
-          previousValue = _assertThisInitialize4.value;
-
-      var _this$props2 = _this.props,
-          goToRangeStartOnSelect = _this$props2.goToRangeStartOnSelect,
-          selectRange = _this$props2.selectRange;
-
-      _this.onClickTile(value, event);
-
-      var isFirstValueInRange = selectRange && !getIsSingleValue(previousValue);
-      var nextValue;
-
-      if (selectRange) {
-        // Range selection turned on
-        var _assertThisInitialize5 = _assertThisInitialized(_this),
-            valueType = _assertThisInitialize5.valueType;
-
-        if (isFirstValueInRange) {
-          // Value has 0 or 2 elements - either way we're starting a new array
-          // First value
-          nextValue = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBegin)(valueType, value);
-        } else {
-          // Second value
-          nextValue = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getValueRange)(valueType, previousValue, value);
-        }
-      } else {
-        // Range selection turned off
-        nextValue = _this.getProcessedValue(value);
-      }
-
-      var nextActiveStartDate = // Range selection turned off
-      !selectRange || // Range selection turned on, first value
-      isFirstValueInRange || // Range selection turned on, second value, goToRangeStartOnSelect toggled on
-      goToRangeStartOnSelect ? getActiveStartDate(_objectSpread(_objectSpread({}, _this.props), {}, {
-        value: nextValue
-      })) : null;
-      event.persist();
-
-      _this.setStateAndCallCallbacks({
-        action: 'onChange',
-        activeStartDate: nextActiveStartDate,
-        value: nextValue
-      }, event);
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "onClickTile", function (value, event) {
-      var _assertThisInitialize6 = _assertThisInitialized(_this),
-          view = _assertThisInitialize6.view;
-
-      var _this$props3 = _this.props,
-          onClickDay = _this$props3.onClickDay,
-          onClickDecade = _this$props3.onClickDecade,
-          onClickMonth = _this$props3.onClickMonth,
-          onClickYear = _this$props3.onClickYear;
-
-      var callback = function () {
-        switch (view) {
-          case 'century':
-            return onClickDecade;
-
-          case 'decade':
-            return onClickYear;
-
-          case 'year':
-            return onClickMonth;
-
-          case 'month':
-            return onClickDay;
-
-          default:
-            throw new Error("Invalid view: ".concat(view, "."));
-        }
-      }();
-
-      if (callback) callback(value, event);
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "onMouseOver", function (value) {
-      _this.setState(function (prevState) {
-        if (prevState.hover && prevState.hover.getTime() === value.getTime()) {
-          return null;
-        }
-
-        return {
-          hover: value
-        };
-      });
-    });
-
-    _defineProperty(_assertThisInitialized(_this), "onMouseLeave", function () {
-      _this.setState({
-        hover: null
-      });
-    });
-
-    return _this;
-  }
-
-  _createClass(Calendar, [{
-    key: "activeStartDate",
-    get: function get() {
-      var activeStartDateProps = this.props.activeStartDate;
-      var activeStartDateState = this.state.activeStartDate;
-      return activeStartDateProps || activeStartDateState || getInitialActiveStartDate(this.props);
-    }
-  }, {
-    key: "value",
-    get: function get() {
-      var _this$props4 = this.props,
-          selectRange = _this$props4.selectRange,
-          valueProps = _this$props4.value;
-      var valueState = this.state.value; // In the middle of range selection, use value from state
-
-      if (selectRange && getIsSingleValue(valueState)) {
-        return valueState;
-      }
-
-      return valueProps !== undefined ? valueProps : valueState;
-    }
-  }, {
-    key: "valueType",
-    get: function get() {
-      var maxDetail = this.props.maxDetail;
-      return getValueType(maxDetail);
-    }
-  }, {
-    key: "view",
-    get: function get() {
-      var _this$props5 = this.props,
-          minDetail = _this$props5.minDetail,
-          maxDetail = _this$props5.maxDetail,
-          viewProps = _this$props5.view;
-      var viewState = this.state.view;
-      return getView(viewProps || viewState, minDetail, maxDetail);
-    }
-  }, {
-    key: "views",
-    get: function get() {
-      var _this$props6 = this.props,
-          minDetail = _this$props6.minDetail,
-          maxDetail = _this$props6.maxDetail;
-      return getLimitedViews(minDetail, maxDetail);
-    }
-  }, {
-    key: "hover",
-    get: function get() {
-      var selectRange = this.props.selectRange;
-      var hover = this.state.hover;
-      return selectRange ? hover : null;
-    }
-  }, {
-    key: "drillDownAvailable",
-    get: function get() {
-      var view = this.view,
-          views = this.views;
-      return views.indexOf(view) < views.length - 1;
-    }
-  }, {
-    key: "drillUpAvailable",
-    get: function get() {
-      var view = this.view,
-          views = this.views;
-      return views.indexOf(view) > 0;
-    }
-    /**
-     * Gets current value in a desired format.
-     */
-
-  }, {
-    key: "getProcessedValue",
-    value: function getProcessedValue(value) {
-      var _this$props7 = this.props,
-          minDate = _this$props7.minDate,
-          maxDate = _this$props7.maxDate,
-          maxDetail = _this$props7.maxDetail,
-          returnValue = _this$props7.returnValue;
-
-      var processFunction = function () {
-        switch (returnValue) {
-          case 'start':
-            return getDetailValueFrom;
-
-          case 'end':
-            return getDetailValueTo;
-
-          case 'range':
-            return getDetailValueArray;
-
-          default:
-            throw new Error('Invalid returnValue.');
-        }
-      }();
-
-      return processFunction({
-        value: value,
-        minDate: minDate,
-        maxDate: maxDate,
-        maxDetail: maxDetail
-      });
-    }
-  }, {
-    key: "renderContent",
-    value: function renderContent(next) {
-      var currentActiveStartDate = this.activeStartDate,
-          onMouseOver = this.onMouseOver,
-          valueType = this.valueType,
-          value = this.value,
-          view = this.view;
-      var _this$props8 = this.props,
-          calendarType = _this$props8.calendarType,
-          locale = _this$props8.locale,
-          maxDate = _this$props8.maxDate,
-          minDate = _this$props8.minDate,
-          selectRange = _this$props8.selectRange,
-          tileClassName = _this$props8.tileClassName,
-          tileContent = _this$props8.tileContent,
-          tileDisabled = _this$props8.tileDisabled;
-      var hover = this.hover;
-      var activeStartDate = next ? (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBeginNext)(view, currentActiveStartDate) : (0,_shared_dates__WEBPACK_IMPORTED_MODULE_8__.getBegin)(view, currentActiveStartDate);
-      var onClick = this.drillDownAvailable ? this.drillDown : this.onChange;
-      var commonProps = {
-        activeStartDate: activeStartDate,
-        hover: hover,
-        locale: locale,
-        maxDate: maxDate,
-        minDate: minDate,
-        onClick: onClick,
-        onMouseOver: selectRange ? onMouseOver : null,
-        tileClassName: tileClassName,
-        tileContent: tileContent,
-        tileDisabled: tileDisabled,
-        value: value,
-        valueType: valueType
-      };
-
-      switch (view) {
-        case 'century':
-          {
-            var formatYear = this.props.formatYear;
-            return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_CenturyView__WEBPACK_IMPORTED_MODULE_4__["default"], _extends({
-              formatYear: formatYear
-            }, commonProps));
-          }
-
-        case 'decade':
-          {
-            var _formatYear = this.props.formatYear;
-            return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_DecadeView__WEBPACK_IMPORTED_MODULE_5__["default"], _extends({
-              formatYear: _formatYear
-            }, commonProps));
-          }
-
-        case 'year':
-          {
-            var _this$props9 = this.props,
-                formatMonth = _this$props9.formatMonth,
-                formatMonthYear = _this$props9.formatMonthYear;
-            return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_YearView__WEBPACK_IMPORTED_MODULE_6__["default"], _extends({
-              formatMonth: formatMonth,
-              formatMonthYear: formatMonthYear
-            }, commonProps));
-          }
-
-        case 'month':
-          {
-            var _this$props10 = this.props,
-                formatDay = _this$props10.formatDay,
-                formatLongDate = _this$props10.formatLongDate,
-                formatShortWeekday = _this$props10.formatShortWeekday,
-                formatWeekday = _this$props10.formatWeekday,
-                onClickWeekNumber = _this$props10.onClickWeekNumber,
-                showDoubleView = _this$props10.showDoubleView,
-                showFixedNumberOfWeeks = _this$props10.showFixedNumberOfWeeks,
-                showNeighboringMonth = _this$props10.showNeighboringMonth,
-                showWeekNumbers = _this$props10.showWeekNumbers;
-            var onMouseLeave = this.onMouseLeave;
-            return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_MonthView__WEBPACK_IMPORTED_MODULE_7__["default"], _extends({
-              calendarType: calendarType,
-              formatDay: formatDay,
-              formatLongDate: formatLongDate,
-              formatShortWeekday: formatShortWeekday,
-              formatWeekday: formatWeekday,
-              onClickWeekNumber: onClickWeekNumber,
-              onMouseLeave: selectRange ? onMouseLeave : null,
-              showFixedNumberOfWeeks: typeof showFixedNumberOfWeeks !== 'undefined' ? showFixedNumberOfWeeks : showDoubleView,
-              showNeighboringMonth: showNeighboringMonth,
-              showWeekNumbers: showWeekNumbers
-            }, commonProps));
-          }
-
-        default:
-          throw new Error("Invalid view: ".concat(view, "."));
-      }
-    }
-  }, {
-    key: "renderNavigation",
-    value: function renderNavigation() {
-      var showNavigation = this.props.showNavigation;
-
-      if (!showNavigation) {
-        return null;
-      }
-
-      var activeStartDate = this.activeStartDate,
-          view = this.view,
-          views = this.views;
-      var _this$props11 = this.props,
-          formatMonthYear = _this$props11.formatMonthYear,
-          formatYear = _this$props11.formatYear,
-          locale = _this$props11.locale,
-          maxDate = _this$props11.maxDate,
-          minDate = _this$props11.minDate,
-          navigationAriaLabel = _this$props11.navigationAriaLabel,
-          navigationAriaLive = _this$props11.navigationAriaLive,
-          navigationLabel = _this$props11.navigationLabel,
-          next2AriaLabel = _this$props11.next2AriaLabel,
-          next2Label = _this$props11.next2Label,
-          nextAriaLabel = _this$props11.nextAriaLabel,
-          nextLabel = _this$props11.nextLabel,
-          prev2AriaLabel = _this$props11.prev2AriaLabel,
-          prev2Label = _this$props11.prev2Label,
-          prevAriaLabel = _this$props11.prevAriaLabel,
-          prevLabel = _this$props11.prevLabel,
-          showDoubleView = _this$props11.showDoubleView;
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Calendar_Navigation__WEBPACK_IMPORTED_MODULE_3__["default"], {
-        activeStartDate: activeStartDate,
-        drillUp: this.drillUp,
-        formatMonthYear: formatMonthYear,
-        formatYear: formatYear,
-        locale: locale,
-        maxDate: maxDate,
-        minDate: minDate,
-        navigationAriaLabel: navigationAriaLabel,
-        navigationAriaLive: navigationAriaLive,
-        navigationLabel: navigationLabel,
-        next2AriaLabel: next2AriaLabel,
-        next2Label: next2Label,
-        nextAriaLabel: nextAriaLabel,
-        nextLabel: nextLabel,
-        prev2AriaLabel: prev2AriaLabel,
-        prev2Label: prev2Label,
-        prevAriaLabel: prevAriaLabel,
-        prevLabel: prevLabel,
-        setActiveStartDate: this.setActiveStartDate,
-        showDoubleView: showDoubleView,
-        view: view,
-        views: views
-      });
-    }
-  }, {
-    key: "render",
-    value: function render() {
-      var _this$props12 = this.props,
-          className = _this$props12.className,
-          inputRef = _this$props12.inputRef,
-          selectRange = _this$props12.selectRange,
-          showDoubleView = _this$props12.showDoubleView;
-      var onMouseLeave = this.onMouseLeave,
-          value = this.value;
-      var valueArray = [].concat(value);
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-        className: (0,merge_class_names__WEBPACK_IMPORTED_MODULE_2__["default"])(baseClassName, selectRange && valueArray.length === 1 && "".concat(baseClassName, "--selectRange"), showDoubleView && "".concat(baseClassName, "--doubleView"), className),
-        ref: inputRef
-      }, this.renderNavigation(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-        className: "".concat(baseClassName, "__viewContainer"),
-        onBlur: selectRange ? onMouseLeave : null,
-        onMouseLeave: selectRange ? onMouseLeave : null
-      }, this.renderContent(), showDoubleView && this.renderContent(true)));
-    }
-  }]);
-
-  return Calendar;
-}(react__WEBPACK_IMPORTED_MODULE_0__.Component);
-
-
-Calendar.defaultProps = {
-  goToRangeStartOnSelect: true,
-  maxDate: defaultMaxDate,
-  maxDetail: 'month',
-  minDate: defaultMinDate,
-  minDetail: 'century',
-  returnValue: 'start',
-  showNavigation: true,
-  showNeighboringMonth: true
-};
-var isActiveStartDate = prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date);
-var isLooseValue = prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_1___default().string), _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isValue]);
-Calendar.propTypes = {
-  activeStartDate: isActiveStartDate,
-  allowPartialRange: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  calendarType: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isCalendarType,
-  className: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isClassName,
-  defaultActiveStartDate: isActiveStartDate,
-  defaultValue: isLooseValue,
-  defaultView: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isView,
-  formatDay: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatLongDate: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatMonth: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatMonthYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatShortWeekday: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatWeekday: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  goToRangeStartOnSelect: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  inputRef: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isRef,
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  maxDate: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isMaxDate,
-  maxDetail: prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOf(allViews),
-  minDate: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isMinDate,
-  minDetail: prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOf(allViews),
-  navigationAriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  navigationAriaLive: prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOf(['off', 'polite', 'assertive']),
-  navigationLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  next2AriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  next2Label: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  nextAriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  nextLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  onActiveStartDateChange: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onChange: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onClickDay: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onClickDecade: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onClickMonth: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onClickWeekNumber: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onClickYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onDrillDown: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onDrillUp: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onViewChange: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  prev2AriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  prev2Label: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  prevAriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  prevLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  returnValue: prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOf(['start', 'end', 'range']),
-  selectRange: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showDoubleView: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showFixedNumberOfWeeks: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showNavigation: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showNeighboringMonth: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showWeekNumbers: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  tileClassName: prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_1___default().func), _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isClassName]),
-  tileContent: prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_1___default().func), (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node)]),
-  tileDisabled: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  value: isLooseValue,
-  view: _shared_propTypes__WEBPACK_IMPORTED_MODULE_9__.isView
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/Calendar/Navigation.js":
-/*!*********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/Calendar/Navigation.js ***!
-  \*********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Navigation)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var get_user_locale__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! get-user-locale */ "./node_modules/get-user-locale/dist/esm/index.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-
-
-
-
-
-
-var className = 'react-calendar__navigation';
-function Navigation(_ref) {
-  var activeStartDate = _ref.activeStartDate,
-      drillUp = _ref.drillUp,
-      _ref$formatMonthYear = _ref.formatMonthYear,
-      formatMonthYear = _ref$formatMonthYear === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__.formatMonthYear : _ref$formatMonthYear,
-      _ref$formatYear = _ref.formatYear,
-      formatYear = _ref$formatYear === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__.formatYear : _ref$formatYear,
-      locale = _ref.locale,
-      maxDate = _ref.maxDate,
-      minDate = _ref.minDate,
-      _ref$navigationAriaLa = _ref.navigationAriaLabel,
-      navigationAriaLabel = _ref$navigationAriaLa === void 0 ? '' : _ref$navigationAriaLa,
-      navigationAriaLive = _ref.navigationAriaLive,
-      navigationLabel = _ref.navigationLabel,
-      _ref$next2AriaLabel = _ref.next2AriaLabel,
-      next2AriaLabel = _ref$next2AriaLabel === void 0 ? '' : _ref$next2AriaLabel,
-      _ref$next2Label = _ref.next2Label,
-      next2Label = _ref$next2Label === void 0 ? '»' : _ref$next2Label,
-      _ref$nextAriaLabel = _ref.nextAriaLabel,
-      nextAriaLabel = _ref$nextAriaLabel === void 0 ? '' : _ref$nextAriaLabel,
-      _ref$nextLabel = _ref.nextLabel,
-      nextLabel = _ref$nextLabel === void 0 ? '›' : _ref$nextLabel,
-      _ref$prev2AriaLabel = _ref.prev2AriaLabel,
-      prev2AriaLabel = _ref$prev2AriaLabel === void 0 ? '' : _ref$prev2AriaLabel,
-      _ref$prev2Label = _ref.prev2Label,
-      prev2Label = _ref$prev2Label === void 0 ? '«' : _ref$prev2Label,
-      _ref$prevAriaLabel = _ref.prevAriaLabel,
-      prevAriaLabel = _ref$prevAriaLabel === void 0 ? '' : _ref$prevAriaLabel,
-      _ref$prevLabel = _ref.prevLabel,
-      prevLabel = _ref$prevLabel === void 0 ? '‹' : _ref$prevLabel,
-      setActiveStartDate = _ref.setActiveStartDate,
-      showDoubleView = _ref.showDoubleView,
-      view = _ref.view,
-      views = _ref.views;
-  var drillUpAvailable = views.indexOf(view) > 0;
-  var shouldShowPrevNext2Buttons = view !== 'century';
-  var previousActiveStartDate = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getBeginPrevious)(view, activeStartDate);
-  var previousActiveStartDate2 = shouldShowPrevNext2Buttons && (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getBeginPrevious2)(view, activeStartDate);
-  var nextActiveStartDate = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getBeginNext)(view, activeStartDate);
-  var nextActiveStartDate2 = shouldShowPrevNext2Buttons && (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getBeginNext2)(view, activeStartDate);
-
-  var prevButtonDisabled = function () {
-    if (previousActiveStartDate.getFullYear() < 0) {
-      return true;
-    }
-
-    var previousActiveEndDate = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getEndPrevious)(view, activeStartDate);
-    return minDate && minDate >= previousActiveEndDate;
-  }();
-
-  var prev2ButtonDisabled = shouldShowPrevNext2Buttons && function () {
-    if (previousActiveStartDate2.getFullYear() < 0) {
-      return true;
-    }
-
-    var previousActiveEndDate = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getEndPrevious2)(view, activeStartDate);
-    return minDate && minDate >= previousActiveEndDate;
-  }();
-
-  var nextButtonDisabled = maxDate && maxDate < nextActiveStartDate;
-  var next2ButtonDisabled = shouldShowPrevNext2Buttons && maxDate && maxDate < nextActiveStartDate2;
-
-  function onClickPrevious() {
-    setActiveStartDate(previousActiveStartDate, 'prev');
-  }
-
-  function onClickPrevious2() {
-    setActiveStartDate(previousActiveStartDate2, 'prev2');
-  }
-
-  function onClickNext() {
-    setActiveStartDate(nextActiveStartDate, 'next');
-  }
-
-  function onClickNext2() {
-    setActiveStartDate(nextActiveStartDate2, 'next2');
-  }
-
-  function renderLabel(date) {
-    var label = function () {
-      switch (view) {
-        case 'century':
-          return (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getCenturyLabel)(locale, formatYear, date);
-
-        case 'decade':
-          return (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getDecadeLabel)(locale, formatYear, date);
-
-        case 'year':
-          return formatYear(locale, date);
-
-        case 'month':
-          return formatMonthYear(locale, date);
-
-        default:
-          throw new Error("Invalid view: ".concat(view, "."));
-      }
-    }();
-
-    return navigationLabel ? navigationLabel({
-      date: date,
-      label: label,
-      locale: locale || (0,get_user_locale__WEBPACK_IMPORTED_MODULE_2__.getUserLocale)(),
-      view: view
-    }) : label;
-  }
-
-  function renderButton() {
-    var labelClassName = "".concat(className, "__label");
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", {
-      "aria-label": navigationAriaLabel,
-      "aria-live": navigationAriaLive,
-      className: labelClassName,
-      disabled: !drillUpAvailable,
-      onClick: drillUp,
-      style: {
-        flexGrow: 1
-      },
-      type: "button"
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("span", {
-      className: "".concat(labelClassName, "__labelText ").concat(labelClassName, "__labelText--from")
-    }, renderLabel(activeStartDate)), showDoubleView && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(react__WEBPACK_IMPORTED_MODULE_0__.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("span", {
-      className: "".concat(labelClassName, "__divider")
-    }, " \u2013 "), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("span", {
-      className: "".concat(labelClassName, "__labelText ").concat(labelClassName, "__labelText--to")
-    }, renderLabel(nextActiveStartDate))));
-  }
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    className: className
-  }, prev2Label !== null && shouldShowPrevNext2Buttons && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", {
-    "aria-label": prev2AriaLabel,
-    className: "".concat(className, "__arrow ").concat(className, "__prev2-button"),
-    disabled: prev2ButtonDisabled,
-    onClick: onClickPrevious2,
-    type: "button"
-  }, prev2Label), prevLabel !== null && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", {
-    "aria-label": prevAriaLabel,
-    className: "".concat(className, "__arrow ").concat(className, "__prev-button"),
-    disabled: prevButtonDisabled,
-    onClick: onClickPrevious,
-    type: "button"
-  }, prevLabel), renderButton(), nextLabel !== null && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", {
-    "aria-label": nextAriaLabel,
-    className: "".concat(className, "__arrow ").concat(className, "__next-button"),
-    disabled: nextButtonDisabled,
-    onClick: onClickNext,
-    type: "button"
-  }, nextLabel), next2Label !== null && shouldShowPrevNext2Buttons && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", {
-    "aria-label": next2AriaLabel,
-    className: "".concat(className, "__arrow ").concat(className, "__next2-button"),
-    disabled: next2ButtonDisabled,
-    onClick: onClickNext2,
-    type: "button"
-  }, next2Label));
-}
-Navigation.propTypes = {
-  activeStartDate: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date).isRequired,
-  drillUp: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func).isRequired,
-  formatMonthYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  maxDate: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date),
-  minDate: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date),
-  navigationAriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  navigationAriaLive: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  navigationLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  next2AriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  next2Label: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  nextAriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  nextLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  prev2AriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  prev2Label: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  prevAriaLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  prevLabel: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  setActiveStartDate: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func).isRequired,
-  showDoubleView: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  view: _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__.isView.isRequired,
-  views: _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__.isViews.isRequired
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/CenturyView.js":
-/*!*************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/CenturyView.js ***!
-  \*************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ CenturyView)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var _CenturyView_Decades__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./CenturyView/Decades */ "./node_modules/react-calendar/dist/esm/CenturyView/Decades.js");
-
-
-function CenturyView(props) {
-  function renderDecades() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_CenturyView_Decades__WEBPACK_IMPORTED_MODULE_1__["default"], props);
-  }
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    className: "react-calendar__century-view"
-  }, renderDecades());
-}
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/CenturyView/Decade.js":
-/*!********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/CenturyView/Decade.js ***!
-  \********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Decade)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _Tile__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Tile */ "./node_modules/react-calendar/dist/esm/Tile.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["classes", "formatYear"];
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-
-
-var className = 'react-calendar__century-view__decades__decade';
-function Decade(_ref) {
-  var classes = _ref.classes,
-      _ref$formatYear = _ref.formatYear,
-      formatYear = _ref$formatYear === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_5__.formatYear : _ref$formatYear,
-      otherProps = _objectWithoutProperties(_ref, _excluded);
-
-  var date = otherProps.date,
-      locale = otherProps.locale;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Tile__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({}, otherProps, {
-    classes: [].concat(classes, className),
-    maxDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDecadeEnd,
-    minDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDecadeStart,
-    view: "century"
-  }), (0,_shared_dates__WEBPACK_IMPORTED_MODULE_4__.getDecadeLabel)(locale, formatYear, date));
-}
-Decade.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__.tileProps), {}, {
-  formatYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func)
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/CenturyView/Decades.js":
-/*!*********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/CenturyView/Decades.js ***!
-  \*********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Decades)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _TileGroup__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../TileGroup */ "./node_modules/react-calendar/dist/esm/TileGroup.js");
-/* harmony import */ var _Decade__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./Decade */ "./node_modules/react-calendar/dist/esm/CenturyView/Decade.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-
-
-
-
-
-
-function Decades(props) {
-  var activeStartDate = props.activeStartDate;
-  var start = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_4__.getBeginOfCenturyYear)(activeStartDate);
-  var end = start + 99;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_TileGroup__WEBPACK_IMPORTED_MODULE_2__["default"], _extends({}, props, {
-    className: "react-calendar__century-view__decades",
-    dateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_1__.getDecadeStart,
-    dateType: "decade",
-    end: end,
-    start: start,
-    step: 10,
-    tile: _Decade__WEBPACK_IMPORTED_MODULE_3__["default"]
-  }));
-}
-Decades.propTypes = _objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__.tileGroupProps);
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/DecadeView.js":
-/*!************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/DecadeView.js ***!
-  \************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ DecadeView)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var _DecadeView_Years__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./DecadeView/Years */ "./node_modules/react-calendar/dist/esm/DecadeView/Years.js");
-
-
-function DecadeView(props) {
-  function renderYears() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_DecadeView_Years__WEBPACK_IMPORTED_MODULE_1__["default"], props);
-  }
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    className: "react-calendar__decade-view"
-  }, renderYears());
-}
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/DecadeView/Year.js":
-/*!*****************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/DecadeView/Year.js ***!
-  \*****************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Year)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _Tile__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Tile */ "./node_modules/react-calendar/dist/esm/Tile.js");
-/* harmony import */ var _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["classes", "formatYear"];
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-
-var className = 'react-calendar__decade-view__years__year';
-function Year(_ref) {
-  var classes = _ref.classes,
-      _ref$formatYear = _ref.formatYear,
-      formatYear = _ref$formatYear === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__.formatYear : _ref$formatYear,
-      otherProps = _objectWithoutProperties(_ref, _excluded);
-
-  var date = otherProps.date,
-      locale = otherProps.locale;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Tile__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({}, otherProps, {
-    classes: [].concat(classes, className),
-    maxDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getYearEnd,
-    minDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getYearStart,
-    view: "decade"
-  }), formatYear(locale, date));
-}
-Year.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__.tileProps), {}, {
-  formatYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func)
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/DecadeView/Years.js":
-/*!******************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/DecadeView/Years.js ***!
-  \******************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Years)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var _TileGroup__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../TileGroup */ "./node_modules/react-calendar/dist/esm/TileGroup.js");
-/* harmony import */ var _Year__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Year */ "./node_modules/react-calendar/dist/esm/DecadeView/Year.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-
-
-
-
-
-function Years(props) {
-  var activeStartDate = props.activeStartDate;
-  var start = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_3__.getBeginOfDecadeYear)(activeStartDate);
-  var end = start + 9;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_TileGroup__WEBPACK_IMPORTED_MODULE_1__["default"], _extends({}, props, {
-    className: "react-calendar__decade-view__years",
-    dateTransform: function dateTransform(year) {
-      var date = new Date();
-      date.setFullYear(year, 0, 1);
-      date.setHours(0, 0, 0, 0);
-      return date;
-    },
-    dateType: "year",
-    end: end,
-    start: start,
-    tile: _Year__WEBPACK_IMPORTED_MODULE_2__["default"]
-  }));
-}
-Years.propTypes = _objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_4__.tileGroupProps);
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/Flex.js":
-/*!******************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/Flex.js ***!
-  \******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Flex)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-var _excluded = ["children", "className", "direction", "count", "offset", "style", "wrap"];
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-function toPercent(num) {
-  return "".concat(num, "%");
-}
-
-function Flex(_ref) {
-  var children = _ref.children,
-      className = _ref.className,
-      direction = _ref.direction,
-      count = _ref.count,
-      offset = _ref.offset,
-      style = _ref.style,
-      wrap = _ref.wrap,
-      otherProps = _objectWithoutProperties(_ref, _excluded);
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", _extends({
-    className: className,
-    style: _objectSpread({
-      display: 'flex',
-      flexDirection: direction,
-      flexWrap: wrap ? 'wrap' : 'no-wrap'
-    }, style)
-  }, otherProps), react__WEBPACK_IMPORTED_MODULE_0__.Children.map(children, function (child, index) {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.cloneElement(child, _objectSpread(_objectSpread({}, child.props), {}, {
-      style: {
-        flexBasis: toPercent(100 / count),
-        flexShrink: 0,
-        flexGrow: 0,
-        overflow: 'hidden',
-        marginLeft: offset && index === 0 ? toPercent(100 * offset / count) : null
-      }
-    }));
-  }));
-}
-Flex.propTypes = {
-  children: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node),
-  className: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  count: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number).isRequired,
-  direction: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  offset: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number),
-  style: prop_types__WEBPACK_IMPORTED_MODULE_1___default().objectOf(prop_types__WEBPACK_IMPORTED_MODULE_1___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_1___default().string), (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number)])),
-  wrap: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool)
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/MonthView.js":
-/*!***********************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/MonthView.js ***!
-  \***********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ MonthView)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var merge_class_names__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! merge-class-names */ "./node_modules/merge-class-names/dist/esm/index.js");
-/* harmony import */ var _MonthView_Days__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./MonthView/Days */ "./node_modules/react-calendar/dist/esm/MonthView/Days.js");
-/* harmony import */ var _MonthView_Weekdays__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./MonthView/Weekdays */ "./node_modules/react-calendar/dist/esm/MonthView/Weekdays.js");
-/* harmony import */ var _MonthView_WeekNumbers__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./MonthView/WeekNumbers */ "./node_modules/react-calendar/dist/esm/MonthView/WeekNumbers.js");
-/* harmony import */ var _shared_const__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./shared/const */ "./node_modules/react-calendar/dist/esm/shared/const.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["calendarType", "formatShortWeekday", "formatWeekday", "onClickWeekNumber", "showWeekNumbers"];
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-
-
-
-
-function getCalendarTypeFromLocale(locale) {
-  return Object.keys(_shared_const__WEBPACK_IMPORTED_MODULE_6__.CALENDAR_TYPE_LOCALES).find(function (calendarType) {
-    return _shared_const__WEBPACK_IMPORTED_MODULE_6__.CALENDAR_TYPE_LOCALES[calendarType].includes(locale);
-  }) || _shared_const__WEBPACK_IMPORTED_MODULE_6__.CALENDAR_TYPES.ISO_8601;
-}
-
-function MonthView(props) {
-  var activeStartDate = props.activeStartDate,
-      locale = props.locale,
-      onMouseLeave = props.onMouseLeave,
-      showFixedNumberOfWeeks = props.showFixedNumberOfWeeks;
-
-  var _props$calendarType = props.calendarType,
-      calendarType = _props$calendarType === void 0 ? getCalendarTypeFromLocale(locale) : _props$calendarType,
-      formatShortWeekday = props.formatShortWeekday,
-      formatWeekday = props.formatWeekday,
-      onClickWeekNumber = props.onClickWeekNumber,
-      showWeekNumbers = props.showWeekNumbers,
-      childProps = _objectWithoutProperties(props, _excluded);
-
-  function renderWeekdays() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_MonthView_Weekdays__WEBPACK_IMPORTED_MODULE_4__["default"], {
-      calendarType: calendarType,
-      formatShortWeekday: formatShortWeekday,
-      formatWeekday: formatWeekday,
-      locale: locale,
-      onMouseLeave: onMouseLeave
-    });
-  }
-
-  function renderWeekNumbers() {
-    if (!showWeekNumbers) {
-      return null;
-    }
-
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_MonthView_WeekNumbers__WEBPACK_IMPORTED_MODULE_5__["default"], {
-      activeStartDate: activeStartDate,
-      calendarType: calendarType,
-      onClickWeekNumber: onClickWeekNumber,
-      onMouseLeave: onMouseLeave,
-      showFixedNumberOfWeeks: showFixedNumberOfWeeks
-    });
-  }
-
-  function renderDays() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_MonthView_Days__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({
-      calendarType: calendarType
-    }, childProps));
-  }
-
-  var className = 'react-calendar__month-view';
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    className: (0,merge_class_names__WEBPACK_IMPORTED_MODULE_2__["default"])(className, showWeekNumbers ? "".concat(className, "--weekNumbers") : '')
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    style: {
-      display: 'flex',
-      alignItems: 'flex-end'
-    }
-  }, renderWeekNumbers(), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    style: {
-      flexGrow: 1,
-      width: '100%'
-    }
-  }, renderWeekdays(), renderDays())));
-}
-MonthView.propTypes = {
-  activeStartDate: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date).isRequired,
-  calendarType: _shared_propTypes__WEBPACK_IMPORTED_MODULE_7__.isCalendarType,
-  formatShortWeekday: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatWeekday: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  onClickWeekNumber: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onMouseLeave: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  showFixedNumberOfWeeks: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showWeekNumbers: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool)
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/MonthView/Day.js":
-/*!***************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/MonthView/Day.js ***!
-  \***************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Day)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _Tile__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Tile */ "./node_modules/react-calendar/dist/esm/Tile.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["formatDay", "formatLongDate", "calendarType", "classes", "currentMonthIndex"];
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-
-
-var className = 'react-calendar__month-view__days__day';
-function Day(_ref) {
-  var _ref$formatDay = _ref.formatDay,
-      formatDay = _ref$formatDay === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_5__.formatDay : _ref$formatDay,
-      _ref$formatLongDate = _ref.formatLongDate,
-      formatLongDate = _ref$formatLongDate === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_5__.formatLongDate : _ref$formatLongDate,
-      calendarType = _ref.calendarType,
-      classes = _ref.classes,
-      currentMonthIndex = _ref.currentMonthIndex,
-      otherProps = _objectWithoutProperties(_ref, _excluded);
-
-  var date = otherProps.date,
-      locale = otherProps.locale;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Tile__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({}, otherProps, {
-    classes: [].concat(classes, className, (0,_shared_dates__WEBPACK_IMPORTED_MODULE_4__.isWeekend)(date, calendarType) ? "".concat(className, "--weekend") : null, date.getMonth() !== currentMonthIndex ? "".concat(className, "--neighboringMonth") : null),
-    formatAbbr: formatLongDate,
-    maxDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDayEnd,
-    minDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDayStart,
-    view: "month"
-  }), formatDay(locale, date));
-}
-Day.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__.tileProps), {}, {
-  currentMonthIndex: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number).isRequired,
-  formatDay: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatLongDate: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func)
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/MonthView/Days.js":
-/*!****************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/MonthView/Days.js ***!
-  \****************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Days)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _TileGroup__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../TileGroup */ "./node_modules/react-calendar/dist/esm/TileGroup.js");
-/* harmony import */ var _Day__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Day */ "./node_modules/react-calendar/dist/esm/MonthView/Day.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["showFixedNumberOfWeeks", "showNeighboringMonth"];
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-
-
-function Days(props) {
-  var activeStartDate = props.activeStartDate,
-      calendarType = props.calendarType;
-
-  var showFixedNumberOfWeeks = props.showFixedNumberOfWeeks,
-      showNeighboringMonth = props.showNeighboringMonth,
-      otherProps = _objectWithoutProperties(props, _excluded);
-
-  var year = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getYear)(activeStartDate);
-  var monthIndex = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getMonth)(activeStartDate);
-  var hasFixedNumberOfWeeks = showFixedNumberOfWeeks || showNeighboringMonth;
-  var dayOfWeek = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.getDayOfWeek)(activeStartDate, calendarType);
-  var offset = hasFixedNumberOfWeeks ? 0 : dayOfWeek;
-  /**
-   * Defines on which day of the month the grid shall start. If we simply show current
-   * month, we obviously start on day one, but if showNeighboringMonth is set to
-   * true, we need to find the beginning of the week the first day of the month is in.
-   */
-
-  var start = (hasFixedNumberOfWeeks ? -dayOfWeek : 0) + 1;
-  /**
-   * Defines on which day of the month the grid shall end. If we simply show current
-   * month, we need to stop on the last day of the month, but if showNeighboringMonth
-   * is set to true, we need to find the end of the week the last day of the month is in.
-   */
-
-  var end = function () {
-    if (showFixedNumberOfWeeks) {
-      // Always show 6 weeks
-      return start + 6 * 7 - 1;
-    }
-
-    var daysInMonth = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDaysInMonth)(activeStartDate);
-
-    if (showNeighboringMonth) {
-      var activeEndDate = new Date();
-      activeEndDate.setFullYear(year, monthIndex, daysInMonth);
-      activeEndDate.setHours(0, 0, 0, 0);
-      var daysUntilEndOfTheWeek = 7 - (0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.getDayOfWeek)(activeEndDate, calendarType) - 1;
-      return daysInMonth + daysUntilEndOfTheWeek;
-    }
-
-    return daysInMonth;
-  }();
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_TileGroup__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({}, otherProps, {
-    className: "react-calendar__month-view__days",
-    count: 7,
-    currentMonthIndex: monthIndex,
-    dateTransform: function dateTransform(day) {
-      var date = new Date();
-      date.setFullYear(year, monthIndex, day);
-      date.setHours(0, 0, 0, 0);
-      return date;
-    },
-    dateType: "day",
-    end: end,
-    offset: offset,
-    start: start,
-    tile: _Day__WEBPACK_IMPORTED_MODULE_4__["default"]
-  }));
-}
-Days.propTypes = _objectSpread({
-  calendarType: _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__.isCalendarType.isRequired,
-  showFixedNumberOfWeeks: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool),
-  showNeighboringMonth: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool)
-}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__.tileGroupProps);
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/MonthView/WeekNumber.js":
-/*!**********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/MonthView/WeekNumber.js ***!
-  \**********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ WeekNumber)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-var _excluded = ["date", "onClickWeekNumber", "weekNumber"];
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-var className = 'react-calendar__tile';
-function WeekNumber(_ref) {
-  var date = _ref.date,
-      onClickWeekNumber = _ref.onClickWeekNumber,
-      weekNumber = _ref.weekNumber,
-      otherProps = _objectWithoutProperties(_ref, _excluded);
-
-  var props = _objectSpread({
-    className: className
-  }, otherProps);
-
-  var children = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("span", null, weekNumber);
-  return onClickWeekNumber ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", _extends({}, props, {
-    onClick: function onClick(event) {
-      return onClickWeekNumber(weekNumber, date, event);
-    },
-    type: "button"
-  }), children) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", props, children);
-}
-WeekNumber.propTypes = {
-  date: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date).isRequired,
-  onClickWeekNumber: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  weekNumber: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node).isRequired
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/MonthView/WeekNumbers.js":
-/*!***********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/MonthView/WeekNumbers.js ***!
-  \***********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ WeekNumbers)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _WeekNumber__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./WeekNumber */ "./node_modules/react-calendar/dist/esm/MonthView/WeekNumber.js");
-/* harmony import */ var _Flex__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Flex */ "./node_modules/react-calendar/dist/esm/Flex.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-
-
-
-
-
-
-
-function WeekNumbers(props) {
-  var activeStartDate = props.activeStartDate,
-      calendarType = props.calendarType,
-      onClickWeekNumber = props.onClickWeekNumber,
-      onMouseLeave = props.onMouseLeave,
-      showFixedNumberOfWeeks = props.showFixedNumberOfWeeks;
-
-  var numberOfWeeks = function () {
-    if (showFixedNumberOfWeeks) {
-      return 6;
-    }
-
-    var numberOfDays = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDaysInMonth)(activeStartDate);
-    var startWeekday = (0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.getDayOfWeek)(activeStartDate, calendarType);
-    var days = numberOfDays - (7 - startWeekday);
-    return 1 + Math.ceil(days / 7);
-  }();
-
-  var dates = function () {
-    var year = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getYear)(activeStartDate);
-    var monthIndex = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getMonth)(activeStartDate);
-    var day = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getDate)(activeStartDate);
-    var result = [];
-
-    for (var index = 0; index < numberOfWeeks; index += 1) {
-      result.push((0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.getBeginOfWeek)(new Date(year, monthIndex, day + index * 7), calendarType));
-    }
-
-    return result;
-  }();
-
-  var weekNumbers = dates.map(function (date) {
-    return (0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.getWeekNumber)(date, calendarType);
-  });
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Flex__WEBPACK_IMPORTED_MODULE_4__["default"], {
-    className: "react-calendar__month-view__weekNumbers",
-    count: numberOfWeeks,
-    direction: "column",
-    onFocus: onMouseLeave,
-    onMouseOver: onMouseLeave,
-    style: {
-      flexBasis: 'calc(100% * (1 / 8)',
-      flexShrink: 0
-    }
-  }, weekNumbers.map(function (weekNumber, weekIndex) {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_WeekNumber__WEBPACK_IMPORTED_MODULE_3__["default"], {
-      key: weekNumber,
-      date: dates[weekIndex],
-      onClickWeekNumber: onClickWeekNumber,
-      weekNumber: weekNumber
-    });
-  }));
-}
-WeekNumbers.propTypes = {
-  activeStartDate: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date).isRequired,
-  calendarType: _shared_propTypes__WEBPACK_IMPORTED_MODULE_6__.isCalendarType.isRequired,
-  onClickWeekNumber: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  onMouseLeave: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  showFixedNumberOfWeeks: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().bool)
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/MonthView/Weekdays.js":
-/*!********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/MonthView/Weekdays.js ***!
-  \********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Weekdays)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var merge_class_names__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! merge-class-names */ "./node_modules/merge-class-names/dist/esm/index.js");
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _Flex__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../Flex */ "./node_modules/react-calendar/dist/esm/Flex.js");
-/* harmony import */ var _shared_dates__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-/* harmony import */ var _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../shared/dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-
-
-
-
-
-
-
-
-var className = 'react-calendar__month-view__weekdays';
-var weekdayClassName = "".concat(className, "__weekday");
-function Weekdays(props) {
-  var calendarType = props.calendarType,
-      _props$formatShortWee = props.formatShortWeekday,
-      formatShortWeekday = _props$formatShortWee === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_6__.formatShortWeekday : _props$formatShortWee,
-      _props$formatWeekday = props.formatWeekday,
-      formatWeekday = _props$formatWeekday === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_6__.formatWeekday : _props$formatWeekday,
-      locale = props.locale,
-      onMouseLeave = props.onMouseLeave;
-  var anyDate = new Date();
-  var beginOfMonth = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_3__.getMonthStart)(anyDate);
-  var year = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_3__.getYear)(beginOfMonth);
-  var monthIndex = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_3__.getMonth)(beginOfMonth);
-  var weekdays = [];
-
-  for (var weekday = 1; weekday <= 7; weekday += 1) {
-    var weekdayDate = new Date(year, monthIndex, weekday - (0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.getDayOfWeek)(beginOfMonth, calendarType));
-    var abbr = formatWeekday(locale, weekdayDate);
-    weekdays.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-      key: weekday,
-      className: (0,merge_class_names__WEBPACK_IMPORTED_MODULE_2__["default"])(weekdayClassName, (0,_shared_dates__WEBPACK_IMPORTED_MODULE_5__.isWeekend)(weekdayDate, calendarType) && "".concat(weekdayClassName, "--weekend"))
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("abbr", {
-      "aria-label": abbr,
-      title: abbr
-    }, formatShortWeekday(locale, weekdayDate).replace('.', ''))));
-  }
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Flex__WEBPACK_IMPORTED_MODULE_4__["default"], {
-    className: className,
-    count: 7,
-    onFocus: onMouseLeave,
-    onMouseOver: onMouseLeave
-  }, weekdays);
-}
-Weekdays.propTypes = {
-  calendarType: _shared_propTypes__WEBPACK_IMPORTED_MODULE_7__.isCalendarType.isRequired,
-  formatShortWeekday: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatWeekday: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  onMouseLeave: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func)
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/Tile.js":
-/*!******************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/Tile.js ***!
-  \******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Tile)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var merge_class_names__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! merge-class-names */ "./node_modules/merge-class-names/dist/esm/index.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
-
-function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); Object.defineProperty(subClass, "prototype", { writable: false }); if (superClass) _setPrototypeOf(subClass, superClass); }
-
-function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf ? Object.setPrototypeOf.bind() : function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
-
-function _createSuper(Derived) { var hasNativeReflectConstruct = _isNativeReflectConstruct(); return function _createSuperInternal() { var Super = _getPrototypeOf(Derived), result; if (hasNativeReflectConstruct) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
-
-function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } else if (call !== void 0) { throw new TypeError("Derived constructors may only return object or undefined"); } return _assertThisInitialized(self); }
-
-function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
-
-function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); return true; } catch (e) { return false; } }
-
-function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
-
-
-
-
-function datesAreDifferent(date1, date2) {
-  return date1 && !date2 || !date1 && date2 || date1 && date2 && date1.getTime() !== date2.getTime();
-}
-
-function getValue(nextProps, prop) {
-  var activeStartDate = nextProps.activeStartDate,
-      date = nextProps.date,
-      view = nextProps.view;
-  return typeof prop === 'function' ? prop({
-    activeStartDate: activeStartDate,
-    date: date,
-    view: view
-  }) : prop;
-}
-
-var Tile = /*#__PURE__*/function (_Component) {
-  _inherits(Tile, _Component);
-
-  var _super = _createSuper(Tile);
-
-  function Tile() {
-    var _this;
-
-    _classCallCheck(this, Tile);
-
-    for (var _len = arguments.length, args = new Array(_len), _key = 0; _key < _len; _key++) {
-      args[_key] = arguments[_key];
-    }
-
-    _this = _super.call.apply(_super, [this].concat(args));
-
-    _defineProperty(_assertThisInitialized(_this), "state", {});
-
-    return _this;
-  }
-
-  _createClass(Tile, [{
-    key: "render",
-    value: function render() {
-      var _this$props = this.props,
-          activeStartDate = _this$props.activeStartDate,
-          children = _this$props.children,
-          classes = _this$props.classes,
-          date = _this$props.date,
-          formatAbbr = _this$props.formatAbbr,
-          locale = _this$props.locale,
-          maxDate = _this$props.maxDate,
-          maxDateTransform = _this$props.maxDateTransform,
-          minDate = _this$props.minDate,
-          minDateTransform = _this$props.minDateTransform,
-          onClick = _this$props.onClick,
-          onMouseOver = _this$props.onMouseOver,
-          style = _this$props.style,
-          tileDisabled = _this$props.tileDisabled,
-          view = _this$props.view;
-      var _this$state = this.state,
-          tileClassName = _this$state.tileClassName,
-          tileContent = _this$state.tileContent;
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("button", {
-        className: (0,merge_class_names__WEBPACK_IMPORTED_MODULE_2__["default"])(classes, tileClassName),
-        disabled: minDate && minDateTransform(minDate) > date || maxDate && maxDateTransform(maxDate) < date || tileDisabled && tileDisabled({
-          activeStartDate: activeStartDate,
-          date: date,
-          view: view
-        }),
-        onClick: onClick && function (event) {
-          return onClick(date, event);
-        },
-        onFocus: onMouseOver && function () {
-          return onMouseOver(date);
-        },
-        onMouseOver: onMouseOver && function () {
-          return onMouseOver(date);
-        },
-        style: style,
-        type: "button"
-      }, formatAbbr ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("abbr", {
-        "aria-label": formatAbbr(locale, date)
-      }, children) : children, tileContent);
-    }
-  }], [{
-    key: "getDerivedStateFromProps",
-    value: function getDerivedStateFromProps(nextProps, prevState) {
-      var activeStartDate = nextProps.activeStartDate,
-          tileClassName = nextProps.tileClassName,
-          tileContent = nextProps.tileContent;
-      var nextState = {};
-
-      if (tileClassName !== prevState.tileClassNameProps || datesAreDifferent(activeStartDate, prevState.activeStartDateProps)) {
-        nextState.tileClassName = getValue(nextProps, tileClassName);
-        nextState.tileClassNameProps = tileClassName;
-      }
-
-      if (tileContent !== prevState.tileContentProps || datesAreDifferent(activeStartDate, prevState.activeStartDateProps)) {
-        nextState.tileContent = getValue(nextProps, tileContent);
-        nextState.tileContentProps = tileContent;
-      }
-
-      nextState.activeStartDateProps = activeStartDate;
-      return nextState;
-    }
-  }]);
-
-  return Tile;
-}(react__WEBPACK_IMPORTED_MODULE_0__.Component);
-
-
-Tile.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_3__.tileProps), {}, {
-  children: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().node).isRequired,
-  formatAbbr: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  maxDateTransform: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func).isRequired,
-  minDateTransform: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func).isRequired
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/TileGroup.js":
-/*!***********************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/TileGroup.js ***!
-  \***********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ TileGroup)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _Flex__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./Flex */ "./node_modules/react-calendar/dist/esm/Flex.js");
-/* harmony import */ var _shared_utils__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/utils */ "./node_modules/react-calendar/dist/esm/shared/utils.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["className", "count", "dateTransform", "dateType", "end", "hover", "offset", "start", "step", "tile", "value", "valueType"];
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-function TileGroup(_ref) {
-  var className = _ref.className,
-      _ref$count = _ref.count,
-      count = _ref$count === void 0 ? 3 : _ref$count,
-      dateTransform = _ref.dateTransform,
-      dateType = _ref.dateType,
-      end = _ref.end,
-      hover = _ref.hover,
-      offset = _ref.offset,
-      start = _ref.start,
-      _ref$step = _ref.step,
-      step = _ref$step === void 0 ? 1 : _ref$step,
-      Tile = _ref.tile,
-      value = _ref.value,
-      valueType = _ref.valueType,
-      tileProps = _objectWithoutProperties(_ref, _excluded);
-
-  var tiles = [];
-
-  for (var point = start; point <= end; point += step) {
-    var date = dateTransform(point);
-    tiles.push( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(Tile, _extends({
-      key: date.getTime(),
-      classes: (0,_shared_utils__WEBPACK_IMPORTED_MODULE_3__.getTileClasses)({
-        value: value,
-        valueType: valueType,
-        date: date,
-        dateType: dateType,
-        hover: hover
-      }),
-      date: date,
-      point: point
-    }, tileProps)));
-  }
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Flex__WEBPACK_IMPORTED_MODULE_2__["default"], {
-    className: className,
-    count: count,
-    offset: offset,
-    wrap: true
-  }, tiles);
-}
-TileGroup.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_4__.tileGroupProps), {}, {
-  activeStartDate: prop_types__WEBPACK_IMPORTED_MODULE_1___default().instanceOf(Date),
-  count: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number),
-  dateTransform: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func).isRequired,
-  dateType: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string),
-  offset: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number),
-  step: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().number),
-  tile: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func).isRequired
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/YearView.js":
-/*!**********************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/YearView.js ***!
-  \**********************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ YearView)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var _YearView_Months__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./YearView/Months */ "./node_modules/react-calendar/dist/esm/YearView/Months.js");
-
-
-function YearView(props) {
-  function renderMonths() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_YearView_Months__WEBPACK_IMPORTED_MODULE_1__["default"], props);
-  }
-
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    className: "react-calendar__year-view"
-  }, renderMonths());
-}
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/YearView/Month.js":
-/*!****************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/YearView/Month.js ***!
-  \****************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Month)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _Tile__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../Tile */ "./node_modules/react-calendar/dist/esm/Tile.js");
-/* harmony import */ var _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../shared/dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-var _excluded = ["classes", "formatMonth", "formatMonthYear"];
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
-
-
-
-
-
-var className = 'react-calendar__year-view__months__month';
-function Month(_ref) {
-  var classes = _ref.classes,
-      _ref$formatMonth = _ref.formatMonth,
-      formatMonth = _ref$formatMonth === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__.formatMonth : _ref$formatMonth,
-      _ref$formatMonthYear = _ref.formatMonthYear,
-      formatMonthYear = _ref$formatMonthYear === void 0 ? _shared_dateFormatter__WEBPACK_IMPORTED_MODULE_4__.formatMonthYear : _ref$formatMonthYear,
-      otherProps = _objectWithoutProperties(_ref, _excluded);
-
-  var date = otherProps.date,
-      locale = otherProps.locale;
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_Tile__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({}, otherProps, {
-    classes: [].concat(classes, className),
-    formatAbbr: formatMonthYear,
-    maxDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getMonthEnd,
-    minDateTransform: _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getMonthStart,
-    view: "year"
-  }), formatMonth(locale, date));
-}
-Month.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__.tileProps), {}, {
-  formatMonth: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func),
-  formatMonthYear: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().func)
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/YearView/Months.js":
-/*!*****************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/YearView/Months.js ***!
-  \*****************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (/* binding */ Months)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _TileGroup__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../TileGroup */ "./node_modules/react-calendar/dist/esm/TileGroup.js");
-/* harmony import */ var _Month__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Month */ "./node_modules/react-calendar/dist/esm/YearView/Month.js");
-/* harmony import */ var _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../shared/propTypes */ "./node_modules/react-calendar/dist/esm/shared/propTypes.js");
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { _defineProperty(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-function _extends() { _extends = Object.assign ? Object.assign.bind() : function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-
-
-
-
-
-
-function Months(props) {
-  var activeStartDate = props.activeStartDate;
-  var start = 0;
-  var end = 11;
-  var year = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_2__.getYear)(activeStartDate);
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_TileGroup__WEBPACK_IMPORTED_MODULE_3__["default"], _extends({}, props, {
-    className: "react-calendar__year-view__months",
-    dateTransform: function dateTransform(monthIndex) {
-      var date = new Date();
-      date.setFullYear(year, monthIndex, 1);
-      date.setHours(0, 0, 0, 0);
-      return date;
-    },
-    dateType: "month",
-    end: end,
-    start: start,
-    tile: _Month__WEBPACK_IMPORTED_MODULE_4__["default"]
-  }));
-}
-Months.propTypes = _objectSpread(_objectSpread({}, _shared_propTypes__WEBPACK_IMPORTED_MODULE_5__.tileGroupProps), {}, {
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_1___default().string)
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/index.js":
-/*!*******************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/index.js ***!
-  \*******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   Calendar: () => (/* reexport safe */ _Calendar__WEBPACK_IMPORTED_MODULE_0__["default"]),
-/* harmony export */   CenturyView: () => (/* reexport safe */ _CenturyView__WEBPACK_IMPORTED_MODULE_2__["default"]),
-/* harmony export */   DecadeView: () => (/* reexport safe */ _DecadeView__WEBPACK_IMPORTED_MODULE_3__["default"]),
-/* harmony export */   MonthView: () => (/* reexport safe */ _MonthView__WEBPACK_IMPORTED_MODULE_5__["default"]),
-/* harmony export */   Navigation: () => (/* reexport safe */ _Calendar_Navigation__WEBPACK_IMPORTED_MODULE_1__["default"]),
-/* harmony export */   YearView: () => (/* reexport safe */ _YearView__WEBPACK_IMPORTED_MODULE_4__["default"]),
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var _Calendar__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./Calendar */ "./node_modules/react-calendar/dist/esm/Calendar.js");
-/* harmony import */ var _Calendar_Navigation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./Calendar/Navigation */ "./node_modules/react-calendar/dist/esm/Calendar/Navigation.js");
-/* harmony import */ var _CenturyView__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./CenturyView */ "./node_modules/react-calendar/dist/esm/CenturyView.js");
-/* harmony import */ var _DecadeView__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./DecadeView */ "./node_modules/react-calendar/dist/esm/DecadeView.js");
-/* harmony import */ var _YearView__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./YearView */ "./node_modules/react-calendar/dist/esm/YearView.js");
-/* harmony import */ var _MonthView__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./MonthView */ "./node_modules/react-calendar/dist/esm/MonthView.js");
-
-
-
-
-
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_Calendar__WEBPACK_IMPORTED_MODULE_0__["default"]);
-
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/shared/const.js":
-/*!**************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/shared/const.js ***!
-  \**************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   CALENDAR_TYPES: () => (/* binding */ CALENDAR_TYPES),
-/* harmony export */   CALENDAR_TYPE_LOCALES: () => (/* binding */ CALENDAR_TYPE_LOCALES),
-/* harmony export */   WEEKDAYS: () => (/* binding */ WEEKDAYS)
-/* harmony export */ });
-var _CALENDAR_TYPE_LOCALE;
-
-function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
-
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-
-function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
-
-function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
-
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-var CALENDAR_TYPES = {
-  ARABIC: 'Arabic',
-  HEBREW: 'Hebrew',
-  ISO_8601: 'ISO 8601',
-  US: 'US'
-};
-var CALENDAR_TYPE_LOCALES = (_CALENDAR_TYPE_LOCALE = {}, _defineProperty(_CALENDAR_TYPE_LOCALE, CALENDAR_TYPES.US, ['en-CA', 'en-US', 'es-AR', 'es-BO', 'es-CL', 'es-CO', 'es-CR', 'es-DO', 'es-EC', 'es-GT', 'es-HN', 'es-MX', 'es-NI', 'es-PA', 'es-PE', 'es-PR', 'es-SV', 'es-VE', 'pt-BR']), _defineProperty(_CALENDAR_TYPE_LOCALE, CALENDAR_TYPES.ARABIC, [// ar-LB, ar-MA intentionally missing
-'ar', 'ar-AE', 'ar-BH', 'ar-DZ', 'ar-EG', 'ar-IQ', 'ar-JO', 'ar-KW', 'ar-LY', 'ar-OM', 'ar-QA', 'ar-SA', 'ar-SD', 'ar-SY', 'ar-YE', 'dv', 'dv-MV', 'ps', 'ps-AR']), _defineProperty(_CALENDAR_TYPE_LOCALE, CALENDAR_TYPES.HEBREW, ['he', 'he-IL']), _CALENDAR_TYPE_LOCALE);
-var WEEKDAYS = _toConsumableArray(Array(7)).map(function (el, index) {
-  return index;
-});
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js":
-/*!**********************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/shared/dateFormatter.js ***!
-  \**********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   formatDate: () => (/* binding */ formatDate),
-/* harmony export */   formatDay: () => (/* binding */ formatDay),
-/* harmony export */   formatLongDate: () => (/* binding */ formatLongDate),
-/* harmony export */   formatMonth: () => (/* binding */ formatMonth),
-/* harmony export */   formatMonthYear: () => (/* binding */ formatMonthYear),
-/* harmony export */   formatShortWeekday: () => (/* binding */ formatShortWeekday),
-/* harmony export */   formatWeekday: () => (/* binding */ formatWeekday),
-/* harmony export */   formatYear: () => (/* binding */ formatYear)
-/* harmony export */ });
-/* harmony import */ var get_user_locale__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! get-user-locale */ "./node_modules/get-user-locale/dist/esm/index.js");
-
-var formatterCache = new Map();
-
-function getFormatter(options) {
-  return function (locale, date) {
-    var localeWithDefault = locale || (0,get_user_locale__WEBPACK_IMPORTED_MODULE_0__["default"])();
-
-    if (!formatterCache.has(localeWithDefault)) {
-      formatterCache.set(localeWithDefault, new Map());
-    }
-
-    var formatterCacheLocale = formatterCache.get(localeWithDefault);
-
-    if (!formatterCacheLocale.has(options)) {
-      formatterCacheLocale.set(options, new Intl.DateTimeFormat(localeWithDefault, options).format);
-    }
-
-    return formatterCacheLocale.get(options)(date);
-  };
-}
-/**
- * Changes the hour in a Date to ensure right date formatting even if DST is messed up.
- * Workaround for bug in WebKit and Firefox with historical dates.
- * For more details, see:
- * https://bugs.chromium.org/p/chromium/issues/detail?id=750465
- * https://bugzilla.mozilla.org/show_bug.cgi?id=1385643
- *
- * @param {Date} date Date.
- */
-
-
-function toSafeHour(date) {
-  var safeDate = new Date(date);
-  return new Date(safeDate.setHours(12));
-}
-
-function getSafeFormatter(options) {
-  return function (locale, date) {
-    return getFormatter(options)(locale, toSafeHour(date));
-  };
-}
-
-var formatDateOptions = {
-  day: 'numeric',
-  month: 'numeric',
-  year: 'numeric'
-};
-var formatDayOptions = {
-  day: 'numeric'
-};
-var formatLongDateOptions = {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric'
-};
-var formatMonthOptions = {
-  month: 'long'
-};
-var formatMonthYearOptions = {
-  month: 'long',
-  year: 'numeric'
-};
-var formatShortWeekdayOptions = {
-  weekday: 'short'
-};
-var formatWeekdayOptions = {
-  weekday: 'long'
-};
-var formatYearOptions = {
-  year: 'numeric'
-};
-var formatDate = getSafeFormatter(formatDateOptions);
-var formatDay = getSafeFormatter(formatDayOptions);
-var formatLongDate = getSafeFormatter(formatLongDateOptions);
-var formatMonth = getSafeFormatter(formatMonthOptions);
-var formatMonthYear = getSafeFormatter(formatMonthYearOptions);
-var formatShortWeekday = getSafeFormatter(formatShortWeekdayOptions);
-var formatWeekday = getSafeFormatter(formatWeekdayOptions);
-var formatYear = getSafeFormatter(formatYearOptions);
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/shared/dates.js":
-/*!**************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/shared/dates.js ***!
-  \**************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   getBegin: () => (/* binding */ getBegin),
-/* harmony export */   getBeginNext: () => (/* binding */ getBeginNext),
-/* harmony export */   getBeginNext2: () => (/* binding */ getBeginNext2),
-/* harmony export */   getBeginOfCenturyYear: () => (/* binding */ getBeginOfCenturyYear),
-/* harmony export */   getBeginOfDecadeYear: () => (/* binding */ getBeginOfDecadeYear),
-/* harmony export */   getBeginOfWeek: () => (/* binding */ getBeginOfWeek),
-/* harmony export */   getBeginPrevious: () => (/* binding */ getBeginPrevious),
-/* harmony export */   getBeginPrevious2: () => (/* binding */ getBeginPrevious2),
-/* harmony export */   getCenturyLabel: () => (/* binding */ getCenturyLabel),
-/* harmony export */   getDayOfWeek: () => (/* binding */ getDayOfWeek),
-/* harmony export */   getDecadeLabel: () => (/* binding */ getDecadeLabel),
-/* harmony export */   getEnd: () => (/* binding */ getEnd),
-/* harmony export */   getEndPrevious: () => (/* binding */ getEndPrevious),
-/* harmony export */   getEndPrevious2: () => (/* binding */ getEndPrevious2),
-/* harmony export */   getRange: () => (/* binding */ getRange),
-/* harmony export */   getValueRange: () => (/* binding */ getValueRange),
-/* harmony export */   getWeekNumber: () => (/* binding */ getWeekNumber),
-/* harmony export */   isWeekend: () => (/* binding */ isWeekend)
-/* harmony export */ });
-/* harmony import */ var _wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @wojtekmaj/date-utils */ "./node_modules/@wojtekmaj/date-utils/dist/esm/index.js");
-/* harmony import */ var _const__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./const */ "./node_modules/react-calendar/dist/esm/shared/const.js");
-/* harmony import */ var _dateFormatter__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./dateFormatter */ "./node_modules/react-calendar/dist/esm/shared/dateFormatter.js");
-
-
-
-var SUNDAY = _const__WEBPACK_IMPORTED_MODULE_1__.WEEKDAYS[0];
-var FRIDAY = _const__WEBPACK_IMPORTED_MODULE_1__.WEEKDAYS[5];
-var SATURDAY = _const__WEBPACK_IMPORTED_MODULE_1__.WEEKDAYS[6];
-/* Simple getters - getting a property of a given point in time */
-
-function getDayOfWeek(date) {
-  var calendarType = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601;
-  var weekday = date.getDay();
-
-  switch (calendarType) {
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601:
-      // Shifts days of the week so that Monday is 0, Sunday is 6
-      return (weekday + 6) % 7;
-
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ARABIC:
-      return (weekday + 1) % 7;
-
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.HEBREW:
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.US:
-      return weekday;
-
-    default:
-      throw new Error('Unsupported calendar type.');
-  }
-}
-/**
- * Century
- */
-
-function getBeginOfCenturyYear(date) {
-  var beginOfCentury = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getCenturyStart)(date);
-  return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYear)(beginOfCentury);
-}
-/**
- * Decade
- */
-
-function getBeginOfDecadeYear(date) {
-  var beginOfDecade = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDecadeStart)(date);
-  return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYear)(beginOfDecade);
-}
-/**
- * Week
- */
-
-/**
- * Returns the beginning of a given week.
- *
- * @param {Date} date Date.
- * @param {string} calendarType Calendar type. Can be ISO 8601 or US.
- */
-
-function getBeginOfWeek(date) {
-  var calendarType = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601;
-  var year = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYear)(date);
-  var monthIndex = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getMonth)(date);
-  var day = date.getDate() - getDayOfWeek(date, calendarType);
-  return new Date(year, monthIndex, day);
-}
-/**
- * Gets week number according to ISO 8601 or US standard.
- * In ISO 8601, Arabic and Hebrew week 1 is the one with January 4.
- * In US calendar week 1 is the one with January 1.
- *
- * @param {Date} date Date.
- * @param {string} calendarType Calendar type. Can be ISO 8601 or US.
- */
-
-function getWeekNumber(date) {
-  var calendarType = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601;
-  var calendarTypeForWeekNumber = calendarType === _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.US ? _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.US : _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601;
-  var beginOfWeek = getBeginOfWeek(date, calendarType);
-  var year = (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYear)(date) + 1;
-  var dayInWeekOne;
-  var beginOfFirstWeek; // Look for the first week one that does not come after a given date
-
-  do {
-    dayInWeekOne = new Date(year, 0, calendarTypeForWeekNumber === _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601 ? 4 : 1);
-    beginOfFirstWeek = getBeginOfWeek(dayInWeekOne, calendarType);
-    year -= 1;
-  } while (date < beginOfFirstWeek);
-
-  return Math.round((beginOfWeek - beginOfFirstWeek) / (8.64e7 * 7)) + 1;
-}
-/**
- * Others
- */
-
-/**
- * Returns the beginning of a given range.
- *
- * @param {string} rangeType Range type (e.g. 'day')
- * @param {Date} date Date.
- */
-
-function getBegin(rangeType, date) {
-  switch (rangeType) {
-    case 'century':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getCenturyStart)(date);
-
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDecadeStart)(date);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYearStart)(date);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getMonthStart)(date);
-
-    case 'day':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDayStart)(date);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-}
-function getBeginPrevious(rangeType, date) {
-  switch (rangeType) {
-    case 'century':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousCenturyStart)(date);
-
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousDecadeStart)(date);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousYearStart)(date);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousMonthStart)(date);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-}
-function getBeginNext(rangeType, date) {
-  switch (rangeType) {
-    case 'century':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextCenturyStart)(date);
-
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextDecadeStart)(date);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextYearStart)(date);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextMonthStart)(date);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-}
-var getBeginPrevious2 = function getBeginPrevious2(rangeType, date) {
-  switch (rangeType) {
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousDecadeStart)(date, -100);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousYearStart)(date, -10);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousMonthStart)(date, -12);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-};
-var getBeginNext2 = function getBeginNext2(rangeType, date) {
-  switch (rangeType) {
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextDecadeStart)(date, 100);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextYearStart)(date, 10);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getNextMonthStart)(date, 12);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-};
-/**
- * Returns the end of a given range.
- *
- * @param {string} rangeType Range type (e.g. 'day')
- * @param {Date} date Date.
- */
-
-function getEnd(rangeType, date) {
-  switch (rangeType) {
-    case 'century':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getCenturyEnd)(date);
-
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDecadeEnd)(date);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYearEnd)(date);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getMonthEnd)(date);
-
-    case 'day':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDayEnd)(date);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-}
-function getEndPrevious(rangeType, date) {
-  switch (rangeType) {
-    case 'century':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousCenturyEnd)(date);
-
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousDecadeEnd)(date);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousYearEnd)(date);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousMonthEnd)(date);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-}
-var getEndPrevious2 = function getEndPrevious2(rangeType, date) {
-  switch (rangeType) {
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousDecadeEnd)(date, -100);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousYearEnd)(date, -10);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getPreviousMonthEnd)(date, -12);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-};
-/**
- * Returns an array with the beginning and the end of a given range.
- *
- * @param {string} rangeType Range type (e.g. 'day')
- * @param {Date} date Date.
- */
-
-function getRange(rangeType, date) {
-  switch (rangeType) {
-    case 'century':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getCenturyRange)(date);
-
-    case 'decade':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDecadeRange)(date);
-
-    case 'year':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getYearRange)(date);
-
-    case 'month':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getMonthRange)(date);
-
-    case 'day':
-      return (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDayRange)(date);
-
-    default:
-      throw new Error("Invalid rangeType: ".concat(rangeType));
-  }
-}
-/**
- * Creates a range out of two values, ensuring they are in order and covering entire period ranges.
- *
- * @param {string} rangeType Range type (e.g. 'day')
- * @param {Date} date1 First date.
- * @param {Date} date2 Second date.
- */
-
-function getValueRange(rangeType, date1, date2) {
-  var rawNextValue = [date1, date2].sort(function (a, b) {
-    return a - b;
-  });
-  return [getBegin(rangeType, rawNextValue[0]), getEnd(rangeType, rawNextValue[1])];
-}
-
-function toYearLabel(locale) {
-  var formatYear = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _dateFormatter__WEBPACK_IMPORTED_MODULE_2__.formatYear;
-  var dates = arguments.length > 2 ? arguments[2] : undefined;
-  return dates.map(function (date) {
-    return formatYear(locale, date);
-  }).join(' – ');
-}
-/**
- * Returns a string labelling a century of a given date.
- * For example, for 2017 it will return 2001-2100.
- *
- * @param {Date|String|Number} date Date or a year as a string or as a number.
- */
-
-
-function getCenturyLabel(locale, formatYear, date) {
-  return toYearLabel(locale, formatYear, (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getCenturyRange)(date));
-}
-/**
- * Returns a string labelling a century of a given date.
- * For example, for 2017 it will return 2011-2020.
- *
- * @param {Date|String|Number} date Date or a year as a string or as a number.
- */
-
-function getDecadeLabel(locale, formatYear, date) {
-  return toYearLabel(locale, formatYear, (0,_wojtekmaj_date_utils__WEBPACK_IMPORTED_MODULE_0__.getDecadeRange)(date));
-}
-/**
- * Returns a boolean determining whether a given date is on Saturday or Sunday.
- *
- * @param {Date} date Date.
- */
-
-function isWeekend(date) {
-  var calendarType = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601;
-  var weekday = date.getDay();
-
-  switch (calendarType) {
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ARABIC:
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.HEBREW:
-      return weekday === FRIDAY || weekday === SATURDAY;
-
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.ISO_8601:
-    case _const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES.US:
-      return weekday === SATURDAY || weekday === SUNDAY;
-
-    default:
-      throw new Error('Unsupported calendar type.');
-  }
-}
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/shared/propTypes.js":
-/*!******************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/shared/propTypes.js ***!
-  \******************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   isCalendarType: () => (/* binding */ isCalendarType),
-/* harmony export */   isClassName: () => (/* binding */ isClassName),
-/* harmony export */   isMaxDate: () => (/* binding */ isMaxDate),
-/* harmony export */   isMinDate: () => (/* binding */ isMinDate),
-/* harmony export */   isRef: () => (/* binding */ isRef),
-/* harmony export */   isValue: () => (/* binding */ isValue),
-/* harmony export */   isView: () => (/* binding */ isView),
-/* harmony export */   isViews: () => (/* binding */ isViews),
-/* harmony export */   tileGroupProps: () => (/* binding */ tileGroupProps),
-/* harmony export */   tileProps: () => (/* binding */ tileProps)
-/* harmony export */ });
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
-/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _const__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./const */ "./node_modules/react-calendar/dist/esm/shared/const.js");
-function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
-
-
-
-var calendarTypes = Object.values(_const__WEBPACK_IMPORTED_MODULE_1__.CALENDAR_TYPES);
-var allViews = ['century', 'decade', 'year', 'month'];
-var isCalendarType = prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOf(calendarTypes);
-var isClassName = prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().string), prop_types__WEBPACK_IMPORTED_MODULE_0___default().arrayOf((prop_types__WEBPACK_IMPORTED_MODULE_0___default().string))]);
-var isMinDate = function isMinDate(props, propName, componentName) {
-  var minDate = props[propName];
-
-  if (!minDate) {
-    return null;
-  }
-
-  if (!(minDate instanceof Date)) {
-    return new Error("Invalid prop `".concat(propName, "` of type `").concat(_typeof(minDate), "` supplied to `").concat(componentName, "`, expected instance of `Date`."));
-  }
-
-  var maxDate = props.maxDate;
-
-  if (maxDate && minDate > maxDate) {
-    return new Error("Invalid prop `".concat(propName, "` of type `").concat(_typeof(minDate), "` supplied to `").concat(componentName, "`, minDate cannot be larger than maxDate."));
-  }
-
-  return null;
-};
-var isMaxDate = function isMaxDate(props, propName, componentName) {
-  var maxDate = props[propName];
-
-  if (!maxDate) {
-    return null;
-  }
-
-  if (!(maxDate instanceof Date)) {
-    return new Error("Invalid prop `".concat(propName, "` of type `").concat(_typeof(maxDate), "` supplied to `").concat(componentName, "`, expected instance of `Date`."));
-  }
-
-  var minDate = props.minDate;
-
-  if (minDate && maxDate < minDate) {
-    return new Error("Invalid prop `".concat(propName, "` of type `").concat(_typeof(maxDate), "` supplied to `").concat(componentName, "`, maxDate cannot be smaller than minDate."));
-  }
-
-  return null;
-};
-var isRef = prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().func), prop_types__WEBPACK_IMPORTED_MODULE_0___default().shape({
-  current: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().any)
-})]);
-var isValue = prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([prop_types__WEBPACK_IMPORTED_MODULE_0___default().instanceOf(Date), prop_types__WEBPACK_IMPORTED_MODULE_0___default().arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_0___default().instanceOf(Date))]);
-var isViews = prop_types__WEBPACK_IMPORTED_MODULE_0___default().arrayOf(prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOf(allViews));
-var isView = function isView(props, propName, componentName) {
-  var view = props[propName];
-  var views = props.views;
-  var allowedViews = views || allViews;
-
-  if (view !== undefined && allowedViews.indexOf(view) === -1) {
-    return new Error("Invalid prop `".concat(propName, "` of value `").concat(view, "` supplied to `").concat(componentName, "`, expected one of [").concat(allowedViews.map(function (a) {
-      return "\"".concat(a, "\"");
-    }).join(', '), "]."));
-  } // Everything is fine
-
-
-  return null;
-};
-
-isView.isRequired = function (props, propName, componentName) {
-  var view = props[propName];
-
-  if (!view) {
-    return new Error("The prop `".concat(propName, "` is marked as required in `").concat(componentName, "`, but its value is `").concat(view, "`."));
-  }
-
-  return isView(props, propName, componentName);
-};
-
-var tileGroupProps = {
-  activeStartDate: prop_types__WEBPACK_IMPORTED_MODULE_0___default().instanceOf(Date).isRequired,
-  hover: prop_types__WEBPACK_IMPORTED_MODULE_0___default().instanceOf(Date),
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().string),
-  maxDate: isMaxDate,
-  minDate: isMinDate,
-  onClick: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().func),
-  onMouseOver: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().func),
-  tileClassName: prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().func), isClassName]),
-  tileContent: prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().func), (prop_types__WEBPACK_IMPORTED_MODULE_0___default().node)]),
-  value: isValue,
-  valueType: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().string)
-};
-var tileProps = {
-  activeStartDate: prop_types__WEBPACK_IMPORTED_MODULE_0___default().instanceOf(Date).isRequired,
-  classes: prop_types__WEBPACK_IMPORTED_MODULE_0___default().arrayOf((prop_types__WEBPACK_IMPORTED_MODULE_0___default().string)).isRequired,
-  date: prop_types__WEBPACK_IMPORTED_MODULE_0___default().instanceOf(Date).isRequired,
-  locale: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().string),
-  maxDate: isMaxDate,
-  minDate: isMinDate,
-  onClick: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().func),
-  onMouseOver: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().func),
-  style: prop_types__WEBPACK_IMPORTED_MODULE_0___default().objectOf(prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().string), (prop_types__WEBPACK_IMPORTED_MODULE_0___default().number)])),
-  tileClassName: prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().func), isClassName]),
-  tileContent: prop_types__WEBPACK_IMPORTED_MODULE_0___default().oneOfType([(prop_types__WEBPACK_IMPORTED_MODULE_0___default().func), (prop_types__WEBPACK_IMPORTED_MODULE_0___default().node)]),
-  tileDisabled: (prop_types__WEBPACK_IMPORTED_MODULE_0___default().func)
-};
-
-/***/ }),
-
-/***/ "./node_modules/react-calendar/dist/esm/shared/utils.js":
-/*!**************************************************************!*\
-  !*** ./node_modules/react-calendar/dist/esm/shared/utils.js ***!
-  \**************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   between: () => (/* binding */ between),
-/* harmony export */   doRangesOverlap: () => (/* binding */ doRangesOverlap),
-/* harmony export */   getTileClasses: () => (/* binding */ getTileClasses),
-/* harmony export */   isRangeWithinRange: () => (/* binding */ isRangeWithinRange),
-/* harmony export */   isValueWithinRange: () => (/* binding */ isValueWithinRange)
-/* harmony export */ });
-/* harmony import */ var _dates__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./dates */ "./node_modules/react-calendar/dist/esm/shared/dates.js");
-function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
-
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-
-function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
-
-function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
-
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-
-
-/**
- * Returns a value no smaller than min and no larger than max.
- *
- * @param {*} value Value to return.
- * @param {*} min Minimum return value.
- * @param {*} max Maximum return value.
- */
-
-function between(value, min, max) {
-  if (min && min > value) {
-    return min;
-  }
-
-  if (max && max < value) {
-    return max;
-  }
-
-  return value;
-}
-function isValueWithinRange(value, range) {
-  return range[0] <= value && range[1] >= value;
-}
-function isRangeWithinRange(greaterRange, smallerRange) {
-  return greaterRange[0] <= smallerRange[0] && greaterRange[1] >= smallerRange[1];
-}
-function doRangesOverlap(range1, range2) {
-  return isValueWithinRange(range1[0], range2) || isValueWithinRange(range1[1], range2);
-}
-
-function getRangeClassNames(valueRange, dateRange, baseClassName) {
-  var isRange = doRangesOverlap(dateRange, valueRange);
-  var classes = [];
-
-  if (isRange) {
-    classes.push(baseClassName);
-    var isRangeStart = isValueWithinRange(valueRange[0], dateRange);
-    var isRangeEnd = isValueWithinRange(valueRange[1], dateRange);
-
-    if (isRangeStart) {
-      classes.push("".concat(baseClassName, "Start"));
-    }
-
-    if (isRangeEnd) {
-      classes.push("".concat(baseClassName, "End"));
-    }
-
-    if (isRangeStart && isRangeEnd) {
-      classes.push("".concat(baseClassName, "BothEnds"));
-    }
-  }
-
-  return classes;
-}
-
-function getTileClasses() {
-  var _ref = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {},
-      value = _ref.value,
-      valueType = _ref.valueType,
-      date = _ref.date,
-      dateType = _ref.dateType,
-      hover = _ref.hover;
-
-  var className = 'react-calendar__tile';
-  var classes = [className];
-
-  if (!date) {
-    return classes;
-  }
-
-  if (!Array.isArray(date) && !dateType) {
-    throw new Error('getTileClasses(): Unable to get tile activity classes because one or more required arguments were not passed.');
-  }
-
-  var now = new Date();
-  var dateRange = Array.isArray(date) ? date : (0,_dates__WEBPACK_IMPORTED_MODULE_0__.getRange)(dateType, date);
-
-  if (isValueWithinRange(now, dateRange)) {
-    classes.push("".concat(className, "--now"));
-  }
-
-  if (!value) {
-    return classes;
-  }
-
-  if (!Array.isArray(value) && !valueType) {
-    throw new Error('getTileClasses(): Unable to get tile activity classes because one or more required arguments were not passed.');
-  }
-
-  var valueRange = Array.isArray(value) ? value : (0,_dates__WEBPACK_IMPORTED_MODULE_0__.getRange)(valueType, value);
-
-  if (isRangeWithinRange(valueRange, dateRange)) {
-    classes.push("".concat(className, "--active"));
-  } else if (doRangesOverlap(valueRange, dateRange)) {
-    classes.push("".concat(className, "--hasActive"));
-  }
-
-  var valueRangeClassNames = getRangeClassNames(valueRange, dateRange, "".concat(className, "--range"));
-  classes.push.apply(classes, _toConsumableArray(valueRangeClassNames));
-  var valueArray = [].concat(value);
-
-  if (hover && valueArray.length === 1) {
-    var hoverRange = hover > valueRange[0] ? [valueRange[0], hover] : [hover, valueRange[0]];
-    var hoverRangeClassNames = getRangeClassNames(hoverRange, dateRange, "".concat(className, "--hover"));
-    classes.push.apply(classes, _toConsumableArray(hoverRangeClassNames));
-  }
-
-  return classes;
-}
-
-/***/ }),
-
 /***/ "./node_modules/react-chartjs-2/dist/index.js":
 /*!****************************************************!*\
   !*** ./node_modules/react-chartjs-2/dist/index.js ***!
@@ -278522,465 +273922,6 @@ window.axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
 
 /***/ }),
 
-/***/ "./resources/js/components/Admin/ApplicantManagement.js":
-/*!**************************************************************!*\
-  !*** ./resources/js/components/Admin/ApplicantManagement.js ***!
-  \**************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/checkbox/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/date-picker/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
-/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_19__);
-/* harmony import */ var _sass_Admin_applicantManagement_scss__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../../../sass/Admin/applicantManagement.scss */ "./resources/sass/Admin/applicantManagement.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
-function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
-function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
-function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
-function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
-function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
-function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
-function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
-function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
-function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
-
-
-
-
-
-
-
-
-
-var Header = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Header,
-  Sider = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Sider,
-  Content = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Content;
-var Text = antd__WEBPACK_IMPORTED_MODULE_12__["default"].Text;
-var Option = antd__WEBPACK_IMPORTED_MODULE_8__["default"].Option;
-
-// Fake data
-var initialApplicants = [{
-  key: '1',
-  name: 'John Doe',
-  email: 'john@example.com',
-  preferredTime: '9:00 AM',
-  examDate: '2025-07-19',
-  selected: false
-}, {
-  key: '2',
-  name: 'Jane Smith',
-  email: 'jane@example.com',
-  preferredTime: '10:00 AM',
-  examDate: '2025-07-18',
-  selected: false
-}, {
-  key: '3',
-  name: 'Mark Johnson',
-  email: 'mark@example.com',
-  preferredTime: '11:00 AM',
-  examDate: '2025-07-17',
-  selected: false
-}];
-
-// Fake archived data
-var archivedApplicants = [{
-  key: '4',
-  name: 'Alice Brown',
-  email: 'alice@example.com',
-  preferredTime: '1:00 PM',
-  examDate: '2025-07-16'
-}, {
-  key: '5',
-  name: 'Bob Wilson',
-  email: 'bob@example.com',
-  preferredTime: '2:00 PM',
-  examDate: '2025-07-15'
-}];
-var ApplicantManagement = function ApplicantManagement() {
-  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState2 = _slicedToArray(_useState, 2),
-    collapsed = _useState2[0],
-    setCollapsed = _useState2[1];
-  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialApplicants),
-    _useState4 = _slicedToArray(_useState3, 2),
-    applicants = _useState4[0],
-    setApplicants = _useState4[1];
-  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
-    _useState6 = _slicedToArray(_useState5, 2),
-    searchText = _useState6[0],
-    setSearchText = _useState6[1];
-  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
-    _useState8 = _slicedToArray(_useState7, 2),
-    dateFilter = _useState8[0],
-    setDateFilter = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)('none'),
-    _useState0 = _slicedToArray(_useState9, 2),
-    sortOrder = _useState0[0],
-    setSortOrder = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState10 = _slicedToArray(_useState1, 2),
-    isArchiveModalVisible = _useState10[0],
-    setIsArchiveModalVisible = _useState10[1];
-  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState12 = _slicedToArray(_useState11, 2),
-    isArchiveViewModalVisible = _useState12[0],
-    setIsArchiveViewModalVisible = _useState12[1];
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_11__["default"].useToken(),
-    _theme$useToken$token = _theme$useToken.token,
-    colorBgContainer = _theme$useToken$token.colorBgContainer,
-    borderRadiusLG = _theme$useToken$token.borderRadiusLG;
-
-  // Handle search
-  var handleSearch = function handleSearch(value) {
-    setSearchText(value);
-    filterApplicants(value, dateFilter, sortOrder);
-  };
-
-  // Handle date filter
-  var handleDateFilter = function handleDateFilter(date) {
-    setDateFilter(date);
-    filterApplicants(searchText, date, sortOrder);
-  };
-
-  // Handle sort
-  var handleSort = function handleSort(value) {
-    setSortOrder(value);
-    filterApplicants(searchText, dateFilter, value);
-  };
-
-  // Handle individual checkbox
-  var handleCheckboxChange = function handleCheckboxChange(key, checked) {
-    var updatedApplicants = applicants.map(function (applicant) {
-      return applicant.key === key ? _objectSpread(_objectSpread({}, applicant), {}, {
-        selected: checked
-      }) : applicant;
-    });
-    setApplicants(updatedApplicants);
-  };
-
-  // Handle check all
-  var handleCheckAll = function handleCheckAll(checked) {
-    var updatedApplicants = applicants.map(function (applicant) {
-      return _objectSpread(_objectSpread({}, applicant), {}, {
-        selected: checked
-      });
-    });
-    setApplicants(updatedApplicants);
-  };
-
-  // Filter and sort applicants
-  var filterApplicants = function filterApplicants(search, date, sort) {
-    var filtered = [].concat(initialApplicants);
-
-    // Search by name or email
-    if (search) {
-      filtered = filtered.filter(function (applicant) {
-        return applicant.name.toLowerCase().includes(search.toLowerCase()) || applicant.email.toLowerCase().includes(search.toLowerCase());
-      });
-    }
-
-    // Filter by exam date
-    if (date) {
-      filtered = filtered.filter(function (applicant) {
-        return moment__WEBPACK_IMPORTED_MODULE_19___default()(applicant.examDate).isSame(date, 'day');
-      });
-    }
-
-    // Sort A-Z
-    if (sort !== 'none') {
-      filtered.sort(function (a, b) {
-        if (sort === 'asc') return a.name.localeCompare(b.name);
-        return b.name.localeCompare(a.name);
-      });
-    }
-
-    // Preserve selected state
-    filtered = filtered.map(function (f) {
-      var existing = applicants.find(function (a) {
-        return a.key === f.key;
-      });
-      return _objectSpread(_objectSpread({}, f), {}, {
-        selected: existing ? existing.selected : false
-      });
-    });
-    setApplicants(filtered);
-  };
-
-  // Handle archive all
-  var showArchiveModal = function showArchiveModal() {
-    setIsArchiveModalVisible(true);
-  };
-  var handleArchiveAll = function handleArchiveAll() {
-    alert('Archiving all selected applicants');
-    setIsArchiveModalVisible(false);
-    setApplicants(applicants.map(function (applicant) {
-      return _objectSpread(_objectSpread({}, applicant), {}, {
-        selected: false
-      });
-    }));
-  };
-
-  // Handle archive view
-  var showArchiveViewModal = function showArchiveViewModal() {
-    setIsArchiveViewModalVisible(true);
-  };
-  var handleArchiveViewCancel = function handleArchiveViewCancel() {
-    setIsArchiveViewModalVisible(false);
-  };
-
-  // Handle restore
-  var handleRestore = function handleRestore(name) {
-    alert("Restore ".concat(name));
-  };
-
-  // Check if any applicants are selected
-  var hasSelected = applicants.some(function (applicant) {
-    return applicant.selected;
-  });
-
-  // Table columns for main table
-  var columns = [{
-    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-      onChange: function onChange(e) {
-        return handleCheckAll(e.target.checked);
-      }
-    }),
-    key: 'select',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-        checked: record.selected,
-        onChange: function onChange(e) {
-          return handleCheckboxChange(record.key, e.target.checked);
-        }
-      });
-    },
-    width: 50
-  }, {
-    title: 'Actions',
-    key: 'actions',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-        type: "link",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
-        }),
-        onClick: function onClick() {
-          return alert("Archive ".concat(record.name));
-        }
-      });
-    },
-    width: 100
-  }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
-  }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
-  }, {
-    title: 'Preferred Time',
-    dataIndex: 'preferredTime',
-    key: 'preferredTime'
-  }, {
-    title: 'Exam Date',
-    dataIndex: 'examDate',
-    key: 'examDate'
-  }];
-
-  // Table columns for archive view
-  var archiveColumns = [{
-    title: 'Actions',
-    key: 'actions',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-        type: "link",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faUndo
-        }),
-        onClick: function onClick() {
-          return handleRestore(record.name);
-        }
-      });
-    },
-    width: 100
-  }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
-  }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
-  }, {
-    title: 'Preferred Time',
-    dataIndex: 'preferredTime',
-    key: 'preferredTime'
-  }, {
-    title: 'Exam Date',
-    dataIndex: 'examDate',
-    key: 'examDate'
-  }];
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-    style: {
-      minHeight: '100vh'
-    },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Sider, {
-      trigger: null,
-      collapsible: true,
-      collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_16__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Header, {
-        style: {
-          padding: 0,
-          background: colorBgContainer
-        },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_13__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_14__["default"], {}),
-          onClick: function onClick() {
-            return setCollapsed(!collapsed);
-          },
-          style: {
-            fontSize: '16px',
-            width: 64,
-            height: 64
-          }
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(Content, {
-        style: {
-          margin: '24px 16px',
-          padding: 24,
-          minHeight: 280,
-          background: colorBgContainer,
-          borderRadius: borderRadiusLG
-        },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)("h3", {
-          children: "Applicant Management"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-          variant: "outlined",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-            style: {
-              marginBottom: 16,
-              width: '100%',
-              justifyContent: 'space-between'
-            },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
-                placeholder: "Search applicants",
-                value: searchText,
-                onChange: function onChange(e) {
-                  return handleSearch(e.target.value);
-                },
-                style: {
-                  width: 200
-                }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
-                onChange: handleDateFilter,
-                placeholder: "Filter by Exam Date"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-                defaultValue: "none",
-                style: {
-                  width: 120
-                },
-                onChange: handleSort,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
-                  value: "none",
-                  children: "Sort"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
-                  value: "asc",
-                  children: "A-Z"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
-                  value: "desc",
-                  children: "Z-A"
-                })]
-              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                type: "link",
-                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
-                }),
-                onClick: showArchiveModal,
-                className: "archive-all-button"
-              })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              type: "primary",
-              onClick: showArchiveViewModal,
-              className: "archive-button",
-              children: "Archive View"
-            })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-            columns: columns,
-            dataSource: applicants,
-            pagination: {
-              pageSize: 10
-            },
-            size: "small"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
-            title: "Confirm Archive",
-            open: isArchiveModalVisible,
-            onOk: handleArchiveAll,
-            onCancel: function onCancel() {
-              return setIsArchiveModalVisible(false);
-            },
-            okText: "Yes",
-            cancelText: "No",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)("p", {
-              children: "Are you sure you want to archive all selected applicants?"
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
-            title: "Archived Applicants",
-            open: isArchiveViewModalVisible,
-            onCancel: handleArchiveViewCancel,
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              onClick: handleArchiveViewCancel,
-              children: "Close"
-            }, "close")],
-            width: 800,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              columns: archiveColumns,
-              dataSource: archivedApplicants,
-              pagination: {
-                pageSize: 10
-              },
-              size: "small"
-            })
-          })]
-        })]
-      })]
-    })]
-  });
-};
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ApplicantManagement);
-
-/***/ }),
-
 /***/ "./resources/js/components/Admin/Dashboard.js":
 /*!****************************************************!*\
   !*** ./resources/js/components/Admin/Dashboard.js ***!
@@ -279032,60 +273973,72 @@ var Text = antd__WEBPACK_IMPORTED_MODULE_8__["default"].Text;
 var dashboardData = {
   totalExaminees: 150,
   unfinishedExams: 12,
-  avgTimeToFinish: '45 min',
   examsTakenToday: 20,
-  currentDate: 'July 19, 2025'
+  currentDate: "July 19, 2025"
 };
 var recentExaminees = [{
-  key: '1',
-  name: 'John Doe',
-  date: '2025-07-19',
+  key: "1",
+  name: "John Doe",
+  date: "2025-07-19",
   score: 85
 }, {
-  key: '2',
-  name: 'Jane Smith',
-  date: '2025-07-19',
+  key: "2",
+  name: "Jane Smith",
+  date: "2025-07-19",
   score: 92
 }, {
-  key: '3',
-  name: 'Mark Johnson',
-  date: '2025-07-18',
+  key: "3",
+  name: "Mark Johnson",
+  date: "2025-07-18",
   score: 78
 }];
-var examSchedule = [{
-  key: '1',
-  timeSlot: '9:00 AM - 10:00 AM',
-  examinees: 'John Doe, Jane Smith',
-  proctor: 'Dr. Lee'
+var todayExaminees = [{
+  key: "1",
+  name: "John Doe",
+  time: "9:00 AM"
 }, {
-  key: '2',
-  timeSlot: '11:00 AM - 12:00 PM',
-  examinees: 'Mark Johnson',
-  proctor: 'Prof. Cruz'
+  key: "2",
+  name: "Jane Smith",
+  time: "9:30 AM"
+}, {
+  key: "3",
+  name: "Alice Brown",
+  time: "10:00 AM"
+}];
+var examSchedule = [{
+  key: "1",
+  timeSlot: "9:00 AM - 10:00 AM",
+  examineeCount: 2,
+  proctor: "Dr. Lee"
+}, {
+  key: "2",
+  timeSlot: "11:00 AM - 12:00 PM",
+  examineeCount: 1,
+  proctor: "Prof. Cruz"
 }];
 var courseData = [{
-  course: 'Accountancy',
+  course: "Accountancy",
   count: 30
 }, {
-  course: 'Business Administration',
+  course: "Business Administration",
   count: 25
 }, {
-  course: 'Arts and Sciences',
+  course: "Arts and Sciences",
   count: 20
 }, {
-  course: 'Criminal Justice Education',
+  course: "Criminal Justice Education",
   count: 15
 }, {
-  course: 'Computer Studies',
+  course: "Computer Studies",
   count: 22
 }, {
-  course: 'Engineering and Technology',
+  course: "Engineering and Technology",
   count: 18
 }, {
-  course: 'Nursing',
+  course: "Nursing",
   count: 28
 }, {
-  course: 'Teacher Education',
+  course: "Teacher Education",
   count: 12
 }];
 var Dashboard = function Dashboard() {
@@ -279098,74 +274051,110 @@ var Dashboard = function Dashboard() {
     colorBgContainer = _theme$useToken$token.colorBgContainer,
     borderRadiusLG = _theme$useToken$token.borderRadiusLG;
 
-  // Chart.js configuration
+  // Chart.js configuration with color coding
   var chartData = {
     labels: courseData.map(function (item) {
       return item.course;
     }),
     datasets: [{
-      label: 'Recommendation Count',
+      label: "Recommendation Count",
       data: courseData.map(function (item) {
         return item.count;
       }),
-      backgroundColor: '#1890ff',
-      borderColor: '#40a9ff',
+      backgroundColor: ["#1890ff",
+      // Accountancy
+      "#13c2c2",
+      // Business Administration
+      "#52c41a",
+      // Arts and Sciences
+      "#eb2f96",
+      // Criminal Justice
+      "#fa8c16",
+      // Computer Studies
+      "#722ed1",
+      // Engineering
+      "#fadb14",
+      // Nursing
+      "#2f54eb" // Teacher Education
+      ],
+      borderColor: ["#40a9ff", "#36cfc9", "#73d13d", "#ff4d4f", "#ffa940", "#9254de", "#ffec3d", "#597ef7"],
       borderWidth: 1
     }]
   };
   var chartOptions = {
-    indexAxis: 'y',
+    indexAxis: "y",
     scales: {
       x: {
         title: {
           display: true,
-          text: 'Recommendation Count'
+          text: "Recommendation Count"
         }
       },
       y: {
         title: {
           display: true,
-          text: 'Course'
+          text: "Course"
         }
       }
     },
     plugins: {
       legend: {
-        display: false
+        display: true,
+        position: "bottom",
+        labels: {
+          generateLabels: function generateLabels(chart) {
+            return chart.data.labels.map(function (label, index) {
+              return {
+                text: label,
+                fillStyle: chart.data.datasets[0].backgroundColor[index],
+                strokeStyle: chart.data.datasets[0].borderColor[index]
+              };
+            });
+          }
+        }
       }
     }
   };
 
   // Table columns
   var recentColumns = [{
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Date',
-    dataIndex: 'date',
-    key: 'date'
+    title: "Date",
+    dataIndex: "date",
+    key: "date"
   }, {
-    title: 'Score',
-    dataIndex: 'score',
-    key: 'score'
+    title: "Score",
+    dataIndex: "score",
+    key: "score"
+  }];
+  var todayExamineesColumns = [{
+    title: "Examinee Name",
+    dataIndex: "name",
+    key: "name"
+  }, {
+    title: "Time",
+    dataIndex: "time",
+    key: "time"
   }];
   var scheduleColumns = [{
-    title: 'Time Slot',
-    dataIndex: 'timeSlot',
-    key: 'timeSlot'
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
   }, {
-    title: 'Examinees',
-    dataIndex: 'examinees',
-    key: 'examinees'
+    title: "Number of Examinees",
+    dataIndex: "examineeCount",
+    key: "examineeCount"
   }, {
-    title: 'Proctor',
-    dataIndex: 'proctor',
-    key: 'proctor'
+    title: "Proctor",
+    dataIndex: "proctor",
+    key: "proctor"
   }];
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
     style: {
-      minHeight: '100vh'
+      minHeight: "100vh"
     },
     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(Sider, {
       trigger: null,
@@ -279175,26 +274164,34 @@ var Dashboard = function Dashboard() {
         collapsed: collapsed
       })
     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(Header, {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsxs)(Header, {
         style: {
           padding: 0,
-          background: colorBgContainer
+          background: colorBgContainer,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center"
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "text",
           icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_10__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_9__["default"], {}),
           onClick: function onClick() {
             return setCollapsed(!collapsed);
           },
           style: {
-            fontSize: '16px',
+            fontSize: "16px",
             width: 64,
             height: 64
           }
-        })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(Text, {
+          style: {
+            marginRight: 24
+          },
+          children: dashboardData.currentDate
+        })]
       }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsxs)(Content, {
         style: {
-          margin: '24px 16px',
+          margin: "24px 16px",
           padding: 24,
           minHeight: 280,
           background: colorBgContainer,
@@ -279208,7 +274205,7 @@ var Dashboard = function Dashboard() {
             xs: 24,
             sm: 12,
             md: 8,
-            lg: 6,
+            lg: 8,
             children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
               title: "Total Examinees",
               variant: "outlined",
@@ -279221,7 +274218,7 @@ var Dashboard = function Dashboard() {
             xs: 24,
             sm: 12,
             md: 8,
-            lg: 6,
+            lg: 8,
             children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
               title: "Unfinished Exams",
               variant: "outlined",
@@ -279234,20 +274231,7 @@ var Dashboard = function Dashboard() {
             xs: 24,
             sm: 12,
             md: 8,
-            lg: 6,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              title: "Avg Time to Finish",
-              variant: "outlined",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(Text, {
-                strong: true,
-                children: dashboardData.avgTimeToFinish
-              })
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-            xs: 24,
-            sm: 12,
-            md: 8,
-            lg: 6,
+            lg: 8,
             children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
               title: "Exams Taken Today",
               variant: "outlined",
@@ -279257,22 +274241,10 @@ var Dashboard = function Dashboard() {
               })
             })
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-          gutter: [16, 16],
-          style: {
-            marginTop: '16px'
-          },
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-            span: 24,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              title: "Today's Date: ".concat(dashboardData.currentDate),
-              variant: "outlined"
-            })
-          })
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
           gutter: [16, 16],
           style: {
-            marginTop: '24px'
+            marginTop: "24px"
           },
           children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
             xs: 24,
@@ -279304,7 +274276,28 @@ var Dashboard = function Dashboard() {
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
           gutter: [16, 16],
           style: {
-            marginTop: '24px'
+            marginTop: "24px"
+          },
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            xs: 24,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              title: "Today's Examinees",
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+                columns: todayExamineesColumns,
+                dataSource: todayExaminees,
+                pagination: false,
+                size: "small",
+                scroll: {
+                  y: 240
+                }
+              })
+            })
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+          gutter: [16, 16],
+          style: {
+            marginTop: "24px"
           },
           children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_15__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
             span: 24,
@@ -279391,161 +274384,143 @@ var Text = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Text,
   Title = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Title;
 var Option = antd__WEBPACK_IMPORTED_MODULE_10__["default"].Option;
 
-// Fake data
+// Fake data (removed totalScore and oslat)
 var initialResults = [{
-  key: '1',
-  name: 'John Doe',
-  email: 'john@example.com',
-  examDate: '2025-07-19',
-  totalScore: 85,
-  recommendedCourse: 'Computer Science',
+  key: "1",
+  name: "John Doe",
+  email: "john@example.com",
+  examDate: "2025-07-19",
+  recommendedCourse: "Computer Science",
   selected: false,
   standardScores: [{
-    subject: 'Math',
+    subject: "Math",
     ss: 90,
     pr: 92,
     sn: 8,
-    remarks: 'Excellent'
+    remarks: "Excellent"
   }, {
-    subject: 'Science',
+    subject: "Science",
     ss: 85,
     pr: 88,
     sn: 7,
-    remarks: 'Good'
+    remarks: "Good"
   }, {
-    subject: 'English',
+    subject: "English",
     ss: 80,
     pr: 85,
     sn: 7,
-    remarks: 'Good'
+    remarks: "Good"
   }],
-  oslat: {
-    score: 87,
-    percentile: 90,
-    remarks: 'Strong Performance'
-  },
   recommendations: [{
-    course: 'Computer Science',
+    course: "Computer Science",
     compatibility: 95
   }, {
-    course: 'Data Science',
+    course: "Data Science",
     compatibility: 90
   }, {
-    course: 'Engineering',
+    course: "Engineering",
     compatibility: 85
   }],
   chosenCourses: [{
-    course: 'Computer Science',
+    course: "Computer Science",
     compatibility: 92
   }, {
-    course: 'Information Technology',
+    course: "Information Technology",
     compatibility: 88
   }, {
-    course: 'Mathematics',
+    course: "Mathematics",
     compatibility: 85
   }]
 }, {
-  key: '2',
-  name: 'Jane Smith',
-  email: 'jane@example.com',
-  examDate: '2025-07-18',
-  totalScore: 92,
-  recommendedCourse: 'Data Science',
+  key: "2",
+  name: "Jane Smith",
+  email: "jane@example.com",
+  examDate: "2025-07-18",
+  recommendedCourse: "Data Science",
   selected: false,
   standardScores: [{
-    subject: 'Math',
+    subject: "Math",
     ss: 95,
     pr: 96,
     sn: 9,
-    remarks: 'Outstanding'
+    remarks: "Outstanding"
   }, {
-    subject: 'Science',
+    subject: "Science",
     ss: 90,
     pr: 92,
     sn: 8,
-    remarks: 'Excellent'
+    remarks: "Excellent"
   }, {
-    subject: 'English',
+    subject: "English",
     ss: 88,
     pr: 90,
     sn: 8,
-    remarks: 'Excellent'
+    remarks: "Excellent"
   }],
-  oslat: {
-    score: 93,
-    percentile: 95,
-    remarks: 'Exceptional'
-  },
   recommendations: [{
-    course: 'Data Science',
+    course: "Data Science",
     compatibility: 97
   }, {
-    course: 'Computer Science',
+    course: "Computer Science",
     compatibility: 92
   }, {
-    course: 'Mathematics',
+    course: "Mathematics",
     compatibility: 88
   }],
   chosenCourses: [{
-    course: 'Data Science',
+    course: "Data Science",
     compatibility: 95
   }, {
-    course: 'Statistics',
+    course: "Statistics",
     compatibility: 90
   }, {
-    course: 'Computer Engineering',
+    course: "Computer Engineering",
     compatibility: 87
   }]
 }, {
-  key: '3',
-  name: 'Mark Johnson',
-  email: 'mark@example.com',
-  examDate: '2025-07-17',
-  totalScore: 78,
-  recommendedCourse: 'Engineering',
+  key: "3",
+  name: "Mark Johnson",
+  email: "mark@example.com",
+  examDate: "2025-07-17",
+  recommendedCourse: "Engineering",
   selected: false,
   standardScores: [{
-    subject: 'Math',
+    subject: "Math",
     ss: 80,
     pr: 85,
     sn: 7,
-    remarks: 'Good'
+    remarks: "Good"
   }, {
-    subject: 'Science',
+    subject: "Science",
     ss: 82,
     pr: 87,
     sn: 7,
-    remarks: 'Good'
+    remarks: "Good"
   }, {
-    subject: 'English',
+    subject: "English",
     ss: 75,
     pr: 80,
     sn: 6,
-    remarks: 'Satisfactory'
+    remarks: "Satisfactory"
   }],
-  oslat: {
-    score: 79,
-    percentile: 82,
-    remarks: 'Competent'
-  },
   recommendations: [{
-    course: 'Engineering',
+    course: "Engineering",
     compatibility: 90
   }, {
-    course: 'Computer Science',
+    course: "Computer Science",
     compatibility: 85
   }, {
-    course: 'Physics',
+    course: "Physics",
     compatibility: 80
   }],
   chosenCourses: [{
-    course: 'Mechanical Engineering',
+    course: "Mechanical Engineering",
     compatibility: 88
   }, {
-    course: 'Civil Engineering',
+    course: "Civil Engineering",
     compatibility: 85
   }, {
-    course: 'Physics',
+    course: "Physics",
     compatibility: 82
   }]
 }];
@@ -279562,14 +274537,14 @@ var ExamResults = function ExamResults() {
     _useState6 = _slicedToArray(_useState5, 2),
     archivedResults = _useState6[0],
     setArchivedResults = _useState6[1];
-  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState8 = _slicedToArray(_useState7, 2),
     searchText = _useState8[0],
     setSearchText = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState0 = _slicedToArray(_useState9, 2),
     sortOption = _useState0[0],
-    setSortOption = _useState0[1]; // Default: no sort
+    setSortOption = _useState0[1];
   var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState10 = _slicedToArray(_useState1, 2),
     isArchiveModalVisible = _useState10[0],
@@ -279596,7 +274571,7 @@ var ExamResults = function ExamResults() {
     setSearchText(value);
   };
 
-  // Handle sort
+  // Handle sort (removed score sorting option)
   var handleSort = function handleSort(value) {
     setSortOption(value);
   };
@@ -279605,12 +274580,10 @@ var ExamResults = function ExamResults() {
   var filteredResults = results.filter(function (result) {
     return result.name.toLowerCase().includes(searchText.toLowerCase()) || result.email.toLowerCase().includes(searchText.toLowerCase());
   }).sort(function (a, b) {
-    if (sortOption === 'name') {
+    if (sortOption === "name") {
       return a.name.localeCompare(b.name);
-    } else if (sortOption === 'score') {
-      return a.totalScore - b.totalScore;
     }
-    return 0; // Default: no sort
+    return 0;
   });
 
   // Handle checkbox
@@ -279676,14 +274649,14 @@ var ExamResults = function ExamResults() {
     return r.selected;
   });
 
-  // Table columns
+  // Table columns (removed totalScore)
   var columns = [{
     title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
       onChange: function onChange(e) {
         return handleCheckAll(e.target.checked);
       }
     }),
-    key: 'select',
+    key: "select",
     render: function render(_, record) {
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
         checked: record.selected,
@@ -279694,8 +274667,8 @@ var ExamResults = function ExamResults() {
     },
     width: 50
   }, {
-    title: 'Actions',
-    key: 'actions',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
         children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
@@ -279719,36 +274692,27 @@ var ExamResults = function ExamResults() {
     },
     width: 100
   }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
   }, {
-    title: 'Exam Date',
-    dataIndex: 'examDate',
-    key: 'examDate'
+    title: "Exam Date",
+    dataIndex: "examDate",
+    key: "examDate"
   }, {
-    title: 'Total Score (%)',
-    dataIndex: 'totalScore',
-    key: 'totalScore',
-    render: function render(score) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Text, {
-        children: [score, "%"]
-      });
-    }
-  }, {
-    title: 'Most Recommended Course',
-    dataIndex: 'recommendedCourse',
-    key: 'recommendedCourse'
+    title: "Most Recommended Course",
+    dataIndex: "recommendedCourse",
+    key: "recommendedCourse"
   }];
 
-  // Archive table columns
+  // Archive table columns (removed totalScore)
   var archiveColumns = [{
-    title: 'Actions',
-    key: 'actions',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
         type: "link",
@@ -279762,85 +274726,58 @@ var ExamResults = function ExamResults() {
     },
     width: 100
   }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
   }, {
-    title: 'Exam Date',
-    dataIndex: 'examDate',
-    key: 'examDate'
+    title: "Exam Date",
+    dataIndex: "examDate",
+    key: "examDate"
   }, {
-    title: 'Total Score (%)',
-    dataIndex: 'totalScore',
-    key: 'totalScore',
-    render: function render(score) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Text, {
-        children: [score, "%"]
-      });
-    }
-  }, {
-    title: 'Most Recommended Course',
-    dataIndex: 'recommendedCourse',
-    key: 'recommendedCourse'
+    title: "Most Recommended Course",
+    dataIndex: "recommendedCourse",
+    key: "recommendedCourse"
   }];
 
   // Score Standardization columns
   var scoreColumns = [{
-    title: 'Subject',
-    dataIndex: 'subject',
-    key: 'subject'
+    title: "Subject",
+    dataIndex: "subject",
+    key: "subject"
   }, {
-    title: 'Standard Score',
-    dataIndex: 'ss',
-    key: 'ss'
+    title: "Standard Score",
+    dataIndex: "ss",
+    key: "ss"
   }, {
-    title: 'Percentile Rank (%)',
-    dataIndex: 'pr',
-    key: 'pr',
+    title: "Percentile Rank (%)",
+    dataIndex: "pr",
+    key: "pr",
     render: function render(pr) {
       return "".concat(pr, "%");
     }
   }, {
-    title: 'Stanine Score',
-    dataIndex: 'sn',
-    key: 'sn'
+    title: "Stanine Score",
+    dataIndex: "sn",
+    key: "sn"
   }, {
-    title: 'Remarks',
-    dataIndex: 'remarks',
-    key: 'remarks'
-  }];
-
-  // OSLAT Results columns
-  var oslatColumns = [{
-    title: 'Score',
-    dataIndex: 'score',
-    key: 'score'
-  }, {
-    title: 'Percentile (%)',
-    dataIndex: 'percentile',
-    key: 'percentile',
-    render: function render(p) {
-      return "".concat(p, "%");
-    }
-  }, {
-    title: 'Remarks',
-    dataIndex: 'remarks',
-    key: 'remarks'
+    title: "Remarks",
+    dataIndex: "remarks",
+    key: "remarks"
   }];
 
   // Course Recommendation columns
   var recommendationColumns = [{
-    title: 'Course',
-    dataIndex: 'course',
-    key: 'course'
+    title: "Course",
+    dataIndex: "course",
+    key: "course"
   }, {
-    title: 'Compatibility',
-    dataIndex: 'compatibility',
-    key: 'compatibility',
+    title: "Compatibility",
+    dataIndex: "compatibility",
+    key: "compatibility",
     render: function render(c) {
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
         percent: c,
@@ -279858,13 +274795,13 @@ var ExamResults = function ExamResults() {
 
   // Chosen Courses columns
   var chosenColumns = [{
-    title: 'Course',
-    dataIndex: 'course',
-    key: 'course'
+    title: "Course",
+    dataIndex: "course",
+    key: "course"
   }, {
-    title: 'Compatibility',
-    dataIndex: 'compatibility',
-    key: 'compatibility',
+    title: "Compatibility",
+    dataIndex: "compatibility",
+    key: "compatibility",
     render: function render(c) {
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
         percent: c,
@@ -279881,7 +274818,7 @@ var ExamResults = function ExamResults() {
   }];
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
     style: {
-      minHeight: '100vh'
+      minHeight: "100vh"
     },
     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Sider, {
       trigger: null,
@@ -279901,14 +274838,14 @@ var ExamResults = function ExamResults() {
             return setCollapsed(!collapsed);
           },
           style: {
-            fontSize: '16px',
+            fontSize: "16px",
             width: 64,
             height: 64
           }
         })
       }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Content, {
         style: {
-          margin: '24px 16px',
+          margin: "24px 16px",
           padding: 24,
           minHeight: 280,
           background: colorBgContainer,
@@ -279921,8 +274858,8 @@ var ExamResults = function ExamResults() {
           children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
             style: {
               marginBottom: 16,
-              width: '100%',
-              justifyContent: 'space-between'
+              width: "100%",
+              justifyContent: "space-between"
             },
             children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
               children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
@@ -279935,20 +274872,17 @@ var ExamResults = function ExamResults() {
                 style: {
                   width: 200
                 }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
                 placeholder: "Sort by",
                 style: {
                   width: 200
                 },
                 onChange: handleSort,
                 allowClear: true,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
                   value: "name",
                   children: "A-Z (Name)"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                  value: "score",
-                  children: "Lowest to High Total Score"
-                })]
+                })
               }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "link",
                 icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__.FontAwesomeIcon, {
@@ -280049,7 +274983,7 @@ var ExamResults = function ExamResults() {
                 }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
                   span: 12,
                   style: {
-                    textAlign: 'right'
+                    textAlign: "right"
                   },
                   children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
                     strong: true,
@@ -280075,18 +275009,6 @@ var ExamResults = function ExamResults() {
                   }), (selectedResult.standardScores.reduce(function (sum, s) {
                     return sum + s.ss;
                   }, 0) / 3).toFixed(2)]
-                })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                className: "oslat-box",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Title, {
-                  level: 5,
-                  className: "box-header",
-                  children: "OSLAT Results"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
-                  columns: oslatColumns,
-                  dataSource: [selectedResult.oslat],
-                  pagination: false,
-                  size: "small"
                 })]
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
                 className: "recommendation-box",
@@ -280138,37 +275060,36 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/checkbox/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/date-picker/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
-/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
-/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_20__);
-/* harmony import */ var _sass_Admin_proctorAssignment_scss__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../../../sass/Admin/proctorAssignment.scss */ "./resources/sass/Admin/proctorAssignment.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/date-picker/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_19__);
+/* harmony import */ var _sass_Admin_proctorAssignment_scss__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../../../sass/Admin/proctorAssignment.scss */ "./resources/sass/Admin/proctorAssignment.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
-function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
-function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -280184,106 +275105,106 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
-var Header = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Header,
-  Sider = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Sider,
-  Content = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Content;
-var Text = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Text,
-  Title = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Title;
-var Option = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Option;
+var Header = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Header,
+  Sider = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Sider,
+  Content = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Content;
+var Text = antd__WEBPACK_IMPORTED_MODULE_12__["default"].Text,
+  Title = antd__WEBPACK_IMPORTED_MODULE_12__["default"].Title;
+var Option = antd__WEBPACK_IMPORTED_MODULE_8__["default"].Option;
 
-// Static examinee mapping by date and time slot
+// Predefined proctors with Gmail addresses
+var proctors = [{
+  name: "John Smith",
+  email: "john.smith@gmail.com"
+}, {
+  name: "Emma Johnson",
+  email: "emma.johnson@gmail.com"
+}, {
+  name: "Michael Chen",
+  email: "michael.chen@gmail.com"
+}];
+
+// Static examinee mapping by date and time slot (always 30 examinees)
 var examineeMapping = {
-  '2025-07-18': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 15
+  "2025-07-18": {
+    "9:00 AM - 12:00 PM": Array.from({
+      length: 30
     }, function (_, i) {
       return "Examinee ".concat(i + 1);
     }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 15
-    }, function (_, i) {
-      return "Examinee ".concat(i + 16);
-    })
-  },
-  '2025-07-19': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 15
+    "1:00 PM - 3:00 PM": Array.from({
+      length: 30
     }, function (_, i) {
       return "Examinee ".concat(i + 31);
-    }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 15
-    }, function (_, i) {
-      return "Examinee ".concat(i + 46);
     })
   },
-  '2025-07-20': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 20
+  "2025-07-19": {
+    "9:00 AM - 12:00 PM": Array.from({
+      length: 30
     }, function (_, i) {
       return "Examinee ".concat(i + 61);
     }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 20
+    "1:00 PM - 3:00 PM": Array.from({
+      length: 30
     }, function (_, i) {
-      return "Examinee ".concat(i + 81);
+      return "Examinee ".concat(i + 91);
     })
   },
-  '2025-07-21': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 20
-    }, function (_, i) {
-      return "Examinee ".concat(i + 101);
-    }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 20
+  "2025-07-20": {
+    "9:00 AM - 12:00 PM": Array.from({
+      length: 30
     }, function (_, i) {
       return "Examinee ".concat(i + 121);
+    }),
+    "1:00 PM - 3:00 PM": Array.from({
+      length: 30
+    }, function (_, i) {
+      return "Examinee ".concat(i + 151);
+    })
+  },
+  "2025-07-21": {
+    "9:00 AM - 12:00 PM": Array.from({
+      length: 30
+    }, function (_, i) {
+      return "Examinee ".concat(i + 181);
+    }),
+    "1:00 PM - 3:00 PM": Array.from({
+      length: 30
+    }, function (_, i) {
+      return "Examinee ".concat(i + 211);
     })
   }
 };
 
-// Fake data with auto-generated examinee lists and dynamic status
+// Fake data with auto-generated examinee lists
 var initialAssignments = [{
-  key: '1',
-  name: 'Alice Brown',
-  email: 'alice@example.com',
-  assignedDate: '2025-07-18',
-  timeSlot: '9:00 AM - 12:00 PM',
-  examineeList: examineeMapping['2025-07-18']['9:00 AM - 12:00 PM'],
-  status: 'Completed',
-  // Past date/time
-  selected: false
+  key: "1",
+  name: "John Smith",
+  email: "john.smith@gmail.com",
+  assignedDate: "2025-07-18",
+  timeSlot: "9:00 AM - 12:00 PM",
+  examineeList: examineeMapping["2025-07-18"]["9:00 AM - 12:00 PM"]
 }, {
-  key: '2',
-  name: 'Bob Wilson',
-  email: 'bob@example.com',
-  assignedDate: '2025-07-19',
-  timeSlot: '1:00 PM - 3:00 PM',
-  examineeList: examineeMapping['2025-07-19']['1:00 PM - 3:00 PM'],
-  status: 'Completed',
-  // Past date/time
-  selected: false
+  key: "2",
+  name: "Emma Johnson",
+  email: "emma.johnson@gmail.com",
+  assignedDate: "2025-07-19",
+  timeSlot: "1:00 PM - 3:00 PM",
+  examineeList: examineeMapping["2025-07-19"]["1:00 PM - 3:00 PM"]
 }, {
-  key: '3',
-  name: 'Carol Davis',
-  email: 'carol@example.com',
-  assignedDate: '2025-07-20',
-  timeSlot: '9:00 AM - 12:00 PM',
-  examineeList: examineeMapping['2025-07-20']['9:00 AM - 12:00 PM'],
-  status: 'Completed',
-  // Past date/time
-  selected: false
+  key: "3",
+  name: "Michael Chen",
+  email: "michael.chen@gmail.com",
+  assignedDate: "2025-07-20",
+  timeSlot: "9:00 AM - 12:00 PM",
+  examineeList: examineeMapping["2025-07-20"]["9:00 AM - 12:00 PM"]
 }, {
-  key: '4',
-  name: 'David Lee',
-  email: 'david@example.com',
-  assignedDate: '2025-07-21',
-  timeSlot: '1:00 PM - 3:00 PM',
-  examineeList: examineeMapping['2025-07-21']['1:00 PM - 3:00 PM'],
-  status: 'Active',
-  // Current or future date/time
-  selected: false
+  key: "4",
+  name: "John Smith",
+  email: "john.smith@gmail.com",
+  assignedDate: "2025-07-21",
+  timeSlot: "1:00 PM - 3:00 PM",
+  examineeList: examineeMapping["2025-07-21"]["1:00 PM - 3:00 PM"]
 }];
 var ProctorAssignment = function ProctorAssignment() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
@@ -280298,72 +275219,44 @@ var ProctorAssignment = function ProctorAssignment() {
     _useState6 = _slicedToArray(_useState5, 2),
     archivedAssignments = _useState6[0],
     setArchivedAssignments = _useState6[1];
-  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState8 = _slicedToArray(_useState7, 2),
     searchText = _useState8[0],
     setSearchText = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState0 = _slicedToArray(_useState9, 2),
     sortOption = _useState0[0],
     setSortOption = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState10 = _slicedToArray(_useState1, 2),
     timeSlotFilter = _useState10[0],
     setTimeSlotFilter = _useState10[1];
   var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState12 = _slicedToArray(_useState11, 2),
-    isArchiveModalVisible = _useState12[0],
-    setIsArchiveModalVisible = _useState12[1];
+    isArchiveViewModalVisible = _useState12[0],
+    setIsArchiveViewModalVisible = _useState12[1];
   var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState14 = _slicedToArray(_useState13, 2),
-    isArchiveViewModalVisible = _useState14[0],
-    setIsArchiveViewModalVisible = _useState14[1];
+    isEditModalVisible = _useState14[0],
+    setIsEditModalVisible = _useState14[1];
   var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState16 = _slicedToArray(_useState15, 2),
-    isEditModalVisible = _useState16[0],
-    setIsEditModalVisible = _useState16[1];
-  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    isViewModalVisible = _useState16[0],
+    setIsViewModalVisible = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState18 = _slicedToArray(_useState17, 2),
-    isViewModalVisible = _useState18[0],
-    setIsViewModalVisible = _useState18[1];
-  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
-    _useState20 = _slicedToArray(_useState19, 2),
-    selectedAssignment = _useState20[0],
-    setSelectedAssignment = _useState20[1];
-  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
+    selectedAssignment = _useState18[0],
+    setSelectedAssignment = _useState18[1];
+  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useForm(),
     _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
     form = _Form$useForm2[0];
-  var _Form$useForm3 = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
+  var _Form$useForm3 = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useForm(),
     _Form$useForm4 = _slicedToArray(_Form$useForm3, 1),
     assignForm = _Form$useForm4[0];
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_11__["default"].useToken(),
     _theme$useToken$token = _theme$useToken.token,
     colorBgContainer = _theme$useToken$token.colorBgContainer,
     borderRadiusLG = _theme$useToken$token.borderRadiusLG;
-
-  // Current date/time for status check (July 21, 2025, 9:05 AM PST)
-  var currentDateTime = moment__WEBPACK_IMPORTED_MODULE_20___default()('2025-07-21 09:05:00');
-
-  // Helper to check if assignment is in the past
-  var isPastAssignment = function isPastAssignment(date, timeSlot) {
-    var endHour = timeSlot.includes('12:00 PM') ? '12:00 PM' : '3:00 PM';
-    var endTime = moment__WEBPACK_IMPORTED_MODULE_20___default()("".concat(date, " ").concat(endHour), 'YYYY-MM-DD h:mm A');
-    return endTime.isBefore(currentDateTime);
-  };
-
-  // Custom date render for DatePicker
-  var dateRender = function dateRender(current) {
-    var _counts$900AM, _counts$100PM;
-    var formattedDate = current.format('YYYY-MM-DD');
-    var counts = examineeMapping[formattedDate] || {};
-    var isFull = ((_counts$900AM = counts['9:00 AM - 12:00 PM']) === null || _counts$900AM === void 0 ? void 0 : _counts$900AM.length) === 20 || ((_counts$100PM = counts['1:00 PM - 3:00 PM']) === null || _counts$100PM === void 0 ? void 0 : _counts$100PM.length) === 20;
-    var isWeekend = current.day() === 0 || current.day() === 6; // Sunday (0) or Saturday (6)
-    var className = isWeekend ? '' : isFull ? 'date-full' : 'date-available';
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("div", {
-      className: "ant-picker-cell-inner ".concat(className),
-      children: current.date()
-    });
-  };
 
   // Handle search
   var handleSearch = function handleSearch(value) {
@@ -280384,64 +275277,26 @@ var ProctorAssignment = function ProctorAssignment() {
   var filteredAssignments = assignments.filter(function (a) {
     return (a.name.toLowerCase().includes(searchText.toLowerCase()) || a.email.toLowerCase().includes(searchText.toLowerCase())) && (timeSlotFilter ? a.timeSlot === timeSlotFilter : true);
   }).sort(function (a, b) {
-    if (sortOption === 'name') {
+    if (sortOption === "name") {
       return a.name.localeCompare(b.name);
     }
     return 0;
   });
-
-  // Handle checkbox
-  var handleCheckboxChange = function handleCheckboxChange(key, checked) {
-    var updatedAssignments = assignments.map(function (a) {
-      return a.key === key ? _objectSpread(_objectSpread({}, a), {}, {
-        selected: checked
-      }) : a;
-    });
-    setAssignments(updatedAssignments);
-  };
-  var handleCheckAll = function handleCheckAll(checked) {
-    var updatedAssignments = assignments.map(function (a) {
-      return _objectSpread(_objectSpread({}, a), {}, {
-        selected: checked
-      });
-    });
-    setAssignments(updatedAssignments);
-  };
 
   // Handle archive
   var handleArchive = function handleArchive(assignment) {
     setAssignments(assignments.filter(function (a) {
       return a.key !== assignment.key;
     }));
-    setArchivedAssignments([].concat(_toConsumableArray(archivedAssignments), [_objectSpread(_objectSpread({}, assignment), {}, {
-      selected: false
-    })]));
-  };
-  var handleArchiveAll = function handleArchiveAll() {
-    var selectedAssignments = assignments.filter(function (a) {
-      return a.selected;
-    });
-    setAssignments(assignments.filter(function (a) {
-      return !a.selected;
-    }));
-    setArchivedAssignments([].concat(_toConsumableArray(archivedAssignments), _toConsumableArray(selectedAssignments.map(function (a) {
-      return _objectSpread(_objectSpread({}, a), {}, {
-        selected: false
-      });
-    }))));
-    setIsArchiveModalVisible(false);
+    setArchivedAssignments([].concat(_toConsumableArray(archivedAssignments), [_objectSpread({}, assignment)]));
   };
 
   // Handle restore
   var handleRestore = function handleRestore(assignment) {
-    var restoredAssignment = _objectSpread(_objectSpread({}, assignment), {}, {
-      status: isPastAssignment(assignment.assignedDate, assignment.timeSlot) ? 'Completed' : assignment.status,
-      selected: false
-    });
     setArchivedAssignments(archivedAssignments.filter(function (a) {
       return a.key !== assignment.key;
     }));
-    setAssignments([].concat(_toConsumableArray(assignments), [restoredAssignment]));
+    setAssignments([].concat(_toConsumableArray(assignments), [_objectSpread({}, assignment)]));
   };
 
   // Handle view
@@ -280456,24 +275311,25 @@ var ProctorAssignment = function ProctorAssignment() {
     form.setFieldsValue({
       name: assignment.name,
       email: assignment.email,
-      assignedDate: moment__WEBPACK_IMPORTED_MODULE_20___default()(assignment.assignedDate),
-      timeSlot: assignment.timeSlot,
-      status: assignment.status
+      assignedDate: moment__WEBPACK_IMPORTED_MODULE_19___default()(assignment.assignedDate),
+      timeSlot: assignment.timeSlot
     });
     setIsEditModalVisible(true);
   };
 
   // Handle edit form submission
   var handleEditSubmit = function handleEditSubmit(values) {
+    var selectedProctor = proctors.find(function (p) {
+      return p.name === values.name;
+    });
     var updatedAssignments = assignments.map(function (a) {
       var _examineeMapping$valu;
       return a.key === selectedAssignment.key ? _objectSpread(_objectSpread({}, a), {}, {
-        name: values.name,
-        email: values.email,
-        assignedDate: values.assignedDate.format('YYYY-MM-DD'),
+        name: selectedProctor.name,
+        email: selectedProctor.email,
+        assignedDate: values.assignedDate.format("YYYY-MM-DD"),
         timeSlot: values.timeSlot,
-        examineeList: ((_examineeMapping$valu = examineeMapping[values.assignedDate.format('YYYY-MM-DD')]) === null || _examineeMapping$valu === void 0 ? void 0 : _examineeMapping$valu[values.timeSlot]) || [],
-        status: isPastAssignment(values.assignedDate.format('YYYY-MM-DD'), values.timeSlot) ? 'Completed' : values.status
+        examineeList: ((_examineeMapping$valu = examineeMapping[values.assignedDate.format("YYYY-MM-DD")]) === null || _examineeMapping$valu === void 0 ? void 0 : _examineeMapping$valu[values.timeSlot]) || []
       }) : a;
     });
     setAssignments(updatedAssignments);
@@ -280491,68 +275347,48 @@ var ProctorAssignment = function ProctorAssignment() {
   // Handle assign form submission
   var handleAssignSubmit = function handleAssignSubmit(values) {
     var _examineeMapping$valu2;
+    var selectedProctor = proctors.find(function (p) {
+      return p.name === values.name;
+    });
     var newAssignment = {
       key: (assignments.length + 1).toString(),
-      name: values.name,
-      email: values.email,
-      assignedDate: values.assignedDate.format('YYYY-MM-DD'),
+      name: selectedProctor.name,
+      email: selectedProctor.email,
+      assignedDate: values.assignedDate.format("YYYY-MM-DD"),
       timeSlot: values.timeSlot,
-      examineeList: ((_examineeMapping$valu2 = examineeMapping[values.assignedDate.format('YYYY-MM-DD')]) === null || _examineeMapping$valu2 === void 0 ? void 0 : _examineeMapping$valu2[values.timeSlot]) || [],
-      status: isPastAssignment(values.assignedDate.format('YYYY-MM-DD'), values.timeSlot) ? 'Completed' : values.status,
-      selected: false
+      examineeList: ((_examineeMapping$valu2 = examineeMapping[values.assignedDate.format("YYYY-MM-DD")]) === null || _examineeMapping$valu2 === void 0 ? void 0 : _examineeMapping$valu2[values.timeSlot]) || []
     };
     setAssignments([].concat(_toConsumableArray(assignments), [newAssignment]));
     setIsEditModalVisible(false);
     assignForm.resetFields();
   };
 
-  // Check if any assignments are selected
-  var hasSelected = assignments.some(function (a) {
-    return a.selected;
-  });
-
   // Table columns
   var columns = [{
-    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-      onChange: function onChange(e) {
-        return handleCheckAll(e.target.checked);
-      }
-    }),
-    key: 'select',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-        checked: record.selected,
-        onChange: function onChange(e) {
-          return handleCheckboxChange(record.key, e.target.checked);
-        }
-      });
-    },
-    width: 50
-  }, {
-    title: 'Actions',
-    key: 'actions',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faEye
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faEye
           }),
           onClick: function onClick() {
             return handleView(record);
           }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faEdit
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faEdit
           }),
           onClick: function onClick() {
             return handleEdit(record);
           }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faTrash
           }),
           onClick: function onClick() {
             return handleArchive(record);
@@ -280562,43 +275398,32 @@ var ProctorAssignment = function ProctorAssignment() {
     },
     width: 120
   }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
+    title: "Gmail",
+    dataIndex: "email",
+    key: "email"
   }, {
-    title: 'Assigned Date',
-    dataIndex: 'assignedDate',
-    key: 'assignedDate'
+    title: "Assigned Date",
+    dataIndex: "assignedDate",
+    key: "assignedDate"
   }, {
-    title: 'Time Slot',
-    dataIndex: 'timeSlot',
-    key: 'timeSlot'
-  }, {
-    title: 'Number of Examinees',
-    dataIndex: 'examineeList',
-    key: 'examineeList',
-    render: function render(list) {
-      return list.length;
-    }
-  }, {
-    title: 'Status',
-    dataIndex: 'status',
-    key: 'status'
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
   }];
 
   // Archive table columns
   var archiveColumns = [{
-    title: 'Actions',
-    key: 'actions',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
         type: "link",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faUndo
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faUndo
         }),
         onClick: function onClick() {
           return handleRestore(record);
@@ -280607,98 +275432,92 @@ var ProctorAssignment = function ProctorAssignment() {
     },
     width: 100
   }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
+    title: "Gmail",
+    dataIndex: "email",
+    key: "email"
   }, {
-    title: 'Assigned Date',
-    dataIndex: 'assignedDate',
-    key: 'assignedDate'
+    title: "Assigned Date",
+    dataIndex: "assignedDate",
+    key: "assignedDate"
   }, {
-    title: 'Time Slot',
-    dataIndex: 'timeSlot',
-    key: 'timeSlot'
-  }, {
-    title: 'Number of Examinees',
-    dataIndex: 'examineeList',
-    key: 'examineeList',
-    render: function render(list) {
-      return list.length;
-    }
-  }, {
-    title: 'Status',
-    dataIndex: 'status',
-    key: 'status'
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
   }];
 
   // Component for examinee count display in modal
   var ExamineeCountDisplay = function ExamineeCountDisplay(_ref) {
     var formInstance = _ref.formInstance;
-    var assignedDate = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch('assignedDate', formInstance);
-    var timeSlot = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch('timeSlot', formInstance);
+    var assignedDate = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useWatch("assignedDate", formInstance);
+    var timeSlot = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useWatch("timeSlot", formInstance);
     if (assignedDate && timeSlot) {
       var _examineeMapping$form;
-      var formattedDate = assignedDate.format('YYYY-MM-DD');
+      var formattedDate = assignedDate.format("YYYY-MM-DD");
       var count = ((_examineeMapping$form = examineeMapping[formattedDate]) === null || _examineeMapping$form === void 0 || (_examineeMapping$form = _examineeMapping$form[timeSlot]) === null || _examineeMapping$form === void 0 ? void 0 : _examineeMapping$form.length) || 0;
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-        className: count === 20 ? 'examinee-count-full' : 'examinee-count-available',
-        children: ["Number of Examinees: ", count, " ", count === 20 ? '(Full)' : '(Available)']
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)("div", {
+        className: "examinee-count",
+        children: ["Number of Examinees: ", count]
       });
     }
     return null;
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
     style: {
-      minHeight: '100vh'
+      minHeight: "100vh"
     },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Sider, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Sider, {
       trigger: null,
       collapsible: true,
       collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_19__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Header, {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_18__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(Header, {
         style: {
           padding: 0,
           background: colorBgContainer
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_14__["default"], {}),
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_14__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_13__["default"], {}),
           onClick: function onClick() {
             return setCollapsed(!collapsed);
           },
           style: {
-            fontSize: '16px',
+            fontSize: "16px",
             width: 64,
             height: 64
           }
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Content, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Text, {
+          style: {
+            marginRight: 24
+          },
+          children: moment__WEBPACK_IMPORTED_MODULE_19___default()().format("MMMM D, YYYY")
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(Content, {
         style: {
-          margin: '24px 16px',
+          margin: "24px 16px",
           padding: 24,
           minHeight: 280,
           background: colorBgContainer,
           borderRadius: borderRadiusLG
         },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("h3", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)("h3", {
           children: "Proctor Assignment"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
           variant: "outlined",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
             style: {
               marginBottom: 16,
-              width: '100%',
-              justifyContent: 'space-between'
+              width: "100%",
+              justifyContent: "space-between"
             },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
                 placeholder: "Search by name or email",
                 value: searchText,
                 onChange: function onChange(e) {
@@ -280707,48 +275526,39 @@ var ProctorAssignment = function ProctorAssignment() {
                 style: {
                   width: 200
                 }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
                 placeholder: "Sort by",
                 style: {
                   width: 200
                 },
                 onChange: handleSort,
                 allowClear: true,
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
                   value: "name",
                   children: "A-Z (Name)"
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
                 placeholder: "Filter by Time Slot",
                 style: {
                   width: 200
                 },
                 onChange: handleTimeSlotFilter,
                 allowClear: true,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
                   value: "9:00 AM - 12:00 PM",
                   children: "9:00 AM - 12:00 PM"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
                   value: "1:00 PM - 3:00 PM",
                   children: "1:00 PM - 3:00 PM"
                 })]
-              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                type: "link",
-                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
-                }),
-                onClick: function onClick() {
-                  return setIsArchiveModalVisible(true);
-                },
-                className: "archive-all-button"
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: handleAssignProctor,
                 className: "assign-button",
                 children: "Assign Proctor"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: function onClick() {
                   return setIsArchiveViewModalVisible(true);
@@ -280757,39 +275567,28 @@ var ProctorAssignment = function ProctorAssignment() {
                 children: "Archive View"
               })]
             })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
             columns: columns,
             dataSource: filteredAssignments,
             pagination: {
               pageSize: 10
             },
             size: "small"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: "Confirm Archive",
-            open: isArchiveModalVisible,
-            onOk: handleArchiveAll,
-            onCancel: function onCancel() {
-              return setIsArchiveModalVisible(false);
-            },
-            okText: "Yes",
-            cancelText: "No",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("p", {
-              children: "Are you sure you want to archive all selected assignments?"
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
             title: "Archived Proctor Assignments",
             open: isArchiveViewModalVisible,
             onCancel: function onCancel() {
               return setIsArchiveViewModalVisible(false);
             },
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               onClick: function onClick() {
                 return setIsArchiveViewModalVisible(false);
               },
+              className: "modal-cancel-button",
               children: "Close"
             }, "close")],
             width: 800,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
               columns: archiveColumns,
               dataSource: archivedAssignments,
               pagination: {
@@ -280797,37 +275596,38 @@ var ProctorAssignment = function ProctorAssignment() {
               },
               size: "small"
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
             title: "View Examinee List",
             open: isViewModalVisible,
             onCancel: function onCancel() {
               return setIsViewModalVisible(false);
             },
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               onClick: function onClick() {
                 return setIsViewModalVisible(false);
               },
+              className: "modal-cancel-button",
               children: "Close"
             }, "close")],
             width: 600,
-            children: selectedAssignment && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
+            children: selectedAssignment && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)("div", {
               className: "view-modal",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Title, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(Title, {
                 level: 5,
                 className: "box-header",
-                children: ["Examinees for ", selectedAssignment.assignedDate, ", ", selectedAssignment.timeSlot]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("ul", {
+                children: ["Examinees for", " ", selectedAssignment.assignedDate, ",", " ", selectedAssignment.timeSlot]
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)("ul", {
                 children: selectedAssignment.examineeList.length > 0 ? selectedAssignment.examineeList.map(function (examinee, index) {
-                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("li", {
+                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)("li", {
                     children: examinee
                   }, index);
-                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
+                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Text, {
                   children: "No examinees assigned."
                 })
               })]
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: selectedAssignment ? 'Edit Proctor Assignment' : 'Assign New Proctor',
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+            title: selectedAssignment ? "Edit Proctor Assignment" : "Assign New Proctor",
             open: isEditModalVisible,
             onOk: function onOk() {
               return selectedAssignment ? form.submit() : assignForm.submit();
@@ -280837,78 +275637,91 @@ var ProctorAssignment = function ProctorAssignment() {
               form.resetFields();
               assignForm.resetFields();
             },
-            okText: "Save",
+            okText: "Assign",
             cancelText: "Cancel",
+            okButtonProps: {
+              className: "modal-assign-button"
+            },
+            cancelButtonProps: {
+              className: "modal-cancel-button"
+            },
             width: 600,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
               form: selectedAssignment ? form : assignForm,
               layout: "vertical",
               onFinish: selectedAssignment ? handleEditSubmit : handleAssignSubmit,
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
                 name: "name",
-                label: "Name",
+                label: "Proctor Name",
                 rules: [{
                   required: true,
-                  message: 'Please enter Name'
+                  message: "Please select a proctor"
                 }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {})
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+                  onChange: function onChange(value) {
+                    var proctor = proctors.find(function (p) {
+                      return p.name === value;
+                    });
+                    if (selectedAssignment) {
+                      form.setFieldsValue({
+                        name: proctor.name,
+                        email: proctor.email
+                      });
+                    } else {
+                      assignForm.setFieldsValue({
+                        name: proctor.name,
+                        email: proctor.email
+                      });
+                    }
+                  },
+                  children: proctors.map(function (proctor) {
+                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
+                      value: proctor.name,
+                      children: proctor.name
+                    }, proctor.name);
+                  })
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
                 name: "email",
-                label: "Email",
+                label: "Gmail",
                 rules: [{
                   required: true,
-                  message: 'Please enter Email'
-                }, {
-                  type: 'email',
-                  message: 'Invalid email'
+                  message: "Please select a proctor to display email"
                 }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {})
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                  disabled: true,
+                  className: "disabled-input",
+                  placeholder: "Select a proctor to display email"
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
                 name: "assignedDate",
                 label: "Assigned Date",
                 rules: [{
                   required: true,
-                  message: 'Please select Assigned Date'
+                  message: "Please select Assigned Date"
                 }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
                   style: {
-                    width: '100%'
-                  },
-                  dateRender: dateRender
+                    width: "100%"
+                  }
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
                 name: "timeSlot",
                 label: "Time Slot",
                 rules: [{
                   required: true,
-                  message: 'Please select Time Slot'
+                  message: "Please select Time Slot"
                 }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
                     value: "9:00 AM - 12:00 PM",
                     children: "9:00 AM - 12:00 PM"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(Option, {
                     value: "1:00 PM - 3:00 PM",
                     children: "1:00 PM - 3:00 PM"
                   })]
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-                name: "status",
-                label: "Status",
-                rules: [{
-                  required: true,
-                  message: 'Please select Status'
-                }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                    value: "Active",
-                    children: "Active"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                    value: "Unavailable",
-                    children: "Unavailable"
-                  })]
-                })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(ExamineeCountDisplay, {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_21__.jsx)(ExamineeCountDisplay, {
                 formInstance: selectedAssignment ? form : assignForm
               })]
             })
@@ -281249,51 +276062,59 @@ var QuestionManagement = function QuestionManagement() {
     setIsArchiveViewModalVisible = _useState12[1];
   var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState14 = _slicedToArray(_useState13, 2),
-    isViewModalVisible = _useState14[0],
-    setIsViewModalVisible = _useState14[1];
-  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    isUploadModalVisible = _useState14[0],
+    setIsUploadModalVisible = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState16 = _slicedToArray(_useState15, 2),
-    viewingQuestion = _useState16[0],
-    setViewingQuestion = _useState16[1];
+    isCategoryModalVisible = _useState16[0],
+    setIsCategoryModalVisible = _useState16[1];
   var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState18 = _slicedToArray(_useState17, 2),
-    editingQuestion = _useState18[0],
-    setEditingQuestion = _useState18[1];
-  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    selectedSubject = _useState18[0],
+    setSelectedSubject = _useState18[1];
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState20 = _slicedToArray(_useState19, 2),
-    fileList = _useState20[0],
-    setFileList = _useState20[1];
-  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    editingQuestion = _useState20[0],
+    setEditingQuestion = _useState20[1];
+  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState22 = _slicedToArray(_useState21, 2),
-    uploading = _useState22[0],
-    setUploading = _useState22[1];
+    fileList = _useState22[0],
+    setFileList = _useState22[1];
+  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState24 = _slicedToArray(_useState23, 2),
+    uploading = _useState24[0],
+    setUploading = _useState24[1];
   var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useForm(),
     _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
     form = _Form$useForm2[0];
-  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Multiple Choice"),
-    _useState24 = _slicedToArray(_useState23, 2),
-    questionType = _useState24[0],
-    setQuestionType = _useState24[1];
-  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([""]),
+  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Multiple Choice"),
     _useState26 = _slicedToArray(_useState25, 2),
-    choices = _useState26[0],
-    setChoices = _useState26[1];
-  var _useState27 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    questionType = _useState26[0],
+    setQuestionType = _useState26[1];
+  var _useState27 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([""]),
     _useState28 = _slicedToArray(_useState27, 2),
-    searchText = _useState28[0],
-    setSearchText = _useState28[1];
-  var _useState29 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
+    choices = _useState28[0],
+    setChoices = _useState28[1];
+  var _useState29 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState30 = _slicedToArray(_useState29, 2),
-    subjectFilter = _useState30[0],
-    setSubjectFilter = _useState30[1];
+    searchText = _useState30[0],
+    setSearchText = _useState30[1];
   var _useState31 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
     _useState32 = _slicedToArray(_useState31, 2),
-    typeFilter = _useState32[0],
-    setTypeFilter = _useState32[1];
-  var _useState33 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    subjectFilter = _useState32[0],
+    setSubjectFilter = _useState32[1];
+  var _useState33 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
     _useState34 = _slicedToArray(_useState33, 2),
-    imageFile = _useState34[0],
-    setImageFile = _useState34[1];
+    typeFilter = _useState34[0],
+    setTypeFilter = _useState34[1];
+  var _useState35 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState36 = _slicedToArray(_useState35, 2),
+    imageFile = _useState36[0],
+    setImageFile = _useState36[1];
+  var _useState37 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState38 = _slicedToArray(_useState37, 2),
+    isAddingToCategory = _useState38[0],
+    setIsAddingToCategory = _useState38[1];
   var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
     _theme$useToken$token = _theme$useToken.token,
     colorBgContainer = _theme$useToken$token.colorBgContainer,
@@ -281306,9 +276127,20 @@ var QuestionManagement = function QuestionManagement() {
 
   // Handle modal visibility
   var showAddModal = function showAddModal() {
+    setIsAddingToCategory(false);
     setIsAddModalVisible(true);
     setChoices([""]);
     form.resetFields();
+    setImageFile(null);
+  };
+  var showAddModalForCategory = function showAddModalForCategory(subject) {
+    setIsAddingToCategory(true);
+    setIsAddModalVisible(true);
+    setChoices([""]);
+    form.resetFields();
+    form.setFieldsValue({
+      subject: subject
+    });
     setImageFile(null);
   };
   var showEditModal = function showEditModal(question) {
@@ -281327,15 +276159,20 @@ var QuestionManagement = function QuestionManagement() {
   var showArchiveViewModal = function showArchiveViewModal() {
     setIsArchiveViewModalVisible(true);
   };
-  var showViewModal = function showViewModal(question) {
-    setViewingQuestion(question);
-    setIsViewModalVisible(true);
+  var showUploadModal = function showUploadModal() {
+    setIsUploadModalVisible(true);
+    setFileList([]);
+  };
+  var showCategoryModal = function showCategoryModal(subject) {
+    setSelectedSubject(subject);
+    setIsCategoryModalVisible(true);
   };
   var handleAddCancel = function handleAddCancel() {
     setIsAddModalVisible(false);
     form.resetFields();
     setChoices([""]);
     setImageFile(null);
+    setIsAddingToCategory(false);
   };
   var handleEditCancel = function handleEditCancel() {
     setIsEditModalVisible(false);
@@ -281350,9 +276187,14 @@ var QuestionManagement = function QuestionManagement() {
   var handleArchiveViewCancel = function handleArchiveViewCancel() {
     setIsArchiveViewModalVisible(false);
   };
-  var handleViewCancel = function handleViewCancel() {
-    setIsViewModalVisible(false);
-    setViewingQuestion(null);
+  var handleUploadCancel = function handleUploadCancel() {
+    setIsUploadModalVisible(false);
+    setFileList([]);
+    setUploading(false);
+  };
+  var handleCategoryCancel = function handleCategoryCancel() {
+    setIsCategoryModalVisible(false);
+    setSelectedSubject(null);
   };
 
   // Handle form submission
@@ -281370,6 +276212,7 @@ var QuestionManagement = function QuestionManagement() {
     form.resetFields();
     setChoices([""]);
     setImageFile(null);
+    setIsAddingToCategory(false);
   };
   var handleEditConfirm = function handleEditConfirm(values) {
     var updatedQuestions = questions.map(function (q) {
@@ -281467,6 +276310,16 @@ var QuestionManagement = function QuestionManagement() {
     setImageFile(file);
   };
 
+  // Handle download template
+  var handleDownloadTemplate = function handleDownloadTemplate() {
+    var link = document.createElement("a");
+    link.href = "/question_template.docx";
+    link.download = "question_template.docx";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   // Handle upload
   var handleUpload = /*#__PURE__*/function () {
     var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2(_ref3) {
@@ -281516,6 +276369,7 @@ var QuestionManagement = function QuestionManagement() {
             antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Successfully uploaded ".concat(parsedQuestions.length, " question(s) from ").concat(file.name, "!"), 3);
             setFileList([]);
             setUploading(false);
+            setIsUploadModalVisible(false);
             _context2.n = 7;
             break;
           case 6:
@@ -281570,10 +276424,10 @@ var QuestionManagement = function QuestionManagement() {
         children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
           icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faEye
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faList
           }),
           onClick: function onClick() {
-            return showViewModal(record);
+            return showCategoryModal(record.subject);
           }
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
@@ -281599,6 +276453,51 @@ var QuestionManagement = function QuestionManagement() {
     title: "Subject",
     dataIndex: "subject",
     key: "subject"
+  }, {
+    title: "Type",
+    dataIndex: "type",
+    key: "type"
+  }, {
+    title: "Question Text",
+    dataIndex: "questionText",
+    key: "questionText"
+  }, {
+    title: "Correct Answer",
+    dataIndex: "correctAnswer",
+    key: "correctAnswer"
+  }, {
+    title: "Image",
+    dataIndex: "image",
+    key: "image",
+    render: function render(image) {
+      return image ? "Yes" : "No";
+    }
+  }];
+  var categoryColumns = [{
+    title: "Actions",
+    key: "actions",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faTrash
+          }),
+          onClick: function onClick() {
+            return handleArchive(record);
+          }
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faEdit
+          }),
+          onClick: function onClick() {
+            return showEditModal(record);
+          }
+        })]
+      });
+    },
+    width: 100
   }, {
     title: "Type",
     dataIndex: "type",
@@ -281674,6 +276573,7 @@ var QuestionManagement = function QuestionManagement() {
         }],
         children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
           placeholder: "Select subject",
+          disabled: isAddingToCategory,
           children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
             value: "Math",
             children: "Math"
@@ -281986,21 +276886,12 @@ var QuestionManagement = function QuestionManagement() {
                 className: "archive-all-button"
               })]
             }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_14__["default"], {
-                accept: ".docx,.pdf",
-                beforeUpload: function beforeUpload() {
-                  return false;
-                },
-                fileList: fileList,
-                onChange: handleUpload,
-                disabled: uploading,
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                  type: "primary",
-                  icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
-                  className: "upload-button",
-                  loading: uploading,
-                  children: uploading ? "Uploading..." : "Upload"
-                })
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
+                onClick: showUploadModal,
+                className: "upload-button",
+                children: "Upload"
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: showAddModal,
@@ -282062,91 +276953,93 @@ var QuestionManagement = function QuestionManagement() {
               size: "small"
             })
           }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: "View Question",
-            open: isViewModalVisible,
-            onCancel: handleViewCancel,
-            footer: null,
-            closeIcon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              type: "text",
-              children: "X"
-            }),
-            width: 600,
-            children: viewingQuestion && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
-              style: {
-                padding: "16px 0"
-              },
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Title, {
+            title: "Upload Questions",
+            open: isUploadModalVisible,
+            onCancel: handleUploadCancel,
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              onClick: handleUploadCancel,
+              children: "Close"
+            }, "close")],
+            width: 800,
+            className: "upload-modal",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+              className: "upload-instructions",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Title, {
                 level: 5,
-                style: {
-                  marginBottom: 16
-                },
-                children: ["Subject: ", viewingQuestion.subject]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
-                strong: true,
-                style: {
-                  display: "block",
-                  marginBottom: 8
-                },
-                children: ["Type: ", viewingQuestion.type]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
-                strong: true,
-                style: {
-                  display: "block",
-                  marginBottom: 8
-                },
-                children: ["Question: ", viewingQuestion.questionText]
-              }), viewingQuestion.choices && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
-                style: {
-                  marginBottom: 16
-                },
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
-                  strong: true,
-                  style: {
-                    display: "block",
-                    marginBottom: 8
-                  },
-                  children: "Choices:"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("ul", {
-                  style: {
-                    listStyleType: "none",
-                    padding: 0,
-                    border: "1px solid #e8e8e8",
-                    borderRadius: 4,
-                    background: "#fafafa"
-                  },
-                  children: viewingQuestion.choices.map(function (choice, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("li", {
-                      style: {
-                        padding: "8px 16px",
-                        borderBottom: index < viewingQuestion.choices.length - 1 ? "1px solid #e8e8e8" : "none",
-                        background: choice === viewingQuestion.correctAnswer ? "#e6f7e6" : "transparent",
-                        color: choice === viewingQuestion.correctAnswer ? "#389e0d" : "inherit",
-                        fontWeight: choice === viewingQuestion.correctAnswer ? "bold" : "normal"
-                      },
-                      children: [String.fromCharCode(65 + index), ". ", choice, choice === viewingQuestion.correctAnswer && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("span", {
-                        style: {
-                          marginLeft: 8
-                        },
-                        children: "(Correct)"
-                      })]
-                    }, index);
-                  })
+                children: "Instructions"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                children: "Upload a file containing questions in the specified format. Supported formats:"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("ul", {
+                className: "supported-formats",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("li", {
+                  children: ".docx (Microsoft Word)"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("li", {
+                  children: ".pdf (Portable Document Format)"
                 })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
-                strong: true,
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                children: "Please ensure the file follows the provided template structure. Download the template below:"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                onClick: handleDownloadTemplate,
                 style: {
-                  display: "block",
-                  marginBottom: 8
+                  marginTop: 8,
+                  marginBottom: 16
                 },
-                children: ["Correct Answer:", " ", viewingQuestion.correctAnswer]
-              }), viewingQuestion.image && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
-                strong: true,
+                className: "download-template-button",
+                children: "DOWNLOAD QUESTION TEMPLATE"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_14__["default"].Dragger, {
+                accept: ".docx,.pdf",
+                beforeUpload: function beforeUpload() {
+                  return false;
+                },
+                fileList: fileList,
+                onChange: handleUpload,
+                disabled: uploading,
+                className: "upload-dragger",
                 style: {
-                  display: "block"
+                  width: "100%",
+                  maxWidth: "700px",
+                  margin: "0 auto"
                 },
-                children: ["Image: ", viewingQuestion.image.name]
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("p", {
+                  className: "ant-upload-drag-icon",
+                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {})
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("p", {
+                  className: "ant-upload-text",
+                  children: "Click or drag file to this area to upload"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("p", {
+                  className: "ant-upload-hint",
+                  children: "Support for .docx and .pdf files only."
+                })]
               })]
             })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+            title: "Questions for ".concat(selectedSubject),
+            open: isCategoryModalVisible,
+            onCancel: handleCategoryCancel,
+            footer: null,
+            width: 800,
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              style: {
+                marginBottom: 16
+              },
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                onClick: function onClick() {
+                  return showAddModalForCategory(selectedSubject);
+                },
+                children: ["Add Question to ", selectedSubject]
+              })
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+              columns: categoryColumns,
+              dataSource: questions.filter(function (q) {
+                return q.subject === selectedSubject;
+              }),
+              pagination: {
+                pageSize: 10
+              },
+              size: "small"
+            })]
           })]
         })]
       })]
@@ -282171,29 +277064,40 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/date-picker/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/EyeOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
-/* harmony import */ var react_chartjs_2__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! react-chartjs-2 */ "./node_modules/react-chartjs-2/dist/index.js");
-/* harmony import */ var chart_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! chart.js */ "./node_modules/chart.js/dist/chart.js");
-/* harmony import */ var file_saver__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! file-saver */ "./node_modules/file-saver/dist/FileSaver.min.js");
-/* harmony import */ var file_saver__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(file_saver__WEBPACK_IMPORTED_MODULE_15__);
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_16__);
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var _sass_Admin_reportAnalytics_scss__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../../../sass/Admin/reportAnalytics.scss */ "./resources/sass/Admin/reportAnalytics.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/col/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/date-picker/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/progress/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/row/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var chart_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! chart.js */ "./node_modules/chart.js/dist/chart.js");
+/* harmony import */ var react_chartjs_2__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! react-chartjs-2 */ "./node_modules/react-chartjs-2/dist/index.js");
+/* harmony import */ var file_saver__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! file-saver */ "./node_modules/file-saver/dist/FileSaver.min.js");
+/* harmony import */ var file_saver__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(file_saver__WEBPACK_IMPORTED_MODULE_20__);
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_21___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_21__);
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var _sass_Admin_reportAnalytics_scss__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../../../sass/Admin/reportAnalytics.scss */ "./resources/sass/Admin/reportAnalytics.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
 function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -282211,408 +277115,770 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
-chart_js__WEBPACK_IMPORTED_MODULE_14__.Chart.register(chart_js__WEBPACK_IMPORTED_MODULE_14__.ArcElement, chart_js__WEBPACK_IMPORTED_MODULE_14__.BarElement, chart_js__WEBPACK_IMPORTED_MODULE_14__.LineElement, chart_js__WEBPACK_IMPORTED_MODULE_14__.PointElement, chart_js__WEBPACK_IMPORTED_MODULE_14__.CategoryScale, chart_js__WEBPACK_IMPORTED_MODULE_14__.LinearScale, chart_js__WEBPACK_IMPORTED_MODULE_14__.Title, chart_js__WEBPACK_IMPORTED_MODULE_14__.Tooltip, chart_js__WEBPACK_IMPORTED_MODULE_14__.Legend);
-var Header = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Header,
-  Sider = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Sider,
-  Content = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Content;
-var Text = antd__WEBPACK_IMPORTED_MODULE_8__["default"].Text;
-var RangePicker = antd__WEBPACK_IMPORTED_MODULE_3__["default"].RangePicker;
+
+chart_js__WEBPACK_IMPORTED_MODULE_18__.Chart.register(chart_js__WEBPACK_IMPORTED_MODULE_18__.BarElement, chart_js__WEBPACK_IMPORTED_MODULE_18__.LineElement, chart_js__WEBPACK_IMPORTED_MODULE_18__.PointElement, chart_js__WEBPACK_IMPORTED_MODULE_18__.CategoryScale, chart_js__WEBPACK_IMPORTED_MODULE_18__.LinearScale, chart_js__WEBPACK_IMPORTED_MODULE_18__.Title, chart_js__WEBPACK_IMPORTED_MODULE_18__.Tooltip, chart_js__WEBPACK_IMPORTED_MODULE_18__.Legend);
+var Header = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Header,
+  Sider = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Sider,
+  Content = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Content;
+var Text = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Text,
+  TypographyTitle = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Title; // Renamed to avoid conflict
+var RangePicker = antd__WEBPACK_IMPORTED_MODULE_4__["default"].RangePicker;
+var Search = antd__WEBPACK_IMPORTED_MODULE_5__["default"].Search;
 var ReportAnalytics = function ReportAnalytics() {
-  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_12__.useNavigate)();
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState2 = _slicedToArray(_useState, 2),
     collapsed = _useState2[0],
     setCollapsed = _useState2[1];
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_7__["default"].useToken(),
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState4 = _slicedToArray(_useState3, 2),
+    searchText = _useState4[0],
+    setSearchText = _useState4[1];
+  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState6 = _slicedToArray(_useState5, 2),
+    startDate = _useState6[0],
+    setStartDate = _useState6[1];
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState8 = _slicedToArray(_useState7, 2),
+    endDate = _useState8[0],
+    setEndDate = _useState8[1];
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState0 = _slicedToArray(_useState9, 2),
+    isViewModalVisible = _useState0[0],
+    setIsViewModalVisible = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState10 = _slicedToArray(_useState1, 2),
+    selectedResult = _useState10[0],
+    setSelectedResult = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState12 = _slicedToArray(_useState11, 2),
+    chartData = _useState12[0],
+    setChartData = _useState12[1]; // State for chart data
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
     _theme$useToken$token = _theme$useToken.token,
     colorBgContainer = _theme$useToken$token.colorBgContainer,
     borderRadiusLG = _theme$useToken$token.borderRadiusLG;
-  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
-    console.log('ReportAnalytics component mounted');
-    console.log('Chart data:', {
-      pieData: pieData,
-      barData: barData,
-      lineData: lineData
-    });
-    console.log('Table data:', {
-      topExamineeData: topExamineeData,
-      examineeData: examineeData
-    });
-  }, []);
 
-  // Mock data
-  var pieData = {
-    labels: ['Accountancy', 'Arts and Sciences', 'Business Administration', 'Criminal Justice Education', 'Computer Studies', 'Engineering and Technology', 'Nursing', 'Teacher Education'],
-    datasets: [{
-      data: [20, 15, 15, 10, 10, 15, 15, 15],
-      backgroundColor: ['#1890ff', '#13c2c2', '#fadb14', '#f5222d', '#722ed1', '#eb2f96', '#52c41a', '#fa8c16'],
-      hoverBackgroundColor: ['#40a9ff', '#36cfc9', '#ffec3d', '#ff4d4f', '#9254de', '#f759ab', '#73d13d', '#ffa940']
-    }]
-  };
-  var barData = {
-    labels: ['English', 'Science', 'Math'],
-    datasets: [{
-      label: 'Average Score',
-      data: [80, 75, 70],
-      backgroundColor: '#1890ff'
-    }]
-  };
-  var lineData = {
-    labels: ['English', 'Science', 'Math'],
-    datasets: [{
-      label: 'Average Time Taken (min)',
-      data: [40, 50, 55],
-      borderColor: '#1890ff',
-      fill: false,
-      tension: 0.1
+  // Mock data with additional fields for modal
+  var courses = ["Accountancy", "Arts and Sciences", "Business Administration", "Criminal Justice Education", "Computer Studies", "Engineering and Technology", "Nursing"];
+  var courseColors = ["#1890ff", "#13c2c2", "#fadb14", "#f5222d", "#722ed1", "#eb2f96", "#52c41a"];
+  var initialExamineeData = [{
+    key: "1",
+    name: "John Doe",
+    email: "john.doe@example.com",
+    examDate: "2025-07-15",
+    examTime: "9:00 AM - 12:00 PM",
+    mostRecommendedCourse: "Accountancy",
+    standardScores: [{
+      subject: "Math",
+      ss: 90,
+      pr: 92,
+      sn: 8,
+      remarks: "Excellent"
     }, {
-      label: 'Recommended Time (min)',
-      data: [45, 45, 50],
-      borderColor: '#13c2c2',
-      fill: false,
-      tension: 0.1
+      subject: "Science",
+      ss: 85,
+      pr: 88,
+      sn: 7,
+      remarks: "Good"
+    }, {
+      subject: "English",
+      ss: 80,
+      pr: 85,
+      sn: 7,
+      remarks: "Good"
+    }],
+    recommendations: [{
+      course: "Accountancy",
+      compatibility: 95
+    }, {
+      course: "Business Administration",
+      compatibility: 90
+    }, {
+      course: "Computer Studies",
+      compatibility: 85
+    }],
+    chosenCourses: [{
+      course: "Accountancy",
+      compatibility: 92
+    }, {
+      course: "Business Administration",
+      compatibility: 88
+    }, {
+      course: "Computer Studies",
+      compatibility: 85
     }]
+  }, {
+    key: "2",
+    name: "Jane Smith",
+    email: "jane.smith@example.com",
+    examDate: "2025-07-16",
+    examTime: "1:00 PM - 4:00 PM",
+    mostRecommendedCourse: "Nursing",
+    standardScores: [{
+      subject: "Math",
+      ss: 95,
+      pr: 96,
+      sn: 9,
+      remarks: "Outstanding"
+    }, {
+      subject: "Science",
+      ss: 90,
+      pr: 92,
+      sn: 8,
+      remarks: "Excellent"
+    }, {
+      subject: "English",
+      ss: 88,
+      pr: 90,
+      sn: 8,
+      remarks: "Excellent"
+    }],
+    recommendations: [{
+      course: "Nursing",
+      compatibility: 97
+    }, {
+      course: "Arts and Sciences",
+      compatibility: 92
+    }, {
+      course: "Teacher Education",
+      compatibility: 88
+    }],
+    chosenCourses: [{
+      course: "Nursing",
+      compatibility: 95
+    }, {
+      course: "Arts and Sciences",
+      compatibility: 90
+    }, {
+      course: "Teacher Education",
+      compatibility: 87
+    }]
+  }, {
+    key: "3",
+    name: "Alice Johnson",
+    email: "alice.johnson@example.com",
+    examDate: "2025-07-17",
+    examTime: "9:00 AM - 12:00 PM",
+    mostRecommendedCourse: "Arts and Sciences",
+    standardScores: [{
+      subject: "Math",
+      ss: 80,
+      pr: 85,
+      sn: 7,
+      remarks: "Good"
+    }, {
+      subject: "Science",
+      ss: 82,
+      pr: 87,
+      sn: 7,
+      remarks: "Good"
+    }, {
+      subject: "English",
+      ss: 75,
+      pr: 80,
+      sn: 6,
+      remarks: "Satisfactory"
+    }],
+    recommendations: [{
+      course: "Arts and Sciences",
+      compatibility: 90
+    }, {
+      course: "Business Administration",
+      compatibility: 85
+    }, {
+      course: "Criminal Justice Education",
+      compatibility: 80
+    }],
+    chosenCourses: [{
+      course: "Arts and Sciences",
+      compatibility: 88
+    }, {
+      course: "Business Administration",
+      compatibility: 85
+    }, {
+      course: "Criminal Justice Education",
+      compatibility: 82
+    }]
+  }];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialExamineeData),
+    _useState14 = _slicedToArray(_useState13, 2),
+    examineeData = _useState14[0],
+    setExamineeData = _useState14[1];
+
+  // Simulate real-time data updates
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    var interval = setInterval(function () {
+      setExamineeData(function (prevData) {
+        return prevData.map(function (item) {
+          return _objectSpread(_objectSpread({}, item), {}, {
+            // Simulate slight changes in mostRecommendedCourse
+            mostRecommendedCourse: Math.random() > 0.8 ? courses[Math.floor(Math.random() * courses.length)] : item.mostRecommendedCourse
+          });
+        });
+      });
+    }, 5000); // Update every 5 seconds
+
+    return function () {
+      return clearInterval(interval);
+    }; // Cleanup on unmount
+  }, [courses]);
+  var filteredData = examineeData;
+  if (searchText) {
+    filteredData = filteredData.filter(function (item) {
+      return item.name.toLowerCase().includes(searchText.toLowerCase()) || item.email.toLowerCase().includes(searchText.toLowerCase());
+    });
+  }
+  if (startDate || endDate) {
+    filteredData = filteredData.filter(function (item) {
+      var date = moment__WEBPACK_IMPORTED_MODULE_21___default()(item.examDate);
+      return (!startDate || date.isSameOrAfter(startDate, "day")) && (!endDate || date.isSameOrBefore(endDate, "day"));
+    });
+  }
+  var total = filteredData.length;
+  var courseCounts = {};
+  filteredData.forEach(function (item) {
+    var course = item.mostRecommendedCourse;
+    if (course) {
+      courseCounts[course] = (courseCounts[course] || 0) + 1;
+    }
+  });
+  var labels = courses;
+  var counts = labels.map(function (label) {
+    return courseCounts[label] || 0;
+  });
+  var percentages = counts.map(function (count) {
+    return total > 0 ? count / total * 100 : 0;
+  });
+
+  // Update chart data
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    setChartData({
+      labels: labels,
+      datasets: [{
+        type: "bar",
+        label: "Number of Examinees",
+        data: counts,
+        backgroundColor: courseColors,
+        yAxisID: "y",
+        order: 2
+      }, {
+        type: "line",
+        label: "Percentage",
+        data: percentages,
+        borderColor: "#ff7300",
+        backgroundColor: "rgba(255, 115, 0, 0.2)",
+        fill: true,
+        tension: 0.4,
+        yAxisID: "y1",
+        order: 1,
+        animation: {
+          duration: 2000,
+          easing: "easeInOutQuad",
+          loop: false,
+          onProgress: function onProgress(animation) {
+            var chart = animation.chart;
+            var datasetIndex = chart.data.datasets.findIndex(function (ds) {
+              return ds.type === "line";
+            });
+            chart.getDatasetMeta(datasetIndex).data.forEach(function (point, index) {
+              point.active = animation.currentStep / animation.numSteps > index / chart.data.labels.length;
+            });
+          }
+        }
+      }]
+    });
+  }, [examineeData, searchText, startDate, endDate]);
+  var chartOptions = {
+    responsive: true,
+    plugins: {
+      legend: {
+        display: true,
+        position: "top",
+        title: {
+          display: true,
+          text: "Analytical",
+          font: {
+            family: "Montserrat, sans-serif",
+            size: 14,
+            weight: "bold"
+          },
+          color: "#333",
+          padding: 10
+        },
+        labels: {
+          font: {
+            family: "Montserrat, sans-serif",
+            size: 12
+          }
+        }
+      },
+      title: {
+        display: true,
+        text: "Course Recommendations (Count and Percentage)",
+        font: {
+          family: "Montserrat, sans-serif",
+          size: 16,
+          weight: "600"
+        },
+        color: "#333"
+      }
+    },
+    scales: {
+      x: {
+        stacked: false,
+        title: {
+          display: true,
+          text: "Courses",
+          font: {
+            family: "Montserrat, sans-serif",
+            size: 12
+          }
+        }
+      },
+      y: {
+        type: "linear",
+        display: true,
+        position: "left",
+        title: {
+          display: true,
+          text: "Count",
+          font: {
+            family: "Montserrat, sans-serif",
+            size: 12
+          }
+        }
+      },
+      y1: {
+        type: "linear",
+        display: true,
+        position: "right",
+        title: {
+          display: true,
+          text: "Percentage (%)",
+          font: {
+            family: "Montserrat, sans-serif",
+            size: 12
+          }
+        },
+        grid: {
+          drawOnChartArea: false
+        }
+      }
+    },
+    animation: {
+      duration: 2000,
+      easing: "easeInOutQuad"
+    }
   };
-  var topExamineeData = [{
-    key: '1',
-    name: 'John Doe',
-    score: 95,
-    rating: 'High'
-  }, {
-    key: '2',
-    name: 'Jane Smith',
-    score: 90,
-    rating: 'High'
-  }, {
-    key: '3',
-    name: 'Alice Johnson',
-    score: 85,
-    rating: 'Medium'
-  }];
-  var examineeData = [{
-    key: '1',
-    name: 'John Doe',
-    email: 'john.doe@example.com',
-    examDate: '2025-07-15',
-    totalScore: 95,
-    timeTaken: '45 min',
-    mostRecommendedCourse: 'Accountancy'
-  }, {
-    key: '2',
-    name: 'Jane Smith',
-    email: 'jane.smith@example.com',
-    examDate: '2025-07-15',
-    totalScore: 90,
-    timeTaken: '50 min',
-    mostRecommendedCourse: 'Nursing'
-  }, {
-    key: '3',
-    name: 'Alice Johnson',
-    email: 'alice.johnson@example.com',
-    examDate: '2025-07-15',
-    totalScore: 85,
-    timeTaken: '55 min',
-    mostRecommendedCourse: 'Teacher Education'
-  }];
-  var totalApplicants = 150;
+  var topExamineeData = filteredData.sort(function (a, b) {
+    return moment__WEBPACK_IMPORTED_MODULE_21___default()(b.examDate).unix() - moment__WEBPACK_IMPORTED_MODULE_21___default()(a.examDate).unix();
+  }).slice(0, 3).map(function (item, index) {
+    return {
+      key: "".concat(index + 1),
+      name: item.name,
+      rating: "High"
+    };
+  });
   var topExamineeColumns = [{
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Score',
-    dataIndex: 'score',
-    key: 'score'
-  }, {
-    title: 'Rating',
-    dataIndex: 'rating',
-    key: 'rating'
+    title: "Rating",
+    dataIndex: "rating",
+    key: "rating"
   }];
   var examineeColumns = [{
-    title: 'Action',
-    key: 'action',
+    title: "Actions",
+    key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-        type: "text",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_9__["default"], {}),
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        type: "link",
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faEye
+        }),
         onClick: function onClick() {
-          return navigate("/admin/reports/details/".concat(record.key));
+          return handleView(record);
         }
       });
     }
   }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
   }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
   }, {
-    title: 'Exam Date',
-    dataIndex: 'examDate',
-    key: 'examDate'
+    title: "Exam Date",
+    dataIndex: "examDate",
+    key: "examDate"
   }, {
-    title: 'Total Score',
-    dataIndex: 'totalScore',
-    key: 'totalScore'
+    title: "Exam Time",
+    dataIndex: "examTime",
+    key: "examTime"
   }, {
-    title: 'Time Taken',
-    dataIndex: 'timeTaken',
-    key: 'timeTaken'
-  }, {
-    title: 'Most Recommended Course',
-    dataIndex: 'mostRecommendedCourse',
-    key: 'mostRecommendedCourse'
+    title: "Most Recommended Course",
+    dataIndex: "mostRecommendedCourse",
+    key: "mostRecommendedCourse"
   }];
   var handleExport = function handleExport() {
-    console.log('Exporting CSV');
-    var csvContent = ['Top Examinees', 'Name,Score,Rating'].concat(_toConsumableArray(topExamineeData.map(function (item) {
-      return "".concat(item.name, ",").concat(item.score, ",").concat(item.rating);
-    })), ['', 'Examinee Data', 'Name,Email,Exam Date,Total Score,Time Taken,Most Recommended Course'], _toConsumableArray(examineeData.map(function (item) {
-      return "".concat(item.name, ",").concat(item.email, ",").concat(item.examDate, ",").concat(item.totalScore, ",").concat(item.timeTaken, ",").concat(item.mostRecommendedCourse);
-    })), ['', "Total Applicants,".concat(totalApplicants)]).join('\n');
+    var csvContent = ["Top Examinees", "Name,Rating"].concat(_toConsumableArray(topExamineeData.map(function (item) {
+      return "".concat(item.name, ",").concat(item.rating);
+    })), ["", "Examinee Data", "Name,Email,Exam Date,Exam Time,Most Recommended Course"], _toConsumableArray(filteredData.map(function (item) {
+      return "".concat(item.name, ",").concat(item.email, ",").concat(item.examDate, ",").concat(item.examTime, ",").concat(item.mostRecommendedCourse);
+    })), ["", "Total Applicants,".concat(total)]).join("\n");
     var blob = new Blob([csvContent], {
-      type: 'text/csv;charset=utf-8;'
+      type: "text/csv;charset=utf-8;"
     });
-    (0,file_saver__WEBPACK_IMPORTED_MODULE_15__.saveAs)(blob, 'report_analytics.csv');
+    (0,file_saver__WEBPACK_IMPORTED_MODULE_20__.saveAs)(blob, "exam_results_report.csv");
   };
   var handleDateRangeChange = function handleDateRangeChange(dates) {
-    console.log('Selected date range:', dates);
+    setStartDate(dates ? dates[0] : null);
+    setEndDate(dates ? dates[1] : null);
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+  var handleView = function handleView(result) {
+    setSelectedResult(result);
+    setIsViewModalVisible(true);
+  };
+
+  // Score Standardization columns
+  var scoreColumns = [{
+    title: "Subject",
+    dataIndex: "subject",
+    key: "subject"
+  }, {
+    title: "Standard Score",
+    dataIndex: "ss",
+    key: "ss"
+  }, {
+    title: "Percentile Rank (%)",
+    dataIndex: "pr",
+    key: "pr",
+    render: function render(pr) {
+      return "".concat(pr, "%");
+    }
+  }, {
+    title: "Stanine Score",
+    dataIndex: "sn",
+    key: "sn"
+  }, {
+    title: "Remarks",
+    dataIndex: "remarks",
+    key: "remarks"
+  }];
+
+  // Course Recommendation columns
+  var recommendationColumns = [{
+    title: "Course",
+    dataIndex: "course",
+    key: "course"
+  }, {
+    title: "Compatibility",
+    dataIndex: "compatibility",
+    key: "compatibility",
+    render: function render(c) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+        percent: c,
+        showInfo: true,
+        strokeColor: "#001B60",
+        format: function format(percent) {
+          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("span", {
+            className: "progress-text",
+            children: [percent, "%"]
+          });
+        }
+      });
+    }
+  }];
+
+  // Chosen Courses columns
+  var chosenColumns = [{
+    title: "Course",
+    dataIndex: "course",
+    key: "course"
+  }, {
+    title: "Compatibility",
+    dataIndex: "compatibility",
+    key: "compatibility",
+    render: function render(c) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+        percent: c,
+        showInfo: true,
+        strokeColor: "#001B60",
+        format: function format(percent) {
+          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("span", {
+            className: "progress-text",
+            children: [percent, "%"]
+          });
+        }
+      });
+    }
+  }];
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
     style: {
-      minHeight: '100vh'
+      minHeight: "100vh"
     },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(Sider, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Sider, {
       trigger: null,
       collapsible: true,
       collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_17__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(Header, {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_22__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Header, {
         style: {
           padding: 0,
-          background: colorBgContainer
+          background: colorBgContainer,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center"
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_11__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_10__["default"], {}),
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_14__["default"], {}),
           onClick: function onClick() {
             return setCollapsed(!collapsed);
           },
           style: {
-            fontSize: '16px',
+            fontSize: "16px",
             width: 64,
             height: 64
           }
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(Content, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+          style: {
+            marginRight: 24
+          },
+          children: moment__WEBPACK_IMPORTED_MODULE_21___default()().format("MMMM D, YYYY")
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Content, {
         style: {
-          margin: '24px 16px',
+          margin: "24px 16px",
           padding: 24,
           minHeight: 280,
           background: colorBgContainer,
-          borderRadius: borderRadiusLG,
-          overflow: 'auto'
+          borderRadius: borderRadiusLG
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-          className: "report-analytics-container",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-            className: "header-container",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("h1", {
-              children: "Report & Analytics"
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(Text, {
-              className: "date-time",
-              children: moment__WEBPACK_IMPORTED_MODULE_16___default()().format('MMMM D, YYYY, h:mm A [PST]')
-            })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-            direction: "horizontal",
-            size: "middle",
-            style: {
-              marginBottom: 16
-            },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(RangePicker, {
-              onChange: handleDateRangeChange
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              className: "export-button",
-              onClick: handleExport,
-              children: "Export as CSV"
-            })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-            direction: "vertical",
-            size: "large",
-            style: {
-              width: '100%'
-            },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              title: "Recommended Courses Distribution",
-              className: "chart-card pie-chart-card",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-                className: "chart-container",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
-                  className: "chart",
-                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(react_chartjs_2__WEBPACK_IMPORTED_MODULE_13__.Pie, {
-                    data: pieData,
-                    options: {
-                      plugins: {
-                        legend: {
-                          display: false
-                        },
-                        title: {
-                          display: true,
-                          text: 'Percentage of Recommended Courses'
-                        }
-                      }
-                    }
-                  })
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
-                  className: "data-list",
-                  children: pieData.labels.map(function (label, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-                      className: "data-item",
-                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
-                        className: "color-indicator",
-                        style: {
-                          backgroundColor: pieData.datasets[0].backgroundColor[index]
-                        }
-                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(Text, {
-                        className: "data-text",
-                        children: [label, ": ", pieData.datasets[0].data[index], "%"]
-                      })]
-                    }, index);
-                  })
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("h3", {
+          children: "Reports"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          gutter: [16, 16],
+          style: {
+            marginBottom: 24
+          },
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            xs: 24,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              direction: "horizontal",
+              size: "middle",
+              style: {
+                width: "100%",
+                justifyContent: "space-between"
+              },
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Search, {
+                  placeholder: "Search by name or email",
+                  onChange: function onChange(e) {
+                    return setSearchText(e.target.value);
+                  },
+                  style: {
+                    width: 200
+                  }
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(RangePicker, {
+                  onChange: handleDateRangeChange
                 })]
-              })
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              title: "Average Scores per Subject",
-              className: "chart-card",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-                className: "chart-container",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
-                  className: "chart",
-                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(react_chartjs_2__WEBPACK_IMPORTED_MODULE_13__.Bar, {
-                    data: barData,
-                    options: {
-                      plugins: {
-                        legend: {
-                          display: false
-                        },
-                        title: {
-                          display: true,
-                          text: 'Average Scores per Subject'
-                        }
-                      },
-                      scales: {
-                        y: {
-                          beginAtZero: true,
-                          title: {
-                            display: true,
-                            text: 'Score'
-                          }
-                        }
-                      }
-                    }
-                  })
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
-                  className: "data-list",
-                  children: barData.labels.map(function (label, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-                      className: "data-item",
-                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
-                        className: "color-indicator",
-                        style: {
-                          backgroundColor: barData.datasets[0].backgroundColor
-                        }
-                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(Text, {
-                        className: "data-text",
-                        children: [label, ": ", barData.datasets[0].data[index]]
-                      })]
-                    }, index);
-                  })
-                })]
-              })
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              title: "Average Time vs Recommended Time per Subject",
-              className: "chart-card",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-                className: "chart-container",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
-                  className: "chart",
-                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(react_chartjs_2__WEBPACK_IMPORTED_MODULE_13__.Line, {
-                    data: lineData,
-                    options: {
-                      plugins: {
-                        legend: {
-                          display: false
-                        },
-                        title: {
-                          display: true,
-                          text: 'Average Time vs Recommended Time'
-                        }
-                      },
-                      scales: {
-                        y: {
-                          beginAtZero: true,
-                          title: {
-                            display: true,
-                            text: 'Time (minutes)'
-                          }
-                        }
-                      }
-                    }
-                  })
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
-                  className: "data-list",
-                  children: lineData.labels.map(function (label, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
-                      className: "data-item",
-                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
-                        className: "color-indicator",
-                        style: {
-                          backgroundColor: lineData.datasets[0].borderColor
-                        }
-                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(Text, {
-                        className: "data-text",
-                        children: [label, " (Average): ", lineData.datasets[0].data[index], " min"]
-                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
-                        className: "color-indicator",
-                        style: {
-                          backgroundColor: lineData.datasets[1].borderColor
-                        }
-                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(Text, {
-                        className: "data-text",
-                        children: [label, " (Recommended): ", lineData.datasets[1].data[index], " min"]
-                      })]
-                    }, index);
-                  })
-                })]
-              })
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                className: "export-button",
+                onClick: handleExport,
+                children: "Export as CSV"
+              })]
+            })
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          gutter: [16, 16],
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            xs: 24,
+            sm: 12,
+            md: 8,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
               title: "Total Applicants",
-              className: "stat-card",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("h2", {
-                children: totalApplicants
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                strong: true,
+                children: total
               })
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            xs: 24,
+            sm: 12,
+            md: 16,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
               title: "Top Examinees",
-              className: "table-card top-examinees",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
                 columns: topExamineeColumns,
                 dataSource: topExamineeData,
-                pagination: false
+                pagination: false,
+                size: "small"
               })
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              title: "Examinee Data",
-              className: "table-card",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-                columns: examineeColumns,
-                dataSource: examineeData,
-                pagination: false
-              })
-            })]
+            })
           })]
-        })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          gutter: [16, 16],
+          style: {
+            marginTop: 24
+          },
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            xs: 24,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              title: "Course Recommendations",
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+                className: "chart-wrapper",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("div", {
+                  className: "chart-container",
+                  children: chartData && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(react_chartjs_2__WEBPACK_IMPORTED_MODULE_19__.Chart, {
+                    data: chartData,
+                    options: chartOptions
+                  })
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+                  className: "course-legend",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TypographyTitle, {
+                    level: 5,
+                    children: "Course Recommendation"
+                  }), courses.map(function (course, index) {
+                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+                      className: "legend-item",
+                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("span", {
+                        className: "color-indicator",
+                        style: {
+                          backgroundColor: courseColors[index]
+                        }
+                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                        children: course
+                      })]
+                    }, index);
+                  })]
+                })]
+              })
+            })
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          gutter: [16, 16],
+          style: {
+            marginTop: 24
+          },
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            xs: 24,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              title: "Examinee Data",
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+                columns: examineeColumns,
+                dataSource: filteredData,
+                pagination: {
+                  pageSize: 10
+                },
+                size: "small"
+              })
+            })
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+          title: "Result Summary",
+          open: isViewModalVisible,
+          onCancel: function onCancel() {
+            return setIsViewModalVisible(false);
+          },
+          footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: function onClick() {
+              return setIsViewModalVisible(false);
+            },
+            children: "Close"
+          }, "close")],
+          width: 800,
+          children: selectedResult && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+            className: "view-modal",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+              gutter: [16, 16],
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+                span: 12,
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("div", {
+                  className: "info-box",
+                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                    direction: "vertical",
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+                        icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faUser
+                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                        strong: true,
+                        children: selectedResult.name
+                      })]
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_16__.FontAwesomeIcon, {
+                        icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_17__.faEnvelope
+                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                        children: selectedResult.email
+                      })]
+                    })]
+                  })
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+                span: 12,
+                style: {
+                  textAlign: "right"
+                },
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                  strong: true,
+                  children: "Exam Date: "
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                  children: selectedResult.examDate
+                })]
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+              className: "score-box",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TypographyTitle, {
+                level: 5,
+                className: "box-header",
+                children: "Score Standardization"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+                columns: scoreColumns,
+                dataSource: selectedResult.standardScores,
+                pagination: false,
+                size: "small"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("p", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("strong", {
+                  children: "Composite Average: "
+                }), (selectedResult.standardScores.reduce(function (sum, s) {
+                  return sum + s.ss;
+                }, 0) / selectedResult.standardScores.length).toFixed(2)]
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+              className: "recommendation-box",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TypographyTitle, {
+                level: 5,
+                className: "box-header",
+                children: "Course Recommendation"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+                columns: recommendationColumns,
+                dataSource: selectedResult.recommendations,
+                pagination: false,
+                size: "small"
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+              className: "chosen-box",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TypographyTitle, {
+                level: 5,
+                className: "box-header",
+                children: "Top 3 Chosen Courses"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+                columns: chosenColumns,
+                dataSource: selectedResult.chosenCourses,
+                pagination: false,
+                size: "small"
+              })]
+            })]
+          })
+        })]
       })]
     })]
   });
@@ -282644,18 +277910,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/switch/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/upload/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/CameraOutlined.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/tabs/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/upload/index.js");
 /* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/EditOutlined.js");
 /* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
 /* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var _sass_Admin_systemSettings_scss__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../../../sass/Admin/systemSettings.scss */ "./resources/sass/Admin/systemSettings.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_22___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_22__);
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var _sass_Admin_systemSettings_scss__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ../../../sass/Admin/systemSettings.scss */ "./resources/sass/Admin/systemSettings.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -282674,27 +277946,33 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
+
+
+
 var Header = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Header,
   Sider = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Sider,
   Content = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Content;
-var Text = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Text;
+var Text = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Text,
+  TypographyTitle = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Title;
+var TabPane = antd__WEBPACK_IMPORTED_MODULE_12__["default"].TabPane;
+var Search = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Search;
 var SystemSettings = function SystemSettings() {
-  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_19__.useNavigate)();
+  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_21__.useNavigate)();
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState2 = _slicedToArray(_useState, 2),
     collapsed = _useState2[0],
     setCollapsed = _useState2[1];
   var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState4 = _slicedToArray(_useState3, 2),
-    isEditing = _useState4[0],
-    setIsEditing = _useState4[1];
+    isAddSubjectModalOpen = _useState4[0],
+    setIsAddSubjectModalOpen = _useState4[1];
   var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState6 = _slicedToArray(_useState5, 2),
-    isModalOpen = _useState6[0],
-    setIsModalOpen = _useState6[1];
+    isArchiveModalOpen = _useState6[0],
+    setIsArchiveModalOpen = _useState6[1];
   var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
-      systemName: 'Examination System',
-      senderEmail: 'Fsuu.urios.edu.ph',
+      systemName: "profile circle edit",
+      senderEmail: "Fsuu.urios.edu.ph",
       maxQuestionsPerSubject: {
         English: 20,
         Math: 30,
@@ -282709,37 +277987,51 @@ var SystemSettings = function SystemSettings() {
     _useState8 = _slicedToArray(_useState7, 2),
     formData = _useState8[0],
     setFormData = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(formData.maxQuestionsPerSubject),
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({}),
     _useState0 = _slicedToArray(_useState9, 2),
-    tempMaxQuestions = _useState0[0],
-    setTempMaxQuestions = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+    archivedSubjects = _useState0[0],
+    setArchivedSubjects = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(formData.maxQuestionsPerSubject),
     _useState10 = _slicedToArray(_useState1, 2),
-    newSubjectName = _useState10[0],
-    setNewSubjectName = _useState10[1];
-  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(20),
+    tempMaxQuestions = _useState10[0],
+    setTempMaxQuestions = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState12 = _slicedToArray(_useState11, 2),
-    newSubjectMaxQuestions = _useState12[0],
-    setNewSubjectMaxQuestions = _useState12[1];
-  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    editingSubject = _useState12[0],
+    setEditingSubject = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState14 = _slicedToArray(_useState13, 2),
-    logo = _useState14[0],
-    setLogo = _useState14[1];
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
+    editingSubjectName = _useState14[0],
+    setEditingSubjectName = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState16 = _slicedToArray(_useState15, 2),
+    newSubjectName = _useState16[0],
+    setNewSubjectName = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(20),
+    _useState18 = _slicedToArray(_useState17, 2),
+    newSubjectMaxQuestions = _useState18[0],
+    setNewSubjectMaxQuestions = _useState18[1];
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState20 = _slicedToArray(_useState19, 2),
+    logo = _useState20[0],
+    setLogo = _useState20[1];
+  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState22 = _slicedToArray(_useState21, 2),
+    searchSubjectText = _useState22[0],
+    setSearchSubjectText = _useState22[1];
+  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState24 = _slicedToArray(_useState23, 2),
+    searchArchiveText = _useState24[0],
+    setSearchArchiveText = _useState24[1];
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_13__["default"].useToken(),
     _theme$useToken$token = _theme$useToken.token,
     colorBgContainer = _theme$useToken$token.colorBgContainer,
     borderRadiusLG = _theme$useToken$token.borderRadiusLG;
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
-    console.log('SystemSettings component mounted');
-    console.log('Form data:', formData);
-    console.log('Logo:', logo);
+    console.log("SystemSettings component mounted");
+    console.log("Form data:", formData);
+    console.log("Logo:", logo);
   }, [formData, logo]);
-  var handleEdit = function handleEdit() {
-    setIsEditing(!isEditing);
-    if (isEditing) {
-      setTempMaxQuestions(formData.maxQuestionsPerSubject); // Reset temp state on cancel
-    }
-  };
   var handleFormChange = function handleFormChange(key, value) {
     setFormData(_objectSpread(_objectSpread({}, formData), {}, _defineProperty({}, key, value)));
   };
@@ -282751,75 +278043,174 @@ var SystemSettings = function SystemSettings() {
     reader.readAsDataURL(file);
     return false; // Prevent default upload behavior
   };
-  var handleSave = function handleSave() {
-    console.log('Saving settings:', _objectSpread(_objectSpread({}, formData), {}, {
-      logo: logo
-    }));
-    // Placeholder for API call
-    setIsEditing(false);
+  var handleAddSubjectModalOpen = function handleAddSubjectModalOpen() {
+    var subject = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
+    if (subject) {
+      setEditingSubject(subject);
+      setEditingSubjectName(subject);
+      setNewSubjectMaxQuestions(tempMaxQuestions[subject]);
+    } else {
+      setEditingSubject(null);
+      setEditingSubjectName("");
+      setNewSubjectName("");
+      setNewSubjectMaxQuestions(20);
+    }
+    setIsAddSubjectModalOpen(true);
   };
-  var handleModalOpen = function handleModalOpen() {
-    setTempMaxQuestions(formData.maxQuestionsPerSubject);
-    setNewSubjectName('');
+  var handleAddSubjectModalSave = function handleAddSubjectModalSave() {
+    if (editingSubject) {
+      // Editing existing subject
+      if (!editingSubjectName.trim()) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Subject name cannot be empty");
+        return;
+      }
+      if (editingSubjectName !== editingSubject && tempMaxQuestions[editingSubjectName]) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Subject name already exists");
+        return;
+      }
+      if (!Number.isInteger(newSubjectMaxQuestions) || newSubjectMaxQuestions < 1) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Max questions must be a positive integer");
+        return;
+      }
+      var _ = tempMaxQuestions[editingSubject],
+        remaining = _objectWithoutProperties(tempMaxQuestions, [editingSubject].map(_toPropertyKey));
+      var updatedMaxQuestions = _objectSpread(_objectSpread({}, remaining), {}, _defineProperty({}, editingSubjectName, newSubjectMaxQuestions));
+      setTempMaxQuestions(updatedMaxQuestions);
+      setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+        maxQuestionsPerSubject: updatedMaxQuestions
+      }));
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Subject updated successfully");
+    } else {
+      // Adding new subject
+      if (!newSubjectName.trim()) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Subject name cannot be empty");
+        return;
+      }
+      if (tempMaxQuestions[newSubjectName]) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Subject already exists");
+        return;
+      }
+      if (!Number.isInteger(newSubjectMaxQuestions) || newSubjectMaxQuestions < 1) {
+        antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Max questions must be a positive integer");
+        return;
+      }
+      var _updatedMaxQuestions = _objectSpread(_objectSpread({}, tempMaxQuestions), {}, _defineProperty({}, newSubjectName, newSubjectMaxQuestions));
+      setTempMaxQuestions(_updatedMaxQuestions);
+      setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+        maxQuestionsPerSubject: _updatedMaxQuestions
+      }));
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Subject added successfully");
+    }
+    setEditingSubject(null);
+    setEditingSubjectName("");
+    setNewSubjectName("");
     setNewSubjectMaxQuestions(20);
-    setIsModalOpen(true);
+    setIsAddSubjectModalOpen(false);
   };
-  var handleModalSave = function handleModalSave() {
-    setFormData(_objectSpread(_objectSpread({}, formData), {}, {
-      maxQuestionsPerSubject: tempMaxQuestions
-    }));
-    setIsModalOpen(false);
-  };
-  var handleModalCancel = function handleModalCancel() {
-    setTempMaxQuestions(formData.maxQuestionsPerSubject);
-    setNewSubjectName('');
+  var handleAddSubjectModalCancel = function handleAddSubjectModalCancel() {
+    setEditingSubject(null);
+    setEditingSubjectName("");
+    setNewSubjectName("");
     setNewSubjectMaxQuestions(20);
-    setIsModalOpen(false);
+    setIsAddSubjectModalOpen(false);
+  };
+  var handleArchiveModalOpen = function handleArchiveModalOpen() {
+    setSearchArchiveText("");
+    setIsArchiveModalOpen(true);
+  };
+  var handleArchiveModalCancel = function handleArchiveModalCancel() {
+    setSearchArchiveText("");
+    setIsArchiveModalOpen(false);
   };
   var handleMaxQuestionsChange = function handleMaxQuestionsChange(subject, value) {
-    setTempMaxQuestions(_objectSpread(_objectSpread({}, tempMaxQuestions), {}, _defineProperty({}, subject, value)));
+    if (!Number.isInteger(value) || value < 1) {
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Max questions must be a positive integer");
+      return;
+    }
+    var updatedMaxQuestions = _objectSpread(_objectSpread({}, tempMaxQuestions), {}, _defineProperty({}, subject, value));
+    setTempMaxQuestions(updatedMaxQuestions);
+    setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+      maxQuestionsPerSubject: updatedMaxQuestions
+    }));
   };
-  var handleAddSubject = function handleAddSubject() {
-    if (!newSubjectName.trim()) {
-      antd__WEBPACK_IMPORTED_MODULE_7__["default"].error('Subject name cannot be empty');
-      return;
-    }
-    if (tempMaxQuestions[newSubjectName]) {
-      antd__WEBPACK_IMPORTED_MODULE_7__["default"].error('Subject already exists');
-      return;
-    }
-    if (!Number.isInteger(newSubjectMaxQuestions) || newSubjectMaxQuestions < 1) {
-      antd__WEBPACK_IMPORTED_MODULE_7__["default"].error('Max questions must be a positive integer');
-      return;
-    }
-    setTempMaxQuestions(_objectSpread(_objectSpread({}, tempMaxQuestions), {}, _defineProperty({}, newSubjectName, newSubjectMaxQuestions)));
-    setNewSubjectName('');
-    setNewSubjectMaxQuestions(20);
-    antd__WEBPACK_IMPORTED_MODULE_7__["default"].success('Subject added successfully');
+  var handleEditSubject = function handleEditSubject(subject) {
+    setEditingSubject(subject);
+    setEditingSubjectName(subject);
+    handleAddSubjectModalOpen(subject);
   };
-  var columns = [{
-    title: 'Subject',
-    dataIndex: 'subject',
-    key: 'subject'
+  var handleArchiveSubject = function handleArchiveSubject(subject) {
+    var maxQuestions = tempMaxQuestions[subject],
+      remaining = _objectWithoutProperties(tempMaxQuestions, [subject].map(_toPropertyKey));
+    setTempMaxQuestions(remaining);
+    setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+      maxQuestionsPerSubject: remaining
+    }));
+    setArchivedSubjects(_objectSpread(_objectSpread({}, archivedSubjects), {}, _defineProperty({}, subject, maxQuestions)));
+    setEditingSubject(null);
+    antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Subject archived successfully");
+  };
+  var handleRestoreSubject = function handleRestoreSubject(subject) {
+    var maxQuestions = archivedSubjects[subject];
+    var _ = archivedSubjects[subject],
+      remainingArchived = _objectWithoutProperties(archivedSubjects, [subject].map(_toPropertyKey));
+    setArchivedSubjects(remainingArchived);
+    var updatedMaxQuestions = _objectSpread(_objectSpread({}, tempMaxQuestions), {}, _defineProperty({}, subject, maxQuestions));
+    setTempMaxQuestions(updatedMaxQuestions);
+    setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+      maxQuestionsPerSubject: updatedMaxQuestions
+    }));
+    antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Subject restored successfully");
+  };
+  var subjectColumns = [{
+    title: "Action",
+    key: "action",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
+          onClick: function onClick() {
+            return handleEditSubject(record.subject);
+          }
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faTrash
+          }),
+          onClick: function onClick() {
+            return handleArchiveSubject(record.subject);
+          }
+        })]
+      });
+    },
+    width: 100
   }, {
-    title: 'Max Questions',
-    dataIndex: 'maxQuestions',
-    key: 'maxQuestions',
+    title: "Subject Name",
+    dataIndex: "subject",
+    key: "subject",
+    sorter: function sorter(a, b) {
+      return a.subject.localeCompare(b.subject);
+    }
+  }, {
+    title: "Number of Questions",
+    dataIndex: "maxQuestions",
+    key: "maxQuestions",
     render: function render(value, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+      return editingSubject === record.subject ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
         min: 1,
         value: value,
         onChange: function onChange(val) {
           return handleMaxQuestionsChange(record.subject, val);
         },
-        disabled: !isEditing,
         style: {
-          width: '100%'
+          width: "100px"
         }
+      }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+        children: value
       });
     }
   }];
-  var maxQuestionsData = Object.entries(tempMaxQuestions).map(function (_ref, index) {
+  var filteredMaxQuestionsData = Object.entries(tempMaxQuestions).map(function (_ref, index) {
     var _ref2 = _slicedToArray(_ref, 2),
       subject = _ref2[0],
       maxQuestions = _ref2[1];
@@ -282829,257 +278220,1031 @@ var SystemSettings = function SystemSettings() {
       maxQuestions: maxQuestions
     };
   });
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-    style: {
-      minHeight: '100vh'
+  if (searchSubjectText) {
+    filteredMaxQuestionsData = filteredMaxQuestionsData.filter(function (item) {
+      return item.subject.toLowerCase().includes(searchSubjectText.toLowerCase());
+    });
+  }
+  var archiveColumns = [{
+    title: "Action",
+    key: "action",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        type: "link",
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faUndo
+        }),
+        onClick: function onClick() {
+          return handleRestoreSubject(record.subject);
+        }
+      });
     },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Sider, {
+    width: 100
+  }, {
+    title: "Subject Name",
+    dataIndex: "subject",
+    key: "subject",
+    sorter: function sorter(a, b) {
+      return a.subject.localeCompare(b.subject);
+    }
+  }, {
+    title: "Number of Questions",
+    dataIndex: "maxQuestions",
+    key: "maxQuestions",
+    render: function render(value) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+        children: value
+      });
+    }
+  }];
+  var filteredArchivedData = Object.entries(archivedSubjects).map(function (_ref3, index) {
+    var _ref4 = _slicedToArray(_ref3, 2),
+      subject = _ref4[0],
+      maxQuestions = _ref4[1];
+    return {
+      key: index,
+      subject: subject,
+      maxQuestions: maxQuestions
+    };
+  });
+  if (searchArchiveText) {
+    filteredArchivedData = filteredArchivedData.filter(function (item) {
+      return item.subject.toLowerCase().includes(searchArchiveText.toLowerCase());
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+    style: {
+      minHeight: "100vh"
+    },
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Sider, {
       trigger: null,
       collapsible: true,
       collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_20__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Header, {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_23__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Header, {
         style: {
           padding: 0,
-          background: colorBgContainer
+          background: colorBgContainer,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center"
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
           type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}),
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}),
           onClick: function onClick() {
             return setCollapsed(!collapsed);
           },
           style: {
-            fontSize: '16px',
+            fontSize: "16px",
             width: 64,
             height: 64
           }
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Content, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+          style: {
+            marginRight: 24
+          },
+          children: moment__WEBPACK_IMPORTED_MODULE_22___default()().format("MMMM D, YYYY")
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Content, {
         style: {
-          margin: '24px 16px',
+          margin: "24px 16px",
           padding: 24,
           minHeight: 280,
           background: colorBgContainer,
           borderRadius: borderRadiusLG
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-          className: "system-settings-container",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("div", {
-            className: "header-container",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("h1", {
-              children: "System Settings"
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-            direction: "vertical",
-            size: "large",
-            style: {
-              width: '100%'
-            },
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-              title: "System Configuration",
-              className: "settings-card",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("h3", {
+          children: "System Settings"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
+          defaultActiveKey: "1",
+          type: "card",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TabPane, {
+            tab: "General",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+              title: "General Settings",
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
                 direction: "vertical",
+                size: "large",
                 style: {
-                  width: '100%'
+                  width: "100%"
                 },
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("div", {
                   className: "avatar-container",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_14__["default"], {
+                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_15__["default"], {
                     accept: "image/*",
                     name: "logo",
                     showUploadList: false,
                     beforeUpload: handleLogoUpload,
-                    disabled: !isEditing,
-                    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                      size: 100,
-                      src: logo || 'https://via.placeholder.com/80',
-                      className: "avatar"
+                    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                      className: "avatar-wrapper",
+                      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                        size: 100,
+                        src: logo || "https://via.placeholder.com/80",
+                        className: "avatar"
+                      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("div", {
+                        className: "avatar-edit-icon",
+                        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {})
+                      })]
                     })
-                  }), isEditing && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                    icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
-                    className: "save-logo-button",
-                    onClick: handleSave,
-                    children: "Save Logo"
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
+                  })
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
                   className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
                     children: "System Name"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
                     value: formData.systemName,
                     onChange: function onChange(e) {
-                      return handleFormChange('systemName', e.target.value);
-                    },
-                    disabled: !isEditing
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Sender Email"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
-                    value: formData.senderEmail,
-                    onChange: function onChange(e) {
-                      return handleFormChange('senderEmail', e.target.value);
-                    },
-                    disabled: !isEditing
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Max Questions per Subject"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                    onClick: handleModalOpen,
-                    disabled: !isEditing,
-                    style: {
-                      width: '100%'
-                    },
-                    children: "Configure Subjects"
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Randomize Question Order"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-                    checked: formData.randomizeQuestions,
-                    onChange: function onChange(checked) {
-                      return handleFormChange('randomizeQuestions', checked);
-                    },
-                    disabled: !isEditing
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Randomize Choices"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-                    checked: formData.randomizeChoices,
-                    onChange: function onChange(checked) {
-                      return handleFormChange('randomizeChoices', checked);
-                    },
-                    disabled: !isEditing
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Lock Fullscreen Mode Required"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-                    checked: formData.lockFullscreen,
-                    onChange: function onChange(checked) {
-                      return handleFormChange('lockFullscreen', checked);
-                    },
-                    disabled: !isEditing
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Prevent Tab Switching"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-                    checked: formData.preventTabSwitching,
-                    onChange: function onChange(checked) {
-                      return handleFormChange('preventTabSwitching', checked);
-                    },
-                    disabled: !isEditing
-                  })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-                  className: "form-item",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                    children: "Session Timeout Duration (In Minutes)"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-                    min: 1,
-                    value: formData.sessionTimeout,
-                    onChange: function onChange(value) {
-                      return handleFormChange('sessionTimeout', value);
-                    },
-                    disabled: !isEditing,
-                    style: {
-                      width: '100%'
+                      return handleFormChange("systemName", e.target.value);
                     }
                   })]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                  direction: "horizontal",
-                  size: "middle",
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                    icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
-                    onClick: handleEdit,
-                    className: "edit-button",
-                    children: isEditing ? 'Cancel' : 'Edit'
-                  }), isEditing && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                    icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
-                    onClick: handleSave,
-                    className: "save-button",
-                    children: "Save"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                  className: "form-item",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                    children: "Sender Email"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                    value: formData.senderEmail,
+                    onChange: function onChange(e) {
+                      return handleFormChange("senderEmail", e.target.value);
+                    }
                   })]
                 })]
               })
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: "Configure Max Questions per Subject",
-            open: isModalOpen,
-            onOk: handleModalSave,
-            onCancel: handleModalCancel,
-            okText: "Save",
-            cancelText: "Cancel",
-            okButtonProps: {
-              className: 'modal-save-button'
-            },
-            cancelButtonProps: {
-              className: 'modal-cancel-button'
-            },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-              columns: columns,
-              dataSource: maxQuestionsData,
-              pagination: false,
-              rowKey: "key"
-            }), isEditing && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-              direction: "vertical",
-              size: "middle",
-              style: {
-                marginTop: 16,
-                width: '100%'
-              },
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                children: "Add New Subject"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                direction: "horizontal",
-                size: "middle",
+          }, "1"), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TabPane, {
+            tab: "Subjects",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+              title: "Subject Settings",
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                direction: "vertical",
+                size: "large",
                 style: {
-                  width: '100%'
+                  width: "100%"
                 },
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
-                  placeholder: "Subject Name",
-                  value: newSubjectName,
-                  onChange: function onChange(e) {
-                    return setNewSubjectName(e.target.value);
-                  },
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                  direction: "horizontal",
                   style: {
-                    flex: 1
-                  }
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-                  min: 1,
-                  value: newSubjectMaxQuestions,
-                  onChange: function onChange(value) {
-                    return setNewSubjectMaxQuestions(value);
+                    width: "100%",
+                    justifyContent: "space-between"
                   },
-                  style: {
-                    width: 100
-                  }
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-                  type: "primary",
-                  onClick: handleAddSubject,
-                  className: "add-subject-button",
-                  children: "Add Subject"
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Search, {
+                    placeholder: "Search subjects",
+                    onChange: function onChange(e) {
+                      return setSearchSubjectText(e.target.value);
+                    },
+                    style: {
+                      width: 200
+                    },
+                    allowClear: true
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                      type: "primary",
+                      onClick: function onClick() {
+                        return handleAddSubjectModalOpen(null);
+                      },
+                      className: "add-subject-button",
+                      children: "Add New Subject"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                      type: "primary",
+                      onClick: handleArchiveModalOpen,
+                      className: "view-archive-button",
+                      children: "View Archive"
+                    })]
+                  })]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+                  columns: subjectColumns,
+                  dataSource: filteredMaxQuestionsData,
+                  pagination: false,
+                  rowKey: "key"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                  className: "form-item",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                    children: "Randomize Question Order"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                      checked: formData.randomizeQuestions,
+                      onChange: function onChange(checked) {
+                        return handleFormChange("randomizeQuestions", checked);
+                      },
+                      className: formData.randomizeQuestions ? "switch-enable" : "switch-disable"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                      className: formData.randomizeQuestions ? "enable-text" : "disable-text",
+                      children: formData.randomizeQuestions ? "Enable" : "Disable"
+                    })]
+                  })]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                  className: "form-item",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                    children: "Randomize Choices"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                      checked: formData.randomizeChoices,
+                      onChange: function onChange(checked) {
+                        return handleFormChange("randomizeChoices", checked);
+                      },
+                      className: formData.randomizeChoices ? "switch-enable" : "switch-disable"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                      className: formData.randomizeChoices ? "enable-text" : "disable-text",
+                      children: formData.randomizeChoices ? "Enable" : "Disable"
+                    })]
+                  })]
                 })]
+              })
+            })
+          }, "2"), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TabPane, {
+            tab: "Security",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+              title: "Security Settings",
+              variant: "outlined",
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                direction: "vertical",
+                size: "large",
+                style: {
+                  width: "100%"
+                },
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                  className: "form-item",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                    children: "Lock Fullscreen Mode Required"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                      checked: formData.lockFullscreen,
+                      onChange: function onChange(checked) {
+                        return handleFormChange("lockFullscreen", checked);
+                      },
+                      className: formData.lockFullscreen ? "switch-enable" : "switch-disable"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                      className: formData.lockFullscreen ? "enable-text" : "disable-text",
+                      children: formData.lockFullscreen ? "Enable" : "Disable"
+                    })]
+                  })]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                  className: "form-item",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                    children: "Prevent Tab Switching"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                      checked: formData.preventTabSwitching,
+                      onChange: function onChange(checked) {
+                        return handleFormChange("preventTabSwitching", checked);
+                      },
+                      className: formData.preventTabSwitching ? "switch-enable" : "switch-disable"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                      className: formData.preventTabSwitching ? "enable-text" : "disable-text",
+                      children: formData.preventTabSwitching ? "Enable" : "Disable"
+                    })]
+                  })]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+                  className: "form-item",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                    children: "Session Timeout Duration (In Minutes)"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                    min: 1,
+                    value: formData.sessionTimeout,
+                    onChange: function onChange(value) {
+                      return handleFormChange("sessionTimeout", value);
+                    },
+                    style: {
+                      width: "200px"
+                    }
+                  })]
+                })]
+              })
+            })
+          }, "3")]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+          title: editingSubject ? "Edit Subject" : "Add New Subject",
+          open: isAddSubjectModalOpen,
+          onOk: handleAddSubjectModalSave,
+          onCancel: handleAddSubjectModalCancel,
+          okText: editingSubject ? "Save" : "Add",
+          cancelText: "Cancel",
+          okButtonProps: {
+            className: "modal-save-button"
+          },
+          cancelButtonProps: {
+            className: "modal-cancel-button"
+          },
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+            direction: "vertical",
+            size: "middle",
+            style: {
+              width: "100%"
+            },
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+              className: "form-item",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                children: "Subject Name"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                placeholder: "Enter subject name",
+                value: editingSubject ? editingSubjectName : newSubjectName,
+                onChange: function onChange(e) {
+                  return editingSubject ? setEditingSubjectName(e.target.value) : setNewSubjectName(e.target.value);
+                },
+                style: {
+                  width: "200px"
+                }
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+              className: "form-item",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                children: "Max Questions"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                min: 1,
+                value: newSubjectMaxQuestions,
+                onChange: function onChange(value) {
+                  return setNewSubjectMaxQuestions(value);
+                },
+                style: {
+                  width: "100px"
+                }
               })]
             })]
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+          title: "Archived Subjects",
+          open: isArchiveModalOpen,
+          onCancel: handleArchiveModalCancel,
+          footer: null,
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Search, {
+            placeholder: "Search archived subjects",
+            onChange: function onChange(e) {
+              return setSearchArchiveText(e.target.value);
+            },
+            style: {
+              marginBottom: 16,
+              width: "100%"
+            },
+            allowClear: true
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+            columns: archiveColumns,
+            dataSource: filteredArchivedData,
+            pagination: false,
+            rowKey: "key"
           })]
-        })
+        })]
       })]
     })]
   });
 };
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (SystemSettings);
+
+/***/ }),
+
+/***/ "./resources/js/components/Admin/examineeManagement.js":
+/*!*************************************************************!*\
+  !*** ./resources/js/components/Admin/examineeManagement.js ***!
+  \*************************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/checkbox/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/date-picker/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_20__);
+/* harmony import */ var _sass_Admin_examineeManagement_scss__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../../../sass/Admin/examineeManagement.scss */ "./resources/sass/Admin/examineeManagement.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+
+
+
+
+
+
+var Header = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Header,
+  Sider = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Sider,
+  Content = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Content;
+var Title = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Title;
+var Option = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Option;
+
+// Time slots for selection
+var timeSlots = ["9:00 AM - 11:00 AM", "11:00 AM - 1:00 PM", "1:00 PM - 3:00 PM", "3:00 PM - 5:00 PM"];
+
+// Initial examinee data
+var initialExaminees = [{
+  key: "1",
+  name: "John Doe",
+  email: "john@example.com",
+  timeSlot: "9:00 AM - 11:00 AM",
+  examDate: "2025-07-19",
+  selected: false
+}, {
+  key: "2",
+  name: "Jane Smith",
+  email: "jane@example.com",
+  timeSlot: "11:00 AM - 1:00 PM",
+  examDate: "2025-07-18",
+  selected: false
+}, {
+  key: "3",
+  name: "Mark Johnson",
+  email: "mark@example.com",
+  timeSlot: "9:00 AM - 11:00 AM",
+  examDate: "2025-07-17",
+  selected: false
+}];
+
+// Initial archived examinee data
+var initialArchivedExaminees = [{
+  key: "4",
+  name: "Alice Brown",
+  email: "alice@example.com",
+  timeSlot: "1:00 PM - 3:00 PM",
+  examDate: "2025-07-16"
+}, {
+  key: "5",
+  name: "Bob Wilson",
+  email: "bob@example.com",
+  timeSlot: "3:00 PM - 5:00 PM",
+  examDate: "2025-07-15"
+}];
+var ExamineeManagement = function ExamineeManagement() {
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    collapsed = _useState2[0],
+    setCollapsed = _useState2[1];
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialExaminees),
+    _useState4 = _slicedToArray(_useState3, 2),
+    examinees = _useState4[0],
+    setExaminees = _useState4[1];
+  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialArchivedExaminees),
+    _useState6 = _slicedToArray(_useState5, 2),
+    archivedExaminees = _useState6[0],
+    setArchivedExaminees = _useState6[1];
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState8 = _slicedToArray(_useState7, 2),
+    searchText = _useState8[0],
+    setSearchText = _useState8[1];
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState0 = _slicedToArray(_useState9, 2),
+    dateFilter = _useState0[0],
+    setDateFilter = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("none"),
+    _useState10 = _slicedToArray(_useState1, 2),
+    sortOrder = _useState10[0],
+    setSortOrder = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState12 = _slicedToArray(_useState11, 2),
+    isArchiveModalVisible = _useState12[0],
+    setIsArchiveModalVisible = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState14 = _slicedToArray(_useState13, 2),
+    isArchiveViewModalVisible = _useState14[0],
+    setIsArchiveViewModalVisible = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState16 = _slicedToArray(_useState15, 2),
+    isAddModalVisible = _useState16[0],
+    setIsAddModalVisible = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState18 = _slicedToArray(_useState17, 2),
+    isEditModalVisible = _useState18[0],
+    setIsEditModalVisible = _useState18[1];
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState20 = _slicedToArray(_useState19, 2),
+    editingExaminee = _useState20[0],
+    setEditingExaminee = _useState20[1];
+  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
+    _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
+    form = _Form$useForm2[0];
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
+    _theme$useToken$token = _theme$useToken.token,
+    colorBgContainer = _theme$useToken$token.colorBgContainer,
+    borderRadiusLG = _theme$useToken$token.borderRadiusLG;
+
+  // Generate unique key for new examinees
+  var generateUniqueKey = function generateUniqueKey() {
+    return Date.now().toString() + Math.random().toString(36).slice(2, 11);
+  };
+
+  // Handle search input
+  var handleSearch = function handleSearch(value) {
+    setSearchText(value);
+    filterExaminees(value, dateFilter, sortOrder);
+  };
+
+  // Handle date filter
+  var handleDateFilter = function handleDateFilter(date) {
+    setDateFilter(date);
+    filterExaminees(searchText, date, sortOrder);
+  };
+
+  // Handle sort selection
+  var handleSort = function handleSort(value) {
+    setSortOrder(value);
+    filterExaminees(searchText, date, value);
+  };
+
+  // Handle individual checkbox
+  var handleCheckboxChange = function handleCheckboxChange(key, checked) {
+    var updatedExaminees = examinees.map(function (examinee) {
+      return examinee.key === key ? _objectSpread(_objectSpread({}, examinee), {}, {
+        selected: checked
+      }) : examinee;
+    });
+    setExaminees(updatedExaminees);
+  };
+
+  // Handle check all
+  var handleCheckAll = function handleCheckAll(checked) {
+    var updatedExaminees = examinees.map(function (examinee) {
+      return _objectSpread(_objectSpread({}, examinee), {}, {
+        selected: checked
+      });
+    });
+    setExaminees(updatedExaminees);
+  };
+
+  // Filter and sort examinees
+  var filterExaminees = function filterExaminees(search, date, sort) {
+    var filtered = [].concat(initialExaminees);
+    if (search) {
+      filtered = filtered.filter(function (examinee) {
+        return examinee.name.toLowerCase().includes(search.toLowerCase()) || examinee.email.toLowerCase().includes(search.toLowerCase());
+      });
+    }
+    if (date) {
+      filtered = filtered.filter(function (examinee) {
+        return moment__WEBPACK_IMPORTED_MODULE_20___default()(examinee.examDate).isSame(date, "day");
+      });
+    }
+    if (sort !== "none") {
+      filtered.sort(function (a, b) {
+        return sort === "asc" ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name);
+      });
+    }
+    filtered = filtered.map(function (f) {
+      var existing = examinees.find(function (a) {
+        return a.key === f.key;
+      });
+      return _objectSpread(_objectSpread({}, f), {}, {
+        selected: existing ? existing.selected : false
+      });
+    });
+    setExaminees(filtered);
+  };
+
+  // Handle archive single examinee
+  var handleArchive = function handleArchive(examinee) {
+    setExaminees(examinees.filter(function (e) {
+      return e.key !== examinee.key;
+    }));
+    setArchivedExaminees([].concat(_toConsumableArray(archivedExaminees), [_objectSpread(_objectSpread({}, examinee), {}, {
+      selected: false
+    })]));
+  };
+
+  // Show archive confirmation modal
+  var showArchiveModal = function showArchiveModal() {
+    setIsArchiveModalVisible(true);
+  };
+
+  // Handle archive all selected
+  var handleArchiveAll = function handleArchiveAll() {
+    var selectedExaminees = examinees.filter(function (e) {
+      return e.selected;
+    });
+    setExaminees(examinees.filter(function (e) {
+      return !e.selected;
+    }));
+    setArchivedExaminees([].concat(_toConsumableArray(archivedExaminees), _toConsumableArray(selectedExaminees.map(function (e) {
+      return _objectSpread(_objectSpread({}, e), {}, {
+        selected: false
+      });
+    }))));
+    setIsArchiveModalVisible(false);
+  };
+
+  // Handle restore examinee
+  var handleRestore = function handleRestore(examinee) {
+    setArchivedExaminees(archivedExaminees.filter(function (e) {
+      return e.key !== examinee.key;
+    }));
+    setExaminees([].concat(_toConsumableArray(examinees), [_objectSpread(_objectSpread({}, examinee), {}, {
+      selected: false
+    })]));
+  };
+
+  // Show add examinee modal
+  var showAddModal = function showAddModal() {
+    setIsAddModalVisible(true);
+    form.resetFields();
+  };
+
+  // Show edit examinee modal
+  var showEditModal = function showEditModal(examinee) {
+    setEditingExaminee(examinee);
+    setIsEditModalVisible(true);
+    form.setFieldsValue(_objectSpread(_objectSpread({}, examinee), {}, {
+      examDate: moment__WEBPACK_IMPORTED_MODULE_20___default()(examinee.examDate)
+    }));
+  };
+
+  // Cancel add modal
+  var handleAddCancel = function handleAddCancel() {
+    setIsAddModalVisible(false);
+    form.resetFields();
+  };
+
+  // Cancel edit modal
+  var handleEditCancel = function handleEditCancel() {
+    setIsEditModalVisible(false);
+    setEditingExaminee(null);
+    form.resetFields();
+  };
+
+  // Confirm add examinee
+  var handleAddConfirm = function handleAddConfirm(values) {
+    var newExaminee = _objectSpread(_objectSpread({
+      key: generateUniqueKey()
+    }, values), {}, {
+      examDate: moment__WEBPACK_IMPORTED_MODULE_20___default()(values.examDate).format("YYYY-MM-DD"),
+      selected: false
+    });
+    setExaminees([].concat(_toConsumableArray(examinees), [newExaminee]));
+    setIsAddModalVisible(false);
+    form.resetFields();
+  };
+
+  // Confirm edit examinee
+  var handleEditConfirm = function handleEditConfirm(values) {
+    var updatedExaminees = examinees.map(function (e) {
+      return e.key === editingExaminee.key ? _objectSpread(_objectSpread(_objectSpread({}, e), values), {}, {
+        examDate: moment__WEBPACK_IMPORTED_MODULE_20___default()(values.examDate).format("YYYY-MM-DD")
+      }) : e;
+    });
+    setExaminees(updatedExaminees);
+    setIsEditModalVisible(false);
+    setEditingExaminee(null);
+    form.resetFields();
+  };
+
+  // Check if any examinees are selected
+  var hasSelected = examinees.some(function (examinee) {
+    return examinee.selected;
+  });
+
+  // Table columns for main table
+  var columns = [{
+    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+      onChange: function onChange(e) {
+        return handleCheckAll(e.target.checked);
+      }
+    }),
+    key: "select",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+        checked: record.selected,
+        onChange: function onChange(e) {
+          return handleCheckboxChange(record.key, e.target.checked);
+        }
+      });
+    },
+    width: 50
+  }, {
+    title: "Actions",
+    key: "actions",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faEdit
+          }),
+          onClick: function onClick() {
+            return showEditModal(record);
+          }
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
+          }),
+          onClick: function onClick() {
+            return handleArchive(record);
+          }
+        })]
+      });
+    },
+    width: 100
+  }, {
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
+  }, {
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
+  }, {
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
+  }, {
+    title: "Exam Date",
+    dataIndex: "examDate",
+    key: "examDate"
+  }];
+
+  // Table columns for archive view
+  var archiveColumns = [{
+    title: "Actions",
+    key: "actions",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        type: "link",
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faUndo
+        }),
+        onClick: function onClick() {
+          return handleRestore(record);
+        }
+      });
+    },
+    width: 100
+  }, {
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
+  }, {
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
+  }, {
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
+  }, {
+    title: "Exam Date",
+    dataIndex: "examDate",
+    key: "examDate"
+  }];
+
+  // Form for adding or editing examinee
+  var renderExamineeForm = function renderExamineeForm() {
+    var isEdit = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+      form: form,
+      layout: "vertical",
+      onFinish: isEdit ? handleEditConfirm : handleAddConfirm,
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+        name: "name",
+        label: "Name",
+        rules: [{
+          required: true,
+          message: "Please enter the name"
+        }],
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+          placeholder: "Enter name"
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+        name: "email",
+        label: "Email",
+        rules: [{
+          required: true,
+          message: "Please enter the email",
+          type: "email"
+        }],
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+          placeholder: "Enter email"
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+        name: "timeSlot",
+        label: "Time Slot",
+        rules: [{
+          required: true,
+          message: "Please select a time slot"
+        }],
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          placeholder: "Select time slot",
+          children: timeSlots.map(function (slot) {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+              value: slot,
+              children: slot
+            }, slot);
+          })
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+        name: "examDate",
+        label: "Exam Date",
+        rules: [{
+          required: true,
+          message: "Please select an exam date"
+        }],
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {})
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            type: "primary",
+            htmlType: "submit",
+            children: "Confirm"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            onClick: isEdit ? handleEditCancel : handleAddCancel,
+            children: "Back"
+          })]
+        })
+      })]
+    });
+  };
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+    style: {
+      minHeight: "100vh"
+    },
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Sider, {
+      trigger: null,
+      collapsible: true,
+      collapsed: collapsed,
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_19__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Header, {
+        style: {
+          padding: 0,
+          background: colorBgContainer
+        },
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "text",
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_14__["default"], {}),
+          onClick: function onClick() {
+            return setCollapsed(!collapsed);
+          },
+          style: {
+            fontSize: "16px",
+            width: 64,
+            height: 64
+          }
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Content, {
+        style: {
+          margin: "24px 16px",
+          padding: 24,
+          minHeight: 280,
+          background: colorBgContainer,
+          borderRadius: borderRadiusLG
+        },
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Title, {
+          level: 3,
+          children: "Examinee Management"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+            style: {
+              marginBottom: 16,
+              width: "100%",
+              justifyContent: "space-between"
+            },
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
+                placeholder: "Search examinees",
+                value: searchText,
+                onChange: function onChange(e) {
+                  return handleSearch(e.target.value);
+                },
+                style: {
+                  width: 200
+                }
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                onChange: handleDateFilter,
+                placeholder: "Filter by Exam Date"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+                defaultValue: "none",
+                style: {
+                  width: 120
+                },
+                onChange: handleSort,
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                  value: "none",
+                  children: "Sort"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                  value: "asc",
+                  children: "A-Z"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
+                  value: "desc",
+                  children: "Z-A"
+                })]
+              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "link",
+                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
+                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
+                }),
+                onClick: showArchiveModal,
+                className: "archive-all-button"
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                onClick: showAddModal,
+                className: "add-button",
+                children: "Add Examinee"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                onClick: function onClick() {
+                  return setIsArchiveViewModalVisible(true);
+                },
+                className: "archive-button",
+                children: "Archive View"
+              })]
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+            columns: columns,
+            dataSource: examinees,
+            pagination: {
+              pageSize: 10
+            },
+            size: "small"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+            title: "Confirm Archive",
+            open: isArchiveModalVisible,
+            onOk: handleArchiveAll,
+            onCancel: function onCancel() {
+              return setIsArchiveModalVisible(false);
+            },
+            okText: "Yes",
+            cancelText: "No",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("p", {
+              children: "Are you sure you want to archive all selected examinees?"
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+            title: "Archived Examinees",
+            open: isArchiveViewModalVisible,
+            onCancel: function onCancel() {
+              return setIsArchiveViewModalVisible(false);
+            },
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              onClick: function onClick() {
+                return setIsArchiveViewModalVisible(false);
+              },
+              children: "Close"
+            }, "close")],
+            width: 800,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+              columns: archiveColumns,
+              dataSource: archivedExaminees,
+              pagination: {
+                pageSize: 10
+              },
+              size: "small"
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+            title: "Add New Examinee",
+            open: isAddModalVisible,
+            onCancel: handleAddCancel,
+            footer: null,
+            width: 600,
+            children: renderExamineeForm(false)
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+            title: "Edit Examinee",
+            open: isEditModalVisible,
+            onCancel: handleEditCancel,
+            footer: null,
+            width: 600,
+            children: renderExamineeForm(true)
+          })]
+        })]
+      })]
+    })]
+  });
+};
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ExamineeManagement);
 
 /***/ }),
 
@@ -283096,19 +279261,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/radio/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var react_calendar__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! react-calendar */ "./node_modules/react-calendar/dist/esm/index.js");
-/* harmony import */ var _sass_applicationForm_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../sass/applicationForm.scss */ "./resources/sass/applicationForm.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_6__);
+Object(function webpackMissingModule() { var e = new Error("Cannot find module '../css/applicationForm.scss'"); e.code = 'MODULE_NOT_FOUND'; throw e; }());
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
@@ -283125,16 +279285,14 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
- // <-- correct
+ // Adjusted path assuming SCSS is in resources/css/
 
-
-var Title = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Title,
-  Text = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Text;
-var Option = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Option;
+var Title = antd__WEBPACK_IMPORTED_MODULE_5__["default"].Title;
+var Option = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Option;
 var ApplicationForm = function ApplicationForm() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
-      fullName: '',
-      gmail: '',
+      fullName: "",
+      gmail: "",
       courses: [],
       selectedDate: null,
       selectedTime: null
@@ -283150,42 +279308,60 @@ var ApplicationForm = function ApplicationForm() {
     _useState6 = _slicedToArray(_useState5, 2),
     modalDate = _useState6[0],
     setModalDate = _useState6[1];
-  var courses = ['Accountancy', 'Arts and Sciences', 'Business Administration', 'Criminal Justice Education', 'Computer Studies', 'Engineering and Technology', 'Nursing', 'Teacher Education'];
+  var courses = ["Accountancy", "Arts and Sciences", "Business Administration", "Criminal Justice Education", "Computer Studies", "Engineering and Technology", "Nursing", "Teacher Education", "Information Technology and Systems Management"];
   var availableDates = [{
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-02').toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-02").toDate(),
     available: true
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-03').toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-03").toDate(),
     available: true
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-04').toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-04").toDate(),
     available: false
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-05').toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-05").toDate(),
     available: false
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-06').toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-06").toDate(),
     available: false
   }];
   var timeSlots = [{
-    time: '9:00 AM - 12:00 PM',
+    time: "9:00 AM - 12:00 PM",
     available: true
   }, {
-    time: '1:00 PM - 3:00 PM',
+    time: "1:00 PM - 3:00 PM",
     available: false
   }];
+
+  // Initialize Materialize CSS datepicker
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    var datepickers = document.querySelectorAll(".datepicker");
+    window.M.Datepicker.init(datepickers, {
+      format: "yyyy-mm-dd",
+      minDate: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-01").toDate(),
+      maxDate: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-31").toDate(),
+      onSelect: handleDateSelect,
+      disableDayFn: function disableDayFn(date) {
+        var dateStr = moment__WEBPACK_IMPORTED_MODULE_6___default()(date).format("YYYY-MM-DD");
+        var dateInfo = availableDates.find(function (item) {
+          return moment__WEBPACK_IMPORTED_MODULE_6___default()(item.date).format("YYYY-MM-DD") === dateStr;
+        });
+        return dateInfo && !dateInfo.available;
+      }
+    });
+  }, []);
   var handleFormChange = function handleFormChange(key, value) {
     setFormData(function (prev) {
       return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, key, value));
     });
   };
   var handleDateSelect = function handleDateSelect(date) {
-    var dateStr = moment__WEBPACK_IMPORTED_MODULE_10___default()(date).format('YYYY-MM-DD');
+    var dateStr = moment__WEBPACK_IMPORTED_MODULE_6___default()(date).format("YYYY-MM-DD");
     var dateInfo = availableDates.find(function (item) {
-      return moment__WEBPACK_IMPORTED_MODULE_10___default()(item.date).format('YYYY-MM-DD') === dateStr;
+      return moment__WEBPACK_IMPORTED_MODULE_6___default()(item.date).format("YYYY-MM-DD") === dateStr;
     });
     if (!dateInfo || !dateInfo.available) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('This date is fully booked');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("This date is fully booked");
       return;
     }
     setModalDate(dateStr);
@@ -283196,13 +279372,12 @@ var ApplicationForm = function ApplicationForm() {
     });
     setIsModalOpen(true);
   };
-  var handleTimeSelect = function handleTimeSelect(e) {
-    var time = e.target.value;
+  var handleTimeSelect = function handleTimeSelect(time) {
     var slot = timeSlots.find(function (s) {
       return s.time === time;
     });
     if (!slot || !slot.available) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('This time slot is full');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("This time slot is full");
       return;
     }
     setFormData(function (prev) {
@@ -283210,7 +279385,7 @@ var ApplicationForm = function ApplicationForm() {
         selectedTime: time
       });
     });
-    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success('Time slot selected successfully');
+    antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Time slot selected successfully");
   };
   var handleSubmit = function handleSubmit() {
     var fullName = formData.fullName,
@@ -283219,183 +279394,155 @@ var ApplicationForm = function ApplicationForm() {
       selectedDate = formData.selectedDate,
       selectedTime = formData.selectedTime;
     if (!fullName.trim()) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Full Name is required');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Full Name is required");
       return;
     }
     if (!gmail.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Please enter a valid Gmail address');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please enter a valid Gmail address");
       return;
     }
     if (courses.length === 0) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Please select at least one course');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please select at least one course");
       return;
     }
     if (!selectedDate || !selectedTime) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Please select a date and time');
+      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please select a date and time");
       return;
     }
-    console.log('Form submitted:', formData);
-    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success('Application submitted successfully');
+    console.log("Form submitted:", formData);
+    antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Application submitted successfully");
     setIsModalOpen(false);
   };
-  var tileClassName = function tileClassName(_ref) {
-    var date = _ref.date,
-      view = _ref.view;
-    if (view === 'month') {
-      var dateStr = moment__WEBPACK_IMPORTED_MODULE_10___default()(date).format('YYYY-MM-DD');
-      var dateInfo = availableDates.find(function (item) {
-        return moment__WEBPACK_IMPORTED_MODULE_10___default()(item.date).format('YYYY-MM-DD') === dateStr;
-      });
-      if (dateInfo) {
-        return dateInfo.available ? 'available' : 'unavailable';
-      }
-    }
-    return null;
-  };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
     className: "application-form-container",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
       className: "header-container",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("img", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
         src: "/logo.svg",
         alt: "FSUU Logo",
         className: "logo"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Title, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
         level: 1,
         className: "centered-title",
         children: "FATHER SATURNINO URIOS UNIVERSITY"
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-      title: "Application Form",
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
       className: "form-card",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-        direction: "vertical",
-        size: "middle",
-        style: {
-          width: '100%'
-        },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+        className: "card-header",
+        children: "Application Form"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        className: "form-content",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
-            children: "Full Name (Please provide your complete legal name as per official records)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-            placeholder: "Enter your full name",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
+            className: "form-label",
+            children: "FULL NAME"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            placeholder: "ENTER YOUR FULL NAME",
             value: formData.fullName,
             onChange: function onChange(e) {
-              return handleFormChange('fullName', e.target.value);
+              return handleFormChange("fullName", e.target.value);
             },
-            size: "large"
+            className: "form-input"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
-            children: "Gmail Address (Please enter your active Gmail address for official correspondence)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-            placeholder: "Enter your Gmail address",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
+            className: "form-label",
+            children: "GMAIL ADDRESS"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            placeholder: "ENTER YOUR GMAIL ADDRESS",
             value: formData.gmail,
             onChange: function onChange(e) {
-              return handleFormChange('gmail', e.target.value);
+              return handleFormChange("gmail", e.target.value);
             },
-            size: "large"
+            className: "form-input"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
-            children: "Top 3 Courses (Select up to three preferred courses of study)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
+            className: "form-label",
+            children: "TOP 3 COURSES"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
             mode: "multiple",
             placeholder: "Select up to 3 courses",
             value: formData.courses,
             onChange: function onChange(value) {
-              return handleFormChange('courses', value);
+              return handleFormChange("courses", value);
             },
             maxTagCount: 3,
-            style: {
-              width: '100%'
+            className: "form-select",
+            dropdownStyle: {
+              minWidth: "300px"
             },
-            size: "large",
             children: courses.map(function (course) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Option, {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Option, {
                 value: course,
                 disabled: formData.courses.length >= 3 && !formData.courses.includes(course),
                 children: course
               }, course);
             })
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
-            children: "Preferred Exam Date (Select your preferred examination date)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(react_calendar__WEBPACK_IMPORTED_MODULE_11__["default"], {
-            onClickDay: handleDateSelect,
-            tileClassName: tileClassName,
-            defaultValue: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-02').toDate(),
-            minDate: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-01').toDate(),
-            maxDate: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-31').toDate(),
-            className: "custom-calendar"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
+            className: "form-label",
+            children: "PREFERRED EXAM DATE"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("input", {
+            type: "text",
+            className: "form-input datepicker",
+            placeholder: "Select your preferred examination date"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
             className: "availability-legend",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
+              className: "legend-item",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                 className: "legend-indicator available"
-              }), " Available - green (clickable)"]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+              }), "Available - Green"]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
+              className: "legend-item",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                 className: "legend-indicator unavailable"
-              }), " Slot Full - Red (not clickable)"]
+              }), "Slot Full - Red"]
             })]
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: "primary",
-          onClick: handleSubmit,
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           className: "submit-button",
-          style: {
-            margin: '0 auto',
-            display: 'block'
-          },
-          children: "Submit"
+          onClick: handleSubmit,
+          children: "SUBMIT"
         })]
-      })
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-      title: "Available Time Slots for ".concat(modalDate ? moment__WEBPACK_IMPORTED_MODULE_10___default()(modalDate).format('MMM D, YYYY') : ''),
-      open: isModalOpen,
-      onCancel: function onCancel() {
-        return setIsModalOpen(false);
-      },
-      footer: null,
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-        direction: "vertical",
-        size: "middle",
-        style: {
-          width: '100%'
-        },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"].Group, {
-          onChange: handleTimeSelect,
-          value: formData.selectedTime,
+      })]
+    }), isModalOpen && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+      className: "modal-overlay",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        className: "modal-content",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+          className: "modal-header",
+          children: ["Available Time Slots for", " ", modalDate ? moment__WEBPACK_IMPORTED_MODULE_6___default()(modalDate).format("MMM D, YYYY") : ""]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+          className: "modal-body",
           children: timeSlots.map(function (slot) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-              value: slot.time,
-              disabled: !slot.available,
-              style: {
-                display: 'block',
-                marginBottom: '10px',
-                color: slot.available ? '#52c41a' : '#ff4d4f'
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+              className: "time-slot ".concat(slot.available ? "available" : "unavailable"),
+              onClick: function onClick() {
+                return slot.available && handleTimeSelect(slot.time);
               },
-              children: [slot.time, " ", slot.available ? '' : '(Full Slot)']
+              children: [slot.time, " ", slot.available ? "" : "(Full Slot)"]
             }, slot.time);
           })
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-        type: "primary",
-        onClick: handleSubmit,
-        style: {
-          marginTop: '20px',
-          marginLeft: 'auto',
-          marginRight: 'auto',
-          display: 'block'
-        },
-        children: "Confirm Appointment"
-      })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          className: "modal-button",
+          onClick: handleSubmit,
+          children: "Confirm Appointment"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          className: "modal-close-button",
+          onClick: function onClick() {
+            return setIsModalOpen(false);
+          },
+          children: "Close"
+        })]
+      })
     })]
   });
 };
@@ -284999,7 +281146,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
 /* harmony import */ var _Login__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./Login */ "./resources/js/components/Login.js");
 /* harmony import */ var _Admin_Dashboard__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./Admin/Dashboard */ "./resources/js/components/Admin/Dashboard.js");
-/* harmony import */ var _Admin_ApplicantManagement__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./Admin/ApplicantManagement */ "./resources/js/components/Admin/ApplicantManagement.js");
+/* harmony import */ var _Admin_examineeManagement__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./Admin/examineeManagement */ "./resources/js/components/Admin/examineeManagement.js");
 /* harmony import */ var _Admin_QuestionManagement__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./Admin/QuestionManagement */ "./resources/js/components/Admin/QuestionManagement.js");
 /* harmony import */ var _Admin_ExamResults__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./Admin/ExamResults */ "./resources/js/components/Admin/ExamResults.js");
 /* harmony import */ var _Admin_ProctorAssignment__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./Admin/ProctorAssignment */ "./resources/js/components/Admin/ProctorAssignment.js");
@@ -285042,8 +281189,8 @@ function Routers() {
           path: "/admin/dashboard",
           element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(_Admin_Dashboard__WEBPACK_IMPORTED_MODULE_4__["default"], {})
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
-          path: "/admin/applicants",
-          element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(_Admin_ApplicantManagement__WEBPACK_IMPORTED_MODULE_5__["default"], {})
+          path: "/admin/examinees",
+          element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(_Admin_examineeManagement__WEBPACK_IMPORTED_MODULE_5__["default"], {})
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(react_router_dom__WEBPACK_IMPORTED_MODULE_2__.Route, {
           path: "/admin/questions",
           element: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_16__.jsx)(_Admin_QuestionManagement__WEBPACK_IMPORTED_MODULE_6__["default"], {})
@@ -285109,12 +281256,16 @@ function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.
 function _asyncToGenerator(n) { return function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }; }
 
 
+ // Added useLocation
 
 
 
-
-var Sidebar = function Sidebar() {
+var Sidebar = function Sidebar(_ref) {
+  var _items$find;
+  var collapsed = _ref.collapsed;
   var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_9__.useNavigate)();
+  var location = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_9__.useLocation)(); // Get current route
+
   var items = [{
     key: "1",
     icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_2__["default"], {}),
@@ -285123,12 +281274,12 @@ var Sidebar = function Sidebar() {
   }, {
     key: "2",
     icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_8__["default"], {}),
-    label: "Applicant Management",
-    to: "/admin/applicants"
+    label: "Examinee ",
+    to: "/admin/examinees"
   }, {
     key: "3",
     icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_3__["default"], {}),
-    label: "Question Management",
+    label: "Question ",
     to: "/admin/questions"
   }, {
     key: "4",
@@ -285143,7 +281294,7 @@ var Sidebar = function Sidebar() {
   }, {
     key: "6",
     icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_5__["default"], {}),
-    label: "Report & Analytics",
+    label: "Reports",
     to: "/admin/reports"
   }, {
     key: "7",
@@ -285151,8 +281302,13 @@ var Sidebar = function Sidebar() {
     label: "System Settings",
     to: "/admin/settings"
   }];
+
+  // Find the menu item that matches the current route
+  var selectedKey = ((_items$find = items.find(function (item) {
+    return item.to === location.pathname;
+  })) === null || _items$find === void 0 ? void 0 : _items$find.key) || "1";
   var handleLogout = /*#__PURE__*/function () {
-    var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
+    var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
       var _t;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.p = _context.n) {
@@ -285182,7 +281338,7 @@ var Sidebar = function Sidebar() {
       }, _callee, null, [[0, 2]]);
     }));
     return function handleLogout() {
-      return _ref.apply(this, arguments);
+      return _ref2.apply(this, arguments);
     };
   }();
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsxs)("div", {
@@ -285194,14 +281350,18 @@ var Sidebar = function Sidebar() {
       }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
         theme: "dark",
         mode: "inline",
-        defaultSelectedKeys: ["1"],
+        selectedKeys: [selectedKey] // Use dynamic selectedKeys
+        ,
         items: items,
-        onClick: function onClick(_ref2) {
-          var key = _ref2.key;
+        onClick: function onClick(_ref3) {
+          var key = _ref3.key;
           var item = items.find(function (i) {
             return i.key === key;
           });
-          if (item && item.to) navigate(item.to);
+          if (item !== null && item !== void 0 && item.to) navigate(item.to);
+        },
+        style: {
+          flex: 1
         }
       })]
     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)("div", {
@@ -285210,7 +281370,7 @@ var Sidebar = function Sidebar() {
         icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_12__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_4__["default"], {}),
         className: "logout-button",
         onClick: handleLogout,
-        children: "Logout"
+        children: !collapsed && "Logout"
       })
     })]
   });
@@ -285241,36 +281401,6 @@ var api = axios__WEBPACK_IMPORTED_MODULE_0__["default"].create({
   }
 });
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (api);
-
-/***/ }),
-
-/***/ "./resources/sass/Admin/applicantManagement.scss":
-/*!*******************************************************!*\
-  !*** ./resources/sass/Admin/applicantManagement.scss ***!
-  \*******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicantManagement_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !!../../../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!../../../node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!../../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./applicantManagement.scss */ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/applicantManagement.scss");
-
-            
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicantManagement_scss__WEBPACK_IMPORTED_MODULE_1__["default"], options);
-
-
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicantManagement_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
 
 /***/ }),
 
@@ -285331,6 +281461,36 @@ var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js
 
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_examResults_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
+
+/***/ }),
+
+/***/ "./resources/sass/Admin/examineeManagement.scss":
+/*!******************************************************!*\
+  !*** ./resources/sass/Admin/examineeManagement.scss ***!
+  \******************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_examineeManagement_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !!../../../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!../../../node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!../../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./examineeManagement.scss */ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/Admin/examineeManagement.scss");
+
+            
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_examineeManagement_scss__WEBPACK_IMPORTED_MODULE_1__["default"], options);
+
+
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_examineeManagement_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
 
 /***/ }),
 
@@ -285644,36 +281804,6 @@ var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js
 __webpack_require__.r(__webpack_exports__);
 // extracted by mini-css-extract-plugin
 
-
-/***/ }),
-
-/***/ "./resources/sass/applicationForm.scss":
-/*!*********************************************!*\
-  !*** ./resources/sass/applicationForm.scss ***!
-  \*********************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
-/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicationForm_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !!../../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!../../node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./applicationForm.scss */ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/applicationForm.scss");
-
-            
-
-var options = {};
-
-options.insert = "head";
-options.singleton = false;
-
-var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicationForm_scss__WEBPACK_IMPORTED_MODULE_1__["default"], options);
-
-
-
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicationForm_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
 
 /***/ }),
 

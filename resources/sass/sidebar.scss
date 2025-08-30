@@ -1,50 +1,57 @@
 .sidebar-container {
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
-  background: #001529;
-  justify-content: space-between;
-
-  .menu-container {
     display: flex;
     flex-direction: column;
-    flex-grow: 1;
-  }
-
-  .logo {
-    height: 64px;
-    margin: 16px;
-    background: rgba(255, 255, 255, 0.2);
-  }
-
-  .ant-menu-dark {
+    height: 100vh;
     background: #001529;
-    flex-grow: 1;
-  }
+    position: fixed; /* Make sidebar fixed */
+    top: 0;
+    left: 0;
+    width: 200px; /* Default width when not collapsed */
+    transition: width 0.2s; /* Smooth transition for collapse */
+    z-index: 1000; /* Ensure sidebar stays above content */
 
-  .bottom-buttons {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 16px;
-  }
-
-  .logout-button {
-    margin: 4px 16px;
-    background-color: #ff4d4f;
-    border: none;
-    color: #fff;
-    font-size: 14px;
-    text-align: left;
-    padding-left: 24px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    position: sticky;
-    bottom: 16px;
-
-    &:hover {
-      background-color: #d9363e !important;
-      color: #fff !important;
+    &.collapsed {
+        width: 80px; /* Width when collapsed */
     }
-  }
+
+    .menu-container {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        overflow-y: auto; /* Allow scrolling if menu items overflow */
+    }
+
+    .logo {
+        height: 64px;
+        margin: 16px;
+        background: rgba(255, 255, 255, 0.2);
+    }
+
+    .ant-menu-dark {
+        background: #001529;
+        flex-grow: 1;
+    }
+
+    .bottom-buttons {
+        padding: 16px;
+        background: #001529;
+    }
+
+    .logout-button {
+        background-color: #ff4d4f;
+        border: none;
+        color: #fff;
+        font-size: 14px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: flex-start;
+        padding-left: 24px;
+
+        &:hover {
+            background-color: #d9363e !important;
+            color: #fff !important;
+        }
+    }
 }

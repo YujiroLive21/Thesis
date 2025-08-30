@@ -2,7 +2,7 @@ import ReactDOM from "react-dom";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Login from "./Login";
 import Dashboard from "./Admin/Dashboard";
-import ApplicantManagement from "./Admin/ApplicantManagement";
+import ExamineeManagement from "./Admin/examineeManagement";
 import QuestionManagement from "./Admin/QuestionManagement";
 import ExamResults from "./Admin/ExamResults";
 import ProctorAssignment from "./Admin/ProctorAssignment";
@@ -23,8 +23,8 @@ export default function Routers() {
                 <Route element={<ProtectedRoute />}>
                     <Route path="/admin/dashboard" element={<Dashboard />} />
                     <Route
-                        path="/admin/applicants"
-                        element={<ApplicantManagement />}
+                        path="/admin/examinees"
+                        element={<ExamineeManagement />}
                     />
                     <Route
                         path="/admin/questions"

@@ -1,199 +1,246 @@
-import React, { useState } from 'react';
-import { Card, Input, Select, Button, Space, Typography, Modal, Radio, message } from 'antd';
-import { CheckCircleOutlined, CloseCircleOutlined } from '@ant-design/icons';
-import moment from 'moment';
-import Calendar from 'react-calendar'; // <-- correct
-import '../../sass/applicationForm.scss';
+import React, { useState, useEffect } from "react";
+import { Button, Input, Select, message, Typography } from "antd";
+import { CheckCircleOutlined, CloseCircleOutlined } from "@ant-design/icons";
+import moment from "moment";
+import "../css/applicationForm.scss"; // Adjusted path assuming SCSS is in resources/css/
 
-const { Title, Text } = Typography;
+const { Title } = Typography;
 const { Option } = Select;
 
 const ApplicationForm = () => {
-  const [formData, setFormData] = useState({
-    fullName: '',
-    gmail: '',
-    courses: [],
-    selectedDate: null,
-    selectedTime: null,
-  });
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [modalDate, setModalDate] = useState(null);
+    const [formData, setFormData] = useState({
+        fullName: "",
+        gmail: "",
+        courses: [],
+        selectedDate: null,
+        selectedTime: null,
+    });
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [modalDate, setModalDate] = useState(null);
 
-  const courses = [
-    'Accountancy',
-    'Arts and Sciences',
-    'Business Administration',
-    'Criminal Justice Education',
-    'Computer Studies',
-    'Engineering and Technology',
-    'Nursing',
-    'Teacher Education',
-  ];
+    const courses = [
+        "Accountancy",
+        "Arts and Sciences",
+        "Business Administration",
+        "Criminal Justice Education",
+        "Computer Studies",
+        "Engineering and Technology",
+        "Nursing",
+        "Teacher Education",
+        "Information Technology and Systems Management",
+    ];
 
-  const availableDates = [
-    { date: moment('2025-08-02').toDate(), available: true },
-    { date: moment('2025-08-03').toDate(), available: true },
-    { date: moment('2025-08-04').toDate(), available: false },
-    { date: moment('2025-08-05').toDate(), available: false },
-    { date: moment('2025-08-06').toDate(), available: false },
-  ];
+    const availableDates = [
+        { date: moment("2025-08-02").toDate(), available: true },
+        { date: moment("2025-08-03").toDate(), available: true },
+        { date: moment("2025-08-04").toDate(), available: false },
+        { date: moment("2025-08-05").toDate(), available: false },
+        { date: moment("2025-08-06").toDate(), available: false },
+    ];
 
-  const timeSlots = [
-    { time: '9:00 AM - 12:00 PM', available: true },
-    { time: '1:00 PM - 3:00 PM', available: false },
-  ];
+    const timeSlots = [
+        { time: "9:00 AM - 12:00 PM", available: true },
+        { time: "1:00 PM - 3:00 PM", available: false },
+    ];
 
-  const handleFormChange = (key, value) => {
-    setFormData((prev) => ({ ...prev, [key]: value }));
-  };
+    // Initialize Materialize CSS datepicker
+    useEffect(() => {
+        const datepickers = document.querySelectorAll(".datepicker");
+        window.M.Datepicker.init(datepickers, {
+            format: "yyyy-mm-dd",
+            minDate: moment("2025-08-01").toDate(),
+            maxDate: moment("2025-08-31").toDate(),
+            onSelect: handleDateSelect,
+            disableDayFn: (date) => {
+                const dateStr = moment(date).format("YYYY-MM-DD");
+                const dateInfo = availableDates.find(
+                    (item) => moment(item.date).format("YYYY-MM-DD") === dateStr
+                );
+                return dateInfo && !dateInfo.available;
+            },
+        });
+    }, []);
 
-  const handleDateSelect = (date) => {
-    const dateStr = moment(date).format('YYYY-MM-DD');
-    const dateInfo = availableDates.find((item) => moment(item.date).format('YYYY-MM-DD') === dateStr);
-    if (!dateInfo || !dateInfo.available) {
-      message.error('This date is fully booked');
-      return;
-    }
-    setModalDate(dateStr);
-    setFormData((prev) => ({ ...prev, selectedDate: dateStr }));
-    setIsModalOpen(true);
-  };
+    const handleFormChange = (key, value) => {
+        setFormData((prev) => ({ ...prev, [key]: value }));
+    };
 
-  const handleTimeSelect = (e) => {
-    const time = e.target.value;
-    const slot = timeSlots.find((s) => s.time === time);
-    if (!slot || !slot.available) {
-      message.error('This time slot is full');
-      return;
-    }
-    setFormData((prev) => ({ ...prev, selectedTime: time }));
-    message.success('Time slot selected successfully');
-  };
+    const handleDateSelect = (date) => {
+        const dateStr = moment(date).format("YYYY-MM-DD");
+        const dateInfo = availableDates.find(
+            (item) => moment(item.date).format("YYYY-MM-DD") === dateStr
+        );
+        if (!dateInfo || !dateInfo.available) {
+            message.error("This date is fully booked");
+            return;
+        }
+        setModalDate(dateStr);
+        setFormData((prev) => ({ ...prev, selectedDate: dateStr }));
+        setIsModalOpen(true);
+    };
 
-  const handleSubmit = () => {
-    const { fullName, gmail, courses, selectedDate, selectedTime } = formData;
-    if (!fullName.trim()) {
-      message.error('Full Name is required');
-      return;
-    }
-    if (!gmail.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
-      message.error('Please enter a valid Gmail address');
-      return;
-    }
-    if (courses.length === 0) {
-      message.error('Please select at least one course');
-      return;
-    }
-    if (!selectedDate || !selectedTime) {
-      message.error('Please select a date and time');
-      return;
-    }
-    console.log('Form submitted:', formData);
-    message.success('Application submitted successfully');
-    setIsModalOpen(false);
-  };
+    const handleTimeSelect = (time) => {
+        const slot = timeSlots.find((s) => s.time === time);
+        if (!slot || !slot.available) {
+            message.error("This time slot is full");
+            return;
+        }
+        setFormData((prev) => ({ ...prev, selectedTime: time }));
+        message.success("Time slot selected successfully");
+    };
 
-  const tileClassName = ({ date, view }) => {
-    if (view === 'month') {
-      const dateStr = moment(date).format('YYYY-MM-DD');
-      const dateInfo = availableDates.find((item) => moment(item.date).format('YYYY-MM-DD') === dateStr);
-      if (dateInfo) {
-        return dateInfo.available ? 'available' : 'unavailable';
-      }
-    }
-    return null;
-  };
+    const handleSubmit = () => {
+        const { fullName, gmail, courses, selectedDate, selectedTime } =
+            formData;
+        if (!fullName.trim()) {
+            message.error("Full Name is required");
+            return;
+        }
+        if (!gmail.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
+            message.error("Please enter a valid Gmail address");
+            return;
+        }
+        if (courses.length === 0) {
+            message.error("Please select at least one course");
+            return;
+        }
+        if (!selectedDate || !selectedTime) {
+            message.error("Please select a date and time");
+            return;
+        }
+        console.log("Form submitted:", formData);
+        message.success("Application submitted successfully");
+        setIsModalOpen(false);
+    };
 
-  return (
-    <div className="application-form-container">
-      <div className="header-container">
-        <img src="/logo.svg" alt="FSUU Logo" className="logo" />
-        <Title level={1} className="centered-title">FATHER SATURNINO URIOS UNIVERSITY</Title>
-      </div>
-      <Card title="Application Form" className="form-card">
-        <Space direction="vertical" size="middle" style={{ width: '100%' }}>
-          <div className="form-item">
-            <Text>Full Name (Please provide your complete legal name as per official records)</Text>
-            <Input
-              placeholder="Enter your full name"
-              value={formData.fullName}
-              onChange={(e) => handleFormChange('fullName', e.target.value)}
-              size="large"
-            />
-          </div>
-          <div className="form-item">
-            <Text>Gmail Address (Please enter your active Gmail address for official correspondence)</Text>
-            <Input
-              placeholder="Enter your Gmail address"
-              value={formData.gmail}
-              onChange={(e) => handleFormChange('gmail', e.target.value)}
-              size="large"
-            />
-          </div>
-          <div className="form-item">
-            <Text>Top 3 Courses (Select up to three preferred courses of study)</Text>
-            <Select
-              mode="multiple"
-              placeholder="Select up to 3 courses"
-              value={formData.courses}
-              onChange={(value) => handleFormChange('courses', value)}
-              maxTagCount={3}
-              style={{ width: '100%' }}
-              size="large"
-            >
-              {courses.map((course) => (
-                <Option key={course} value={course} disabled={formData.courses.length >= 3 && !formData.courses.includes(course)}>
-                  {course}
-                </Option>
-              ))}
-            </Select>
-          </div>
-          <div className="form-item">
-            <Text>Preferred Exam Date (Select your preferred examination date)</Text>
-            <Calendar
-              onClickDay={handleDateSelect}
-              tileClassName={tileClassName}
-              defaultValue={moment('2025-08-02').toDate()}
-              minDate={moment('2025-08-01').toDate()}
-              maxDate={moment('2025-08-31').toDate()}
-              className="custom-calendar"
-            />
-            <div className="availability-legend">
-              <Text><span className="legend-indicator available"></span> Available - green (clickable)</Text>
-              <Text><span className="legend-indicator unavailable"></span> Slot Full - Red (not clickable)</Text>
+    return (
+        <div className="application-form-container">
+            <div className="header-container">
+                <img src="/logo.svg" alt="FSUU Logo" className="logo" />
+                <Title level={1} className="centered-title">
+                    FATHER SATURNINO URIOS UNIVERSITY
+                </Title>
             </div>
-          </div>
-          <Button type="primary" onClick={handleSubmit} className="submit-button" style={{ margin: '0 auto', display: 'block' }}>
-            Submit
-          </Button>
-        </Space>
-      </Card>
-      <Modal
-        title={`Available Time Slots for ${modalDate ? moment(modalDate).format('MMM D, YYYY') : ''}`}
-        open={isModalOpen}
-        onCancel={() => setIsModalOpen(false)}
-        footer={null}
-      >
-        <Space direction="vertical" size="middle" style={{ width: '100%' }}>
-          <Radio.Group onChange={handleTimeSelect} value={formData.selectedTime}>
-            {timeSlots.map((slot) => (
-              <Radio
-                key={slot.time}
-                value={slot.time}
-                disabled={!slot.available}
-                style={{ display: 'block', marginBottom: '10px', color: slot.available ? '#52c41a' : '#ff4d4f' }}
-              >
-                {slot.time} {slot.available ? '' : '(Full Slot)'}
-              </Radio>
-            ))}
-          </Radio.Group>
-        </Space>
-        <Button type="primary" onClick={handleSubmit} style={{ marginTop: '20px', marginLeft: 'auto', marginRight: 'auto', display: 'block' }}>
-          Confirm Appointment
-        </Button>
-      </Modal>
-    </div>
-  );
+            <div className="form-card">
+                <div className="card-header">Application Form</div>
+                <div className="form-content">
+                    <div className="form-item">
+                        <label className="form-label">FULL NAME</label>
+                        <Input
+                            placeholder="ENTER YOUR FULL NAME"
+                            value={formData.fullName}
+                            onChange={(e) =>
+                                handleFormChange("fullName", e.target.value)
+                            }
+                            className="form-input"
+                        />
+                    </div>
+                    <div className="form-item">
+                        <label className="form-label">GMAIL ADDRESS</label>
+                        <Input
+                            placeholder="ENTER YOUR GMAIL ADDRESS"
+                            value={formData.gmail}
+                            onChange={(e) =>
+                                handleFormChange("gmail", e.target.value)
+                            }
+                            className="form-input"
+                        />
+                    </div>
+                    <div className="form-item">
+                        <label className="form-label">TOP 3 COURSES</label>
+                        <Select
+                            mode="multiple"
+                            placeholder="Select up to 3 courses"
+                            value={formData.courses}
+                            onChange={(value) =>
+                                handleFormChange("courses", value)
+                            }
+                            maxTagCount={3}
+                            className="form-select"
+                            dropdownStyle={{ minWidth: "300px" }}
+                        >
+                            {courses.map((course) => (
+                                <Option
+                                    key={course}
+                                    value={course}
+                                    disabled={
+                                        formData.courses.length >= 3 &&
+                                        !formData.courses.includes(course)
+                                    }
+                                >
+                                    {course}
+                                </Option>
+                            ))}
+                        </Select>
+                    </div>
+                    <div className="form-item">
+                        <label className="form-label">
+                            PREFERRED EXAM DATE
+                        </label>
+                        <input
+                            type="text"
+                            className="form-input datepicker"
+                            placeholder="Select your preferred examination date"
+                        />
+                        <div className="availability-legend">
+                            <span className="legend-item">
+                                <span className="legend-indicator available"></span>
+                                Available - Green
+                            </span>
+                            <span className="legend-item">
+                                <span className="legend-indicator unavailable"></span>
+                                Slot Full - Red
+                            </span>
+                        </div>
+                    </div>
+                    <Button className="submit-button" onClick={handleSubmit}>
+                        SUBMIT
+                    </Button>
+                </div>
+            </div>
+
+            {isModalOpen && (
+                <div className="modal-overlay">
+                    <div className="modal-content">
+                        <div className="modal-header">
+                            Available Time Slots for{" "}
+                            {modalDate
+                                ? moment(modalDate).format("MMM D, YYYY")
+                                : ""}
+                        </div>
+                        <div className="modal-body">
+                            {timeSlots.map((slot) => (
+                                <div
+                                    key={slot.time}
+                                    className={`time-slot ${
+                                        slot.available
+                                            ? "available"
+                                            : "unavailable"
+                                    }`}
+                                    onClick={() =>
+                                        slot.available &&
+                                        handleTimeSelect(slot.time)
+                                    }
+                                >
+                                    {slot.time}{" "}
+                                    {slot.available ? "" : "(Full Slot)"}
+                                </div>
+                            ))}
+                        </div>
+                        <Button className="modal-button" onClick={handleSubmit}>
+                            Confirm Appointment
+                        </Button>
+                        <Button
+                            className="modal-close-button"
+                            onClick={() => setIsModalOpen(false)}
+                        >
+                            Close
+                        </Button>
+                    </div>
+                </div>
+            )}
+        </div>
+    );
 };
 
 export default ApplicationForm;

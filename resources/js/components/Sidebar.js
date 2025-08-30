@@ -8,12 +8,14 @@ import {
     SettingOutlined,
     LogoutOutlined,
 } from "@ant-design/icons";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom"; // Added useLocation
 import axios from "axios";
 import "../../sass/sidebar.scss";
 
-const Sidebar = () => {
+const Sidebar = ({ collapsed }) => {
     const navigate = useNavigate();
+    const location = useLocation(); // Get current route
+
     const items = [
         {
             key: "1",
@@ -24,13 +26,13 @@ const Sidebar = () => {
         {
             key: "2",
             icon: <UserOutlined />,
-            label: "Applicant Management",
-            to: "/admin/applicants",
+            label: "Examinee ",
+            to: "/admin/examinees",
         },
         {
             key: "3",
             icon: <FileTextOutlined />,
-            label: "Question Management",
+            label: "Question ",
             to: "/admin/questions",
         },
         {
@@ -48,7 +50,7 @@ const Sidebar = () => {
         {
             key: "6",
             icon: <MonitorOutlined />,
-            label: "Report & Analytics",
+            label: "Reports",
             to: "/admin/reports",
         },
         {
@@ -58,6 +60,10 @@ const Sidebar = () => {
             to: "/admin/settings",
         },
     ];
+
+    // Find the menu item that matches the current route
+    const selectedKey =
+        items.find((item) => item.to === location.pathname)?.key || "1";
 
     const handleLogout = async () => {
         try {
@@ -89,12 +95,13 @@ const Sidebar = () => {
                 <Menu
                     theme="dark"
                     mode="inline"
-                    defaultSelectedKeys={["1"]}
+                    selectedKeys={[selectedKey]} // Use dynamic selectedKeys
                     items={items}
                     onClick={({ key }) => {
                         const item = items.find((i) => i.key === key);
-                        if (item && item.to) navigate(item.to);
+                        if (item?.to) navigate(item.to);
                     }}
+                    style={{ flex: 1 }}
                 />
             </div>
             <div className="bottom-buttons">
@@ -103,7 +110,7 @@ const Sidebar = () => {
                     className="logout-button"
                     onClick={handleLogout}
                 >
-                    Logout
+                    {!collapsed && "Logout"}
                 </Button>
             </div>
         </div>
