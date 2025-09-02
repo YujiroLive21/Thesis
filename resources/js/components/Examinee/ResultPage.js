@@ -1,26 +1,13 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import { Table, Typography, Progress } from "antd";
-import { UserOutlined } from "@ant-design/icons";
 import { useLocation } from "react-router-dom";
 import "../../../sass/Examinee/ResultPage.scss";
 
-const { Title, Text } = Typography;
+const { Title } = Typography;
 
 const ResultPage = () => {
     const location = useLocation();
     const { allSubjects, allAnswers } = location.state || {};
-    const [isLoading, setIsLoading] = useState(true);
-    const [loadingMessage, setLoadingMessage] = useState("Please Wait...");
-
-    useEffect(() => {
-        setTimeout(() => {
-            setLoadingMessage("VIEWING YOUR RESULT...");
-        }, 1000);
-
-        setTimeout(() => {
-            setIsLoading(false);
-        }, 2000);
-    }, []);
 
     const calculateResultSummary = () => {
         const summary = {
@@ -29,7 +16,6 @@ const ResultPage = () => {
             examDate: "2025-08-07",
             totalScore: 0,
             standardScores: [],
-            oslat: { score: 0, percentile: 0, remarks: "" },
             recommendations: [],
             chosenCourses: [],
         };
@@ -68,11 +54,6 @@ const ResultPage = () => {
             });
         });
 
-        summary.oslat = {
-            score: summary.totalScore,
-            percentile: summary.totalScore + 5,
-            remarks: "Strong Performance",
-        };
         summary.recommendations = [
             { course: "Computer Science", compatibility: 95 },
             { course: "Data Science", compatibility: 90 },
@@ -93,7 +74,7 @@ const ResultPage = () => {
         month: "short",
         day: "numeric",
         year: "numeric",
-    }); // e.g., "Thursday, Aug 7, 2025" at 05:10 PM PST
+    });
 
     const summaryColumns = [
         {
@@ -124,17 +105,6 @@ const ResultPage = () => {
         { title: "Remarks", dataIndex: "remarks", key: "remarks" },
     ];
 
-    const oslatColumns = [
-        { title: "Score", dataIndex: "score", key: "score" },
-        {
-            title: "Percentile (%)",
-            dataIndex: "percentile",
-            key: "percentile",
-            render: (p) => `${p}%`,
-        },
-        { title: "Remarks", dataIndex: "remarks", key: "remarks" },
-    ];
-
     const recommendationColumns = [
         { title: "Course", dataIndex: "course", key: "course" },
         {
@@ -153,31 +123,6 @@ const ResultPage = () => {
             ),
         },
     ];
-
-    if (isLoading) {
-        return (
-            <div className="result-page">
-                <header className="exam-header">
-                    <div className="header-left">
-                        <img
-                            src="/logo.svg"
-                            alt="FSUU Logo"
-                            className="exam-logo"
-                        />
-                        <Title level={2} className="exam-title">
-                            FATHER SATURNINO URIOS UNIVERSITY
-                        </Title>
-                    </div>
-                </header>
-                <div className="loading-content">
-                    <div className="loading-circle"></div>
-                    <Text strong style={{ color: "#fff", fontSize: "18px" }}>
-                        {loadingMessage}
-                    </Text>
-                </div>
-            </div>
-        );
-    }
 
     return (
         <div className="result-page">
@@ -215,19 +160,6 @@ const ResultPage = () => {
                         <Table
                             columns={scoreColumns}
                             dataSource={resultSummary.standardScores}
-                            pagination={false}
-                            size="small"
-                            bordered
-                            className="data-table"
-                        />
-                    </div>
-                    <div className="result-box">
-                        <Title level={5} className="box-header">
-                            OSLAT Results
-                        </Title>
-                        <Table
-                            columns={oslatColumns}
-                            dataSource={[resultSummary.oslat]}
                             pagination={false}
                             size="small"
                             bordered

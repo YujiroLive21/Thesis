@@ -2,7 +2,6 @@ import React, { useState, useEffect } from "react";
 import { Button, Typography, Modal, message, Select } from "antd";
 import { useNavigate } from "react-router-dom";
 import "../../../sass/Examinee/ReviewPage.scss";
-import "../../../sass/Examinee/ExamSelectionModal.scss";
 
 const { Title, Text } = Typography;
 const { Option } = Select;
@@ -25,7 +24,7 @@ const ReviewPage = ({
     const [selectedSubject, setSelectedSubject] = useState(null);
     const [finalReview, setFinalReview] = useState(false);
     const [displaySubject, setDisplaySubject] = useState(subject);
-    const [isLoading, setIsLoading] = useState(false);
+    const [isLoadingResult, setIsLoadingResult] = useState(false);
     const [loadingMessage, setLoadingMessage] = useState("Please Wait...");
     const navigate = useNavigate();
 
@@ -47,22 +46,14 @@ const ReviewPage = ({
 
     const handleSubjectSelect = (subject) => {
         setSelectedSubject(subject);
-    };
-
-    const handleConfirm = () => {
-        if (!selectedSubject) {
+        if (subject) {
+            setCompletedSubjects([...completedSubjects, subject]);
+            onProceed(subject);
+            setIsModalOpen(false);
+            setSelectedSubject(null);
+        } else {
             message.error("Please select a subject");
-            return;
         }
-        setCompletedSubjects([...completedSubjects, subject]);
-        onProceed(selectedSubject);
-        setIsModalOpen(false);
-        setSelectedSubject(null);
-    };
-
-    const handleCancel = () => {
-        setIsModalOpen(false);
-        setSelectedSubject(null);
     };
 
     const handleFinalReviewConfirm = () => {
@@ -76,32 +67,50 @@ const ReviewPage = ({
     };
 
     const handleViewResult = () => {
-        setIsLoading(true);
-        setLoadingMessage("Please Wait...");
-
-        // Simulate loading sequence
-        setTimeout(() => {
-            setLoadingMessage("VIEWING YOUR RESULT...");
-        }, 1000);
-
-        // Navigate after 2 seconds total delay
-        setTimeout(() => {
-            navigate("/examinee/ResultPage", {
-                state: { allSubjects, allAnswers },
-            });
-            setIsLoading(false);
-        }, 2000);
+        setIsLoadingResult(true);
     };
+
+    useEffect(() => {
+        if (isLoadingResult) {
+            setTimeout(() => {
+                setLoadingMessage("VIEWING YOUR RESULT...");
+            }, 1000);
+            setTimeout(() => {
+                navigate("/examinee/ResultPage", {
+                    state: { allSubjects, allAnswers },
+                });
+            }, 2000);
+        }
+    }, [isLoadingResult, navigate, allSubjects, allAnswers]);
 
     const handleSubjectChange = (value) => {
         setDisplaySubject(value);
     };
 
-    // Common modal components to avoid duplication
+    const handleBack = () => {
+        if (finalReview) {
+            setFinalReview(false);
+            setIsFinalReviewModalOpen(true);
+            return;
+        }
+        const subjectOrder = ["English", "Math", "Science"];
+        const currentIndex = subjectOrder.indexOf(subject);
+        if (currentIndex > 0) {
+            const prevSubject = subjectOrder[currentIndex - 1];
+            if (completedSubjects.includes(subject)) {
+                setCompletedSubjects(
+                    completedSubjects.filter((s) => s !== subject)
+                );
+            }
+            onProceed(prevSubject);
+        } else {
+            onEdit(null);
+        }
+    };
+
     const renderSubjectSelectionModal = () => (
         <Modal
             open={isModalOpen}
-            onCancel={handleCancel}
             footer={null}
             className="exam-selection-modal"
         >
@@ -127,20 +136,6 @@ const ReviewPage = ({
                         </Button>
                     ))}
                 </div>
-                <div className="modal-footer-buttons">
-                    <Button
-                        onClick={handleCancel}
-                        className="modal-cancel-button"
-                    >
-                        Cancel
-                    </Button>
-                    <Button
-                        onClick={handleConfirm}
-                        className="modal-confirm-button"
-                    >
-                        Confirm
-                    </Button>
-                </div>
             </div>
         </Modal>
     );
@@ -148,7 +143,6 @@ const ReviewPage = ({
     const renderFinalReviewModal = () => (
         <Modal
             open={isFinalReviewModalOpen}
-            onCancel={handleFinalReviewCancel}
             footer={null}
             className="exam-selection-modal"
         >
@@ -179,9 +173,22 @@ const ReviewPage = ({
         </Modal>
     );
 
+    if (isLoadingResult) {
+        return (
+            <div className="loading-page">
+                <div className="loading-content">
+                    <div className="loading-circle"></div>
+                    <Text strong style={{ color: "#fff", fontSize: "18px" }}>
+                        {loadingMessage}
+                    </Text>
+                </div>
+            </div>
+        );
+    }
+
     if (finalReview) {
         return (
-            <div className="review-page">
+            <div className="review-page final-review">
                 <header className="exam-header">
                     <div className="header-left">
                         <img
@@ -193,14 +200,17 @@ const ReviewPage = ({
                             FATHER SATURNINO URIOS UNIVERSITY
                         </Title>
                     </div>
-                    <div className="time-remaining">
-                        <span className="time-label">Time Remaining: </span>
-                        <span className="time-countdown">
-                            {formatTime(timeLeft)}
-                        </span>
-                    </div>
                 </header>
                 <div className="review-content">
+                    <div className="warning-message">
+                        {unansweredCount > 0 && (
+                            <>
+                                <span className="warning-icon">⚠️</span>
+                                You have left {unansweredCount} question
+                                {unansweredCount > 1 ? "s" : ""} unanswered
+                            </>
+                        )}
+                    </div>
                     <div className="final-review-instruction">
                         <Text strong style={{ fontSize: "18px" }}>
                             All Subjects Complete! Here is a summary of your
@@ -222,7 +232,7 @@ const ReviewPage = ({
                             ))}
                         </Select>
                     </div>
-                    <div className="review-table-card">
+                    <div className="review-table-card final-review-card">
                         {allSubjects[displaySubject].map((question, index) => (
                             <div key={index} className="review-row">
                                 <div className="review-question">
@@ -264,9 +274,8 @@ const ReviewPage = ({
                         <Button
                             onClick={handleViewResult}
                             className="nav-button proceed"
-                            disabled={isLoading}
                         >
-                            {isLoading ? loadingMessage : "View Final Result"}
+                            View Final Result
                         </Button>
                     </div>
                 </div>
@@ -290,25 +299,26 @@ const ReviewPage = ({
                     </Title>
                 </div>
                 <div className="time-remaining">
-                    <span className="time-label">Time Remaining: </span>
-                    <span className="time-countdown">
-                        {formatTime(timeLeft)}
+                    <span style={{ color: "#ff0000" }}>
+                        Time remaining: {formatTime(timeLeft)}
                     </span>
                 </div>
             </header>
             <div className="review-content">
+                <div className="warning-message">
+                    {unansweredCount > 0 && (
+                        <>
+                            <span className="warning-icon">⚠️</span>
+                            You have left {unansweredCount} question
+                            {unansweredCount > 1 ? "s" : ""} unanswered
+                        </>
+                    )}
+                </div>
                 <div className="subject-box">
                     <Title level={2} className="subject-title-box">
                         {subject.toUpperCase()}
                     </Title>
                 </div>
-                {unansweredCount > 0 && (
-                    <div className="warning-message">
-                        <span className="warning-icon">⚠️</span>
-                        You have left {unansweredCount} question
-                        {unansweredCount > 1 ? "s" : ""} unanswered
-                    </div>
-                )}
                 <div className="review-table-card">
                     {questions.map((question, index) => (
                         <div key={index} className="review-row">
@@ -349,10 +359,7 @@ const ReviewPage = ({
                     ))}
                 </div>
                 <div className="review-navigation">
-                    <Button
-                        onClick={() => onEdit(0)}
-                        className="nav-button back"
-                    >
+                    <Button onClick={handleBack} className="nav-button back">
                         Back
                     </Button>
                     <Button

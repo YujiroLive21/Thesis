@@ -284,9 +284,15 @@ const ExamPage = () => {
     };
 
     const handleEditQuestion = (index) => {
-        setEditedQuestionIndex(index);
-        setCurrentQuestionIndex(index);
-        setShowReviewPage(false);
+        if (index === null) {
+            // Return to exam page without changing question
+            setShowReviewPage(false);
+            setEditedQuestionIndex(null);
+        } else {
+            setEditedQuestionIndex(index);
+            setCurrentQuestionIndex(index);
+            setShowReviewPage(false);
+        }
     };
 
     const handleComplete = () => {
@@ -340,7 +346,7 @@ const ExamPage = () => {
                     </Title>
                 </div>
                 <div className="time-remaining">
-                    <span className="time-label">Time Remaining: </span>
+                    <span className="time-label">Time remaining: </span>
                     <span className="time-countdown">
                         {formatTime(timeLeft)}
                     </span>

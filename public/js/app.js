@@ -118156,7 +118156,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 ___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".exam-page {\n  background: url(\"/images/Background design.svg\") no-repeat center center;\n  background-size: cover; /* Fill entire exam page */\n  min-height: 100vh;\n  max-height: 908.7px; /* Match viewport height */\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow: hidden; /* Prevent scrolling */\n}\n\n.exam-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 1px 20px;\n  background-color: rgba(0, 27, 96, 0.8); /* Semi-transparent to show background image */\n  color: #fff;\n  position: relative;\n}\n.exam-header .header-left {\n  display: flex;\n  align-items: center;\n  gap: 20px;\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 28px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  flex-grow: 1;\n  margin-left: 300px;\n}\n.exam-header .exam-logo {\n  width: 60px;\n  height: 60px;\n}\n.exam-header .time-remaining {\n  text-align: right;\n  line-height: 60px;\n  margin: 0;\n}\n.exam-header .time-remaining .time-label {\n  font-size: 18px;\n  font-weight: 700;\n  color: #fff;\n}\n.exam-header .time-remaining .time-countdown {\n  font-size: 18px;\n  font-weight: 700;\n  color: #ff0000;\n}\n\n.exam-content {\n  max-width: 1220px; /* Match viewport width */\n  margin: 10px auto 0; /* Reduced top margin to move content up */\n  text-align: center;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-start; /* Align content to top */\n  max-height: 848.7px; /* Account for header height */\n  overflow: hidden; /* Prevent scrolling */\n}\n.exam-content .subject-title {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 48px;\n  font-weight: 700;\n  color: #001b60;\n  margin-bottom: 10px; /* Reduced to move progress bar up */\n}\n.exam-content .progress-bar {\n  height: 12px;\n  border-radius: 6px;\n  margin-bottom: 20px; /* Reduced to move question card up */\n  width: 1100px; /* Match question card width for consistency */\n  margin-left: auto;\n  margin-right: auto;\n}\n.exam-content .question-card {\n  background: #fff;\n  padding: 30px; /* Reduced padding to save vertical space */\n  border-radius: 12px;\n  text-align: left;\n  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);\n  margin-bottom: 0; /* Remove bottom margin to fit viewport */\n  max-width: 1100px; /* Wider for landscape style */\n  width: 100%; /* Ensure full width */\n  margin-left: auto;\n  margin-right: auto;\n  max-height: 600px; /* Reduced height for landscape, fits viewport */\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  overflow-y: auto; /* Allow internal scrolling if needed, but aim to avoid */\n}\n.exam-content .question-card .question-number {\n  font-size: 18px;\n  font-weight: 500;\n  margin-bottom: 10px; /* Reduced to save space */\n  color: #666;\n}\n.exam-content .question-card .question-text {\n  font-size: 24px;\n  font-weight: 600;\n  margin-bottom: 20px; /* Reduced to save space */\n  color: #001b60;\n  word-wrap: break-word;\n}\n.exam-content .question-card .choices {\n  display: flex;\n  flex-direction: column;\n  gap: 15px; /* Reduced gap to save vertical space */\n  flex-grow: 1;\n}\n.exam-content .question-card .choices .choice {\n  background: #f8f9fc;\n  border: 2px solid #ddd;\n  border-radius: 8px;\n  padding: 10px 15px; /* Reduced padding */\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  cursor: pointer;\n  transition: all 0.3s ease;\n  font-size: 18px; /* Slightly smaller to fit */\n}\n.exam-content .question-card .choices .choice .choice-left {\n  width: 10px;\n  height: 100%;\n  background: transparent;\n  border-radius: 4px;\n  margin-right: 10px; /* Reduced margin */\n}\n.exam-content .question-card .choices .choice .choice-text {\n  flex: 1;\n  text-transform: uppercase;\n}\n.exam-content .question-card .choices .choice .choice-circle {\n  width: 20px; /* Slightly smaller */\n  height: 20px;\n  border: 2px solid #001b60;\n  border-radius: 50%;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n.exam-content .question-card .choices .choice .choice-circle .circle-filled {\n  width: 10px;\n  height: 10px;\n  background: #001b60;\n  border-radius: 50%;\n}\n.exam-content .question-card .choices .choice.selected {\n  border-color: #001b60;\n}\n.exam-content .question-card .choices .choice.selected .choice-left {\n  background: #001b60;\n}\n.exam-content .question-card .choices .choice:hover {\n  background: #e8f0fe;\n}\n.exam-content .question-card .fill-in-blank-input,\n.exam-content .question-card .essay-input,\n.exam-content .question-card .problem-solving-input {\n  margin-top: 15px; /* Reduced to save space */\n  width: 100%;\n  font-size: 16px;\n}\n.exam-content .question-card .exam-navigation {\n  display: flex;\n  justify-content: center;\n  gap: 30px; /* Slightly reduced */\n  max-width: 800px;\n  margin: 10px auto; /* Reduced margin */\n}\n.exam-content .question-card .exam-navigation .nav-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 10px 20px; /* Reduced padding */\n  font-size: 14px; /* Slightly smaller */\n  border-radius: 25px;\n  font-weight: 500;\n  transition: 0.3s ease;\n}\n.exam-content .question-card .exam-navigation .nav-button:hover {\n  background: #003087;\n}\n.exam-content .question-card .exam-navigation .nav-button.prev:disabled, .exam-content .question-card .exam-navigation .nav-button.next:disabled {\n  background: #ccc;\n  cursor: not-allowed;\n}\n.exam-content .question-card .exam-navigation .nav-button.proceed {\n  margin-top: 10px; /* Reduced */\n}\n\n.modal-button.review {\n  background: #001b60 !important;\n  color: #fff !important;\n  border-radius: 25px !important;\n  font-family: \"Poppins\", sans-serif !important;\n  font-weight: 500 !important;\n  padding: 8px 24px !important;\n  transition: 0.3s ease !important;\n}\n.modal-button.review:hover {\n  background: #003087 !important;\n}\n.modal-button.cancel {\n  background: #fff !important;\n  color: #001b60 !important;\n  border: 2px solid #001b60 !important;\n  border-radius: 25px !important;\n  font-family: \"Poppins\", sans-serif !important;\n  font-weight: 500 !important;\n  padding: 8px 24px !important;\n  transition: 0.3s ease !important;\n}\n.modal-button.cancel:hover {\n  background: #e8f0fe !important;\n}\n\n.ant-modal-footer {\n  display: flex;\n  justify-content: center;\n  gap: 20px;\n  padding: 16px;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".exam-page {\n  background: url(\"/images/Background design.svg\") no-repeat center center;\n  background-size: cover;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow: auto;\n}\n\n.exam-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 8px 20px;\n  background-color: rgba(0, 27, 96, 0.8);\n  color: #fff;\n  position: fixed;\n  top: 0;\n  left: 0;\n  right: 0;\n  z-index: 1000;\n  height: 60px;\n}\n.exam-header .header-left {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 24px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  flex-grow: 1;\n  margin: 0;\n}\n.exam-header .exam-logo {\n  width: 50px;\n  height: 50px;\n}\n.exam-header .time-remaining {\n  text-align: right;\n  line-height: 50px;\n  margin: 0;\n  font-size: 16px;\n  font-weight: 600;\n  display: inline;\n  white-space: nowrap;\n}\n.exam-header .time-label {\n  color: #fff;\n}\n.exam-header .time-countdown {\n  color: #ff0000;\n}\n\n.exam-content {\n  max-width: calc(100% - 96px);\n  margin: 65px 96px 48px;\n  text-align: center;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-start;\n  overflow-y: auto;\n}\n.exam-content .subject-title {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 36px;\n  font-weight: 700;\n  color: #001b60;\n  margin: 4px 0;\n}\n.exam-content .progress-bar {\n  height: 10px;\n  border-radius: 5px;\n  margin: 2px auto;\n  width: 1500px;\n  max-width: 100%;\n}\n.exam-content .question-card {\n  background: #fff;\n  padding: 20px;\n  border-radius: 10px;\n  text-align: left;\n  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);\n  border: 1px solid #001b60;\n  max-width: 1500px;\n  width: 100%;\n  margin: 2px auto;\n  height: 500px;\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  overflow-y: auto;\n}\n.exam-content .question-card .question-number {\n  font-size: 16px;\n  font-weight: 500;\n  margin-bottom: 8px;\n  color: #666;\n}\n.exam-content .question-card .question-text {\n  font-size: 20px;\n  font-weight: 600;\n  margin-bottom: 12px;\n  color: #001b60;\n  word-wrap: break-word;\n}\n.exam-content .question-card .choices {\n  display: flex;\n  flex-direction: column;\n  gap: 12px;\n  flex-grow: 1;\n}\n.exam-content .question-card .choices .choice {\n  background: #f8f9fc;\n  border: 2px solid #ddd;\n  border-radius: 8px;\n  padding: 12px 16px;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  cursor: pointer;\n  transition: all 0.3s ease;\n  font-size: 18px;\n}\n.exam-content .question-card .choices .choice .choice-left {\n  width: 10px;\n  height: 100%;\n  background: transparent;\n  border-radius: 4px;\n  margin-right: 12px;\n}\n.exam-content .question-card .choices .choice .choice-text {\n  flex: 1;\n  text-transform: uppercase;\n}\n.exam-content .question-card .choices .choice .choice-circle {\n  width: 22px;\n  height: 22px;\n  border: 2px solid #001b60;\n  border-radius: 50%;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n.exam-content .question-card .choices .choice .choice-circle .circle-filled {\n  width: 12px;\n  height: 12px;\n  background: #001b60;\n  border-radius: 50%;\n}\n.exam-content .question-card .choices .choice.selected {\n  border-color: #001b60;\n}\n.exam-content .question-card .choices .choice.selected .choice-left {\n  background: #001b60;\n}\n.exam-content .question-card .choices .choice:hover {\n  background: #e8f0fe;\n}\n.exam-content .question-card .fill-in-blank-input,\n.exam-content .question-card .essay-input,\n.exam-content .question-card .problem-solving-input {\n  margin-top: 10px;\n  width: 100%;\n  font-size: 14px;\n}\n.exam-content .question-card .essay-input,\n.exam-content .question-card .problem-solving-input {\n  height: 120px;\n}\n.exam-content .question-card .exam-navigation {\n  display: flex;\n  justify-content: center;\n  gap: 152px;\n  margin: 4px auto;\n  max-width: 1500px;\n  width: 100%;\n  padding: 0 20px;\n}\n.exam-content .question-card .exam-navigation .nav-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 10px 24px;\n  font-size: 15px;\n  border-radius: 24px;\n  font-weight: 500;\n  transition: 0.3s ease;\n  min-width: 150px;\n}\n.exam-content .question-card .exam-navigation .nav-button:hover {\n  background: #003087;\n}\n.exam-content .question-card .exam-navigation .nav-button.prev {\n  background: #fff;\n  color: #001b60;\n  border: 1px solid #001b60;\n}\n.exam-content .question-card .exam-navigation .nav-button.prev:hover {\n  background: #e8f0fe;\n}\n.exam-content .question-card .exam-navigation .nav-button.prev:disabled, .exam-content .question-card .exam-navigation .nav-button.next:disabled {\n  background: #ccc;\n  cursor: not-allowed;\n}\n\n.modal-button.review {\n  background: #001b60;\n  color: #fff;\n  border-radius: 20px;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  padding: 6px 20px;\n  transition: 0.3s ease;\n}\n.modal-button.review:hover {\n  background: #003087;\n}\n.modal-button.cancel {\n  background: #fff;\n  color: #001b60;\n  border: 2px solid #001b60;\n  border-radius: 20px;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  padding: 6px 20px;\n  transition: 0.3s ease;\n}\n.modal-button.cancel:hover {\n  background: #e8f0fe;\n}\n\n.ant-modal-footer {\n  display: flex;\n  justify-content: center;\n  gap: 15px;\n  padding: 12px;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118180,7 +118180,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".exam-selection-modal .ant-modal-content {\n  padding: 0;\n  background: transparent;\n  box-shadow: none;\n  border-radius: 12px;\n}\n.exam-selection-modal .subject-card {\n  background: #f0f4f8;\n  border-radius: 12px;\n  padding: 25px;\n  text-align: center;\n  border: 2px solid #003087;\n  box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);\n}\n.exam-selection-modal .modal-title {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 22px;\n  font-weight: 600;\n  color: #001B60;\n  margin-bottom: 12px;\n}\n.exam-selection-modal .modal-instruction-text {\n  font-size: 16px;\n  color: #2c3e50;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 400;\n  margin-bottom: 25px;\n  display: block;\n}\n.exam-selection-modal .subject-selection {\n  display: flex;\n  flex-direction: column;\n  gap: 20px;\n  margin-bottom: 25px;\n}\n.exam-selection-modal .subject-option {\n  width: 100%;\n  max-width: 400px;\n  margin: 0 auto;\n  height: 60px;\n  border-radius: 8px;\n  background: #003087;\n  color: #fff;\n  font-size: 18px;\n  font-weight: 600;\n  transition: 0.3s;\n  border: none;\n}\n.exam-selection-modal .subject-option.selected {\n  background: #001B60;\n}\n.exam-selection-modal .subject-option:hover:not(.ant-btn-disabled) {\n  background: #001B60;\n  transform: translateY(-3px);\n}\n.exam-selection-modal .subject-option.ant-btn-disabled {\n  background: #d3d3d3;\n  color: #7f8c8d;\n  cursor: not-allowed;\n}\n.exam-selection-modal .modal-footer-buttons {\n  display: flex;\n  justify-content: center; /* Centers the buttons */\n  align-items: center;\n  gap: 20px; /* Space between the two buttons */\n  margin-top: 20px;\n}\n.exam-selection-modal .modal-footer-buttons .modal-cancel-button,\n.exam-selection-modal .modal-footer-buttons .modal-confirm-button {\n  background-color: #fff;\n  border: 2px solid #001B60;\n  color: #001B60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  width: 140px;\n  height: 45px;\n  border-radius: 22px;\n  transition: 0.3s ease;\n}\n.exam-selection-modal .modal-footer-buttons .modal-cancel-button:hover,\n.exam-selection-modal .modal-footer-buttons .modal-confirm-button:hover {\n  background-color: #001B60;\n  color: #fff;\n  box-shadow: 0 5px 12px rgba(0, 27, 96, 0.2);\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".exam-selection-modal .ant-modal-content {\n  padding: 0;\n  background: transparent;\n  box-shadow: none;\n  border-radius: 12px;\n}\n.exam-selection-modal .subject-card {\n  background: #f0f4f8;\n  border-radius: 12px;\n  padding: 25px;\n  text-align: center;\n  border: 2px solid #003087;\n  box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);\n}\n.exam-selection-modal .modal-title {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 22px;\n  font-weight: 600;\n  color: #001b60;\n  margin-bottom: 12px;\n}\n.exam-selection-modal .modal-instruction-text {\n  font-size: 16px;\n  color: #2c3e50;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 400;\n  margin-bottom: 25px;\n  display: block;\n}\n.exam-selection-modal .subject-selection {\n  display: flex;\n  flex-direction: column;\n  gap: 20px;\n  margin-bottom: 25px;\n}\n.exam-selection-modal .subject-option {\n  width: 100%;\n  max-width: 400px;\n  margin: 0 auto;\n  height: 60px;\n  border-radius: 8px;\n  background: #003087;\n  color: #fff;\n  font-size: 18px;\n  font-weight: 600;\n  transition: 0.3s;\n  border: none;\n}\n.exam-selection-modal .subject-option:hover:not(.ant-btn-disabled) {\n  background: #001b60;\n  transform: translateY(-3px);\n}\n.exam-selection-modal .subject-option.ant-btn-disabled {\n  background: #d3d3d3;\n  color: #7f8c8d;\n  cursor: not-allowed;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118205,7 +118205,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 ___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Roboto:wght@400;500&family=Open+Sans:wght@400;700&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, "@charset \"UTF-8\";\n.landing-page-container {\n  padding: 24px;\n  background: #001B60;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  font-family: \"Poppins\", sans-serif;\n  color: #fff;\n}\n.landing-page-container .university-header {\n  display: flex;\n  align-items: center;\n  margin-bottom: 32px;\n}\n.landing-page-container .university-header .university-logo {\n  width: 80px;\n  height: 80px;\n  margin-right: 16px;\n}\n.landing-page-container .university-header .centered-title {\n  color: #fff;\n  font-family: \"University\", serif;\n  font-weight: 500;\n  margin: 0;\n  font-size: 32px;\n  text-align: center;\n  text-transform: uppercase;\n  letter-spacing: 1px;\n}\n.landing-page-container .exam-card {\n  background: #ffffff;\n  border-radius: 12px;\n  max-width: 800px;\n  width: 100%;\n  margin: 0 auto;\n  padding: 24px;\n  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);\n  border-left: 4px solid #fff;\n}\n.landing-page-container .exam-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  text-align: center;\n  border-radius: 8px 8px 0 0;\n  padding: 12px;\n}\n.landing-page-container .exam-card .welcome-text {\n  font-size: 24px;\n  color: #001B60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 600;\n  text-align: center;\n  margin-bottom: 16px;\n  line-height: 1.5;\n}\n.landing-page-container .exam-card .instructions-header {\n  font-size: 20px;\n  color: #333;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 700;\n  text-align: center;\n  margin-bottom: 12px;\n  border-bottom: 2px solid #fff;\n  padding-bottom: 4px;\n  display: inline-block;\n}\n.landing-page-container .exam-card .instructions-list {\n  font-size: 16px;\n  color: #555;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 400;\n  margin: 0;\n  padding-left: 20px;\n  line-height: 1.8;\n}\n.landing-page-container .exam-card .instructions-list li {\n  margin-bottom: 10px;\n  position: relative;\n  padding-left: 10px;\n}\n.landing-page-container .exam-card .instructions-list li:before {\n  content: \"•\";\n  color: #fff;\n  font-weight: bold;\n  position: absolute;\n  left: -10px;\n}\n.landing-page-container .exam-card .start-exam-button {\n  background-color: #fff;\n  border: 2px solid #001B60;\n  color: #001B60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  width: 180px;\n  height: 48px;\n  border-radius: 24px;\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.landing-page-container .exam-card .start-exam-button:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 6px 15px rgba(0, 27, 96, 0.3);\n  background-color: #001B60;\n  color: #fff;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, "@charset \"UTF-8\";\n.landing-page-container {\n  padding: 24px;\n  background: #001b60;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  font-family: \"Poppins\", sans-serif;\n  color: #fff;\n}\n.landing-page-container .university-header {\n  display: flex;\n  align-items: center;\n  margin-bottom: 32px;\n  width: 100%;\n  position: relative;\n}\n.landing-page-container .university-header .university-logo {\n  width: 80px;\n  height: 80px;\n  margin-right: 16px;\n  position: absolute;\n  left: 0;\n}\n.landing-page-container .university-header .centered-title {\n  color: #fff;\n  font-family: \"University\", serif;\n  font-weight: 500;\n  margin: 0 auto;\n  font-size: 32px;\n  text-align: center;\n  text-transform: uppercase;\n  letter-spacing: 1px;\n  flex-grow: 1;\n}\n.landing-page-container .exam-card {\n  background: #ffffff;\n  border-radius: 12px;\n  max-width: 800px;\n  width: 100%;\n  margin: 0 auto;\n  padding: 24px;\n  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);\n  border-left: 4px solid #fff;\n}\n.landing-page-container .exam-card .ant-card-head {\n  background: #001b60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  text-align: center;\n  border-radius: 8px 8px 0 0;\n  padding: 12px;\n}\n.landing-page-container .exam-card .ant-card-head-title {\n  color: #fff;\n  font-size: 24px;\n}\n.landing-page-container .exam-card .welcome-text {\n  font-size: 24px;\n  color: #001b60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 600;\n  text-align: center;\n  margin-bottom: 16px;\n  line-height: 1.5;\n}\n.landing-page-container .exam-card .instructions-header {\n  font-size: 20px;\n  color: #333;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 700;\n  text-align: center;\n  margin-bottom: 12px;\n  border-bottom: 2px solid #fff;\n  padding-bottom: 4px;\n  display: inline-block;\n}\n.landing-page-container .exam-card .instructions-list {\n  font-size: 16px;\n  color: #555;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 400;\n  margin: 0;\n  padding-left: 20px;\n  line-height: 1.8;\n}\n.landing-page-container .exam-card .instructions-list li {\n  margin-bottom: 10px;\n  position: relative;\n  padding-left: 10px;\n}\n.landing-page-container .exam-card .instructions-list li:before {\n  content: \"•\";\n  color: #001b60;\n  font-weight: bold;\n  position: absolute;\n  left: -10px;\n}\n.landing-page-container .exam-card .start-exam-button {\n  background-color: #fff;\n  border: 2px solid #001b60;\n  color: #001b60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  width: 180px;\n  height: 48px;\n  border-radius: 24px;\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.landing-page-container .exam-card .start-exam-button:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 6px 15px rgba(0, 27, 96, 0.3);\n  background-color: #001b60;\n  color: #fff;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118228,9 +118228,9 @@ __webpack_require__.r(__webpack_exports__);
 // Imports
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);"]);
+___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".result-page {\n  background: #ffffff;\n  min-height: 100vh;\n  max-height: 908.7px; /* Match ExamPage and ReviewPage viewport */\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow: hidden; /* Prevent page scrolling */\n}\n\n.exam-header {\n  display: flex;\n  justify-content: center; /* Center the header content */\n  align-items: center;\n  padding: 12px 20px; /* Reduced padding for clean look */\n  background-color: #001b60;\n  color: #ffffff;\n  position: relative;\n}\n.exam-header .header-left {\n  display: flex;\n  align-items: center;\n  gap: 12px; /* Space between logo and title */\n  flex-grow: 1;\n  justify-content: flex-start; /* Align logo and title to the left */\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 24px; /* Slightly smaller for balance */\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #ffffff;\n  margin: 0; /* Remove default margins */\n}\n.exam-header .exam-logo {\n  width: 48px; /* Slightly smaller for clean design */\n  height: 48px;\n}\n\n.loading-content {\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  background: #001b60;\n}\n.loading-content .loading-circle {\n  width: 60px;\n  height: 60px;\n  border: 6px solid #ffffff;\n  border-top: 6px solid #800080;\n  border-radius: 50%;\n  animation: spin 1s linear infinite;\n  margin-bottom: 20px;\n}\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n\n.result-content {\n  max-width: 1100px; /* Match ExamPage and ReviewPage for consistency */\n  margin: 8px auto; /* Reduced margin to fit viewport */\n  padding: 20px; /* Reduced padding for clean look */\n  flex-grow: 1;\n  overflow-y: auto; /* Allow scrolling for content if needed */\n  max-height: 852.7px; /* Account for header height */\n  /* Custom scrollbar for clean design */\n}\n.result-content::-webkit-scrollbar {\n  width: 8px;\n}\n.result-content::-webkit-scrollbar-track {\n  background: #f8f9fc;\n  border-radius: 4px;\n}\n.result-content::-webkit-scrollbar-thumb {\n  background: #001b60;\n  border-radius: 4px;\n}\n.result-content::-webkit-scrollbar-thumb:hover {\n  background: #003087;\n}\n.result-content .summary-title {\n  font-size: 22px; /* Slightly smaller for clean design */\n  font-weight: 600;\n  color: #001b60;\n  text-align: center;\n  margin-bottom: 15px; /* Reduced for compactness */\n}\n.result-content .summary-section {\n  margin-bottom: 20px; /* Reduced for clean layout */\n}\n.result-content .summary-section .summary-table {\n  border: 1px solid #001b60; /* Thinner border */\n  border-radius: 6px; /* Smaller radius */\n  overflow: hidden;\n}\n.result-content .summary-section .summary-table .ant-table-thead > tr > th {\n  background: #001b60;\n  color: #ffffff;\n  font-weight: 600;\n  border-bottom: 1px solid #ffffff; /* Thinner border */\n  text-align: left;\n  padding: 10px; /* Reduced padding */\n}\n.result-content .summary-section .summary-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n  padding: 10px; /* Reduced padding */\n}\n.result-content .result-section .result-box {\n  background: #ffffff;\n  padding: 15px; /* Reduced for clean look */\n  border-radius: 6px; /* Smaller radius */\n  margin-bottom: 15px; /* Reduced for compactness */\n  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* Softer shadow */\n  border: 1px solid #e8ecef;\n}\n.result-content .result-section .result-box .box-header {\n  background-color: #001b60;\n  color: #ffffff;\n  padding: 8px; /* Reduced padding */\n  margin: -15px -15px 15px -15px;\n  border-radius: 6px 6px 0 0;\n  font-size: 16px; /* Smaller for clean design */\n  font-weight: 600;\n}\n.result-content .result-section .result-box .data-table {\n  border: 1px solid #e8ecef;\n  border-radius: 6px;\n  overflow: hidden;\n}\n.result-content .result-section .result-box .data-table .ant-table-thead > tr > th {\n  background: #f5f6fa;\n  font-weight: 600;\n  border-bottom: 1px solid #e8ecef; /* Thinner border */\n  text-align: left;\n  padding: 8px; /* Reduced padding */\n}\n.result-content .result-section .result-box .data-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n  padding: 8px; /* Reduced padding */\n}\n\n.progress-text {\n  color: #001b60 !important;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".result-page {\n  background: #ffffff;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow-x: hidden; /* Prevent horizontal scrolling */\n  overflow-y: auto;\n}\n\n.exam-header {\n  display: flex;\n  align-items: center;\n  padding: 24px;\n  background: #001b60;\n  color: #fff;\n  width: 100%;\n  position: relative;\n  height: 80px;\n}\n.exam-header .header-left {\n  display: flex;\n  align-items: center;\n  width: 100%;\n  position: relative;\n}\n.exam-header .exam-logo {\n  width: 80px;\n  height: 80px;\n  margin-right: 16px;\n  position: absolute;\n  left: 0;\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 32px;\n  font-weight: 500;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  margin: 0 auto;\n  letter-spacing: 1px;\n  flex-grow: 1;\n}\n\n.result-content {\n  max-width: calc(100% - 144px); /* Respect 2 * 72px margins */\n  margin: 90px 72px 10px; /* 1-inch (72px) left/right margins */\n  padding: 10px;\n  flex-grow: 1;\n  overflow-y: auto;\n}\n.result-content::-webkit-scrollbar {\n  width: 8px;\n}\n.result-content::-webkit-scrollbar-track {\n  background: #f8f9fc;\n  border-radius: 4px;\n}\n.result-content::-webkit-scrollbar-thumb {\n  background: #001b60;\n  border-radius: 4px;\n}\n.result-content::-webkit-scrollbar-thumb:hover {\n  background: #003087;\n}\n.result-content .summary-title {\n  font-size: 28px;\n  font-weight: 700;\n  color: #001b60;\n  text-align: center;\n  margin: 0 0 8px;\n}\n.result-content .summary-section {\n  margin: 0 auto 10px;\n  width: 1000px; /* Smaller than result-box */\n  max-height: 180px; /* Compact, landscape */\n  border: 4px solid #001b60; /* Visible border, including right */\n  border-radius: 8px;\n  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);\n}\n.result-content .summary-section .summary-table {\n  border: none; /* No inner border */\n  border-radius: 8px;\n  overflow: hidden;\n  width: 100%;\n  max-width: 1000px;\n  max-height: 180px;\n}\n.result-content .summary-section .summary-table .ant-table-thead > tr > th {\n  background: #001b60;\n  color: #ffffff;\n  font-weight: 600;\n  font-size: 14px;\n  border-bottom: 1px solid #ffffff;\n  text-align: left;\n  padding: 6px;\n}\n.result-content .summary-section .summary-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n  padding: 6px;\n  font-size: 14px;\n}\n.result-content .result-section {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 8px;\n  justify-content: center;\n}\n.result-content .result-section .result-box {\n  background: #ffffff;\n  padding: 10px;\n  border-radius: 8px;\n  margin: 0 auto 8px;\n  border: 4px solid #001b60; /* Visible border, including right */\n  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);\n  width: 1400px; /* Large, landscape */\n  max-height: 250px; /* Large, still landscape */\n}\n.result-content .result-section .result-box .box-header {\n  background-color: #001b60;\n  color: #ffffff;\n  padding: 6px;\n  margin: -10px -10px 8px -10px;\n  border-radius: 8px 8px 0 0;\n  font-size: 14px;\n  font-weight: 600;\n  text-align: center;\n}\n.result-content .result-section .result-box .data-table {\n  border: none; /* No inner border */\n  border-radius: 8px;\n  overflow: hidden;\n  width: 100%;\n  max-width: 1400px;\n  max-height: 200px;\n}\n.result-content .result-section .result-box .data-table .ant-table-thead > tr > th {\n  background: #f5f6fa;\n  font-weight: 600;\n  font-size: 13px;\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n  padding: 5px;\n}\n.result-content .result-section .result-box .data-table .ant-table-tbody > tr > td {\n  border-bottom: 1px solid #e8ecef;\n  text-align: left;\n  padding: 5px;\n  font-size: 13px;\n}\n\n.progress-text {\n  color: #001b60 !important;\n  font-size: 12px;\n}\n\n/* Ensure box-sizing includes borders and padding */\n* {\n  box-sizing: border-box;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118253,9 +118253,9 @@ __webpack_require__.r(__webpack_exports__);
 // Imports
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;700&display=swap);"]);
+___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=University&family=Poppins:wght@400;500;600&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".review-page {\n  min-height: 100vh;\n  max-height: 908.7px; /* Match ExamPage viewport */\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow: hidden; /* Prevent page scrolling, match ExamPage */\n}\n\n/* Apply background only for non-final review */\n.review-page:not(.final-review) {\n  background: url(\"/images/Background design.svg\") no-repeat center center;\n  background-size: cover;\n}\n\n/* Final review state: no background */\n.review-page.final-review {\n  background: #f8f9fc; /* Clean, light background for final review */\n}\n\n.exam-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 8px 20px;\n  background-color: rgba(0, 27, 96, 0.8);\n  color: #fff;\n  position: relative;\n}\n.exam-header .header-left {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 24px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  flex-grow: 1;\n  margin-left: 200px;\n}\n.exam-header .exam-logo {\n  width: 48px;\n  height: 48px;\n}\n.exam-header .time-remaining {\n  text-align: right;\n  line-height: 48px;\n  margin: 0;\n}\n.exam-header .time-remaining .time-label {\n  font-size: 15px;\n  font-weight: 600;\n  color: #fff;\n}\n.exam-header .time-remaining .time-countdown {\n  font-size: 15px;\n  font-weight: 600;\n  color: #ff0000;\n}\n\n.review-content {\n  max-width: 1100px; /* Match ExamPage question card width */\n  margin: 8px auto;\n  text-align: center;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-start;\n  max-height: 852.7px; /* Account for header */\n  overflow: hidden;\n  /* Non-final review table card */\n  /* Final review table card */\n}\n.review-content .final-review-instruction {\n  margin: 10px 0;\n  font-family: \"Poppins>Source Code Pro\", sans-serif;\n  font-size: 15px;\n  font-weight: 500;\n  color: #001b60;\n  text-align: center;\n}\n.review-content .subject-box {\n  margin-bottom: 10px;\n}\n.review-content .subject-box .subject-title-box {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 36px;\n  font-weight: 700;\n  color: #001b60;\n}\n.review-content .subject-box .subject-selector .ant-select-selector {\n  height: 34px;\n  border-radius: 6px;\n  border: 1px solid #001b60;\n  font-family: \"Poppins\", sans-serif;\n  font-size: 13px;\n  font-weight: 500;\n  color: #001b60;\n  background: #fff;\n  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);\n}\n.review-content .subject-box .subject-selector .ant-select-selector:hover {\n  border-color: #003087;\n  box-shadow: 0 3px 6px rgba(0, 27, 96, 0.15);\n}\n.review-content .subject-box .subject-selector .ant-select-arrow {\n  color: #001b60;\n}\n.review-content .warning-message {\n  font-size: 15px;\n  color: #e74c3c;\n  margin: 8px 0;\n  font-weight: 600;\n  background: rgba(231, 76, 60, 0.08);\n  padding: 8px;\n  border-radius: 6px;\n  border: 1px solid #e74c3c;\n  order: -1; /* Above review-table-card */\n}\n.review-content .warning-message .warning-icon {\n  margin-right: 6px;\n  font-size: 16px;\n}\n.review-content .review-table-card:not(.final-review-card) {\n  background: #fff;\n  padding: 15px;\n  border-radius: 10px;\n  text-align: left;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);\n  margin-bottom: 15px;\n  max-width: 1100px;\n  margin-left: auto;\n  margin-right: auto;\n  max-height: 480px;\n  overflow-y: auto;\n  flex-grow: 1;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar {\n  width: 8px;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-track {\n  background: #f8f9fc;\n  border-radius: 4px;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-thumb {\n  background: #001b60;\n  border-radius: 4px;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-thumb:hover {\n  background: #003087;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 10px 0;\n  border-bottom: 1px solid #ececec;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row:last-child {\n  border-bottom: none;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question {\n  flex: 1;\n  max-width: 900px;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .question-number {\n  font-size: 15px;\n  font-weight: 500;\n  color: #666;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .question-text {\n  font-size: 17px;\n  font-weight: 600;\n  color: #001b60;\n  margin: 6px 0;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section {\n  font-size: 13px;\n  color: #333;\n  line-height: 1.4;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section .answer-text {\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 500;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section .warning-icon {\n  color: #e74c3c;\n  font-weight: 600;\n  font-size: 15px;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .edit-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 5px 14px;\n  font-size: 12px;\n  border-radius: 18px;\n  font-weight: 500;\n  transition: 0.3s ease;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .edit-button:hover {\n  background: #003087;\n  transform: translateY(-1px);\n}\n.review-content .review-table-card.final-review-card {\n  background: #fff;\n  padding: 15px;\n  border-radius: 10px;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);\n  margin-bottom: 15px;\n  max-width: 1100px; /* Landscape width */\n  margin-left: auto;\n  margin-right: auto;\n  max-height: 480px; /* Fit within viewport */\n  overflow-y: auto; /* Scrollable for question numbers */\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar {\n  width: 8px;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar-track {\n  background: #f8f9fc;\n  border-radius: 4px;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar-thumb {\n  background: #001b60;\n  border-radius: 4px;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar-thumb:hover {\n  background: #003087;\n}\n.review-content .review-table-card.final-review-card .review-row {\n  width: 100%;\n  padding: 8px 10px; /* Reduced padding for compact list */\n  border-bottom: 1px solid #ececec;\n  /* Hide question text and answer section in final review */\n}\n.review-content .review-table-card.final-review-card .review-row:last-child {\n  border-bottom: none;\n}\n.review-content .review-table-card.final-review-card .review-row .question-number {\n  font-size: 16px; /* Slightly larger for visibility */\n  font-weight: 600;\n  color: #001b60;\n  display: block; /* Full-width number */\n}\n.review-content .review-table-card.final-review-card .review-row .question-text,\n.review-content .review-table-card.final-review-card .review-row .answer-section {\n  display: none;\n}\n.review-content .review-navigation {\n  display: flex;\n  justify-content: center;\n  gap: 25px;\n  max-width: 600px;\n  margin: 10px auto;\n}\n.review-content .review-navigation .nav-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 8px 18px;\n  font-size: 13px;\n  border-radius: 22px;\n  font-weight: 500;\n  transition: 0.3s ease;\n}\n.review-content .review-navigation .nav-button:hover {\n  background: #003087;\n  transform: translateY(-1px);\n}\n.review-content .review-navigation .nav-button.back {\n  background: #fff;\n  color: #001b60;\n  border: 1px solid #001b60;\n}\n.review-content .review-navigation .nav-button.back:hover {\n  background: #e8f0fe;\n  transform: translateY(-1px);\n}\n\n.exam-selection-modal .ant-modal-content {\n  padding: 0;\n  background: transparent;\n  box-shadow: none;\n  border-radius: 10px;\n}\n.exam-selection-modal .subject-card {\n  background: #f0f4f8;\n  border-radius: 10px;\n  padding: 15px;\n  text-align: center;\n  border: 1px solid #003087;\n  box-shadow: 0 6px 15px rgba(0, 27, 96, 0.15);\n}\n.exam-selection-modal .modal-title {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 18px;\n  font-weight: 600;\n  color: #001b60;\n  margin-bottom: 8px;\n}\n.exam-selection-modal .modal-instruction-text {\n  font-size: 13px;\n  color: #2c3e50;\n  font-family: \"Open Sans\", sans-serif;\n  font-weight: 400;\n  margin-bottom: 15px;\n  display: block;\n}\n.exam-selection-modal .subject-selection {\n  display: flex;\n  flex-direction: column;\n  gap: 12px;\n  margin-bottom: 15px;\n}\n.exam-selection-modal .subject-option {\n  width: 100%;\n  max-width: 320px;\n  margin: 0 auto;\n  height: 45px;\n  border-radius: 6px;\n  background: #003087;\n  color: #fff;\n  font-size: 15px;\n  font-weight: 600;\n  transition: 0.3s;\n  border: none;\n}\n.exam-selection-modal .subject-option.selected {\n  background: #001b60;\n}\n.exam-selection-modal .subject-option:hover:not(.ant-btn-disabled) {\n  background: #001b60;\n  transform: translateY(-1px);\n}\n.exam-selection-modal .subject-option.ant-btn-disabled {\n  background: #d3d3d3;\n  color: #7f8c8d;\n  cursor: not-allowed;\n}\n.exam-selection-modal .modal-footer-buttons {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 12px;\n  margin-top: 12px;\n}\n.exam-selection-modal .modal-footer-buttons .modal-cancel-button,\n.exam-selection-modal .modal-footer-buttons .modal-confirm-button {\n  background-color: #fff;\n  border: 1px solid #001b60;\n  color: #001b60;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n  width: 110px;\n  height: 36px;\n  border-radius: 18px;\n  transition: 0.3s ease;\n}\n.exam-selection-modal .modal-footer-buttons .modal-cancel-button:hover,\n.exam-selection-modal .modal-footer-buttons .modal-confirm-button:hover {\n  background-color: #001b60;\n  color: #fff;\n  box-shadow: 0 3px 8px rgba(0, 27, 96, 0.15);\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".review-page {\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow: auto;\n}\n\n.review-page:not(.final-review) {\n  background: url(\"/images/Background design.svg\") no-repeat center center;\n  background-size: cover;\n}\n\n.review-page.final-review {\n  background: #f8f9fc;\n}\n\n.loading-page {\n  background: #001b60;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Poppins\", sans-serif;\n  color: #001b60;\n  padding: 0;\n  margin: 0;\n  overflow-x: hidden;\n  overflow-y: auto;\n}\n\n.exam-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 8px 20px;\n  background-color: rgba(0, 27, 96, 0.8);\n  color: #fff;\n  position: fixed;\n  top: 0;\n  left: 0;\n  right: 0;\n  z-index: 1000;\n  height: 60px;\n}\n.exam-header .header-left {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n}\n.exam-header .exam-logo {\n  width: 50px;\n  height: 50px;\n}\n.exam-header .exam-title {\n  font-family: \"University\", serif;\n  font-size: 24px;\n  font-weight: 600;\n  text-transform: uppercase;\n  color: #fff;\n  text-align: center;\n  flex-grow: 1;\n  margin: 0;\n}\n.exam-header .time-remaining {\n  text-align: right;\n  line-height: 50px;\n  margin: 0;\n  font-size: 16px;\n  font-weight: 600;\n  color: #ff0000;\n  display: inline;\n}\n\n.loading-content {\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  background: #001b60;\n}\n.loading-content .loading-circle {\n  width: 60px;\n  height: 60px;\n  border: 6px solid #ffffff;\n  border-top: 6px solid #800080;\n  border-radius: 50%;\n  animation: spin 1s linear infinite;\n  margin-bottom: 20px;\n}\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n\n.review-content {\n  max-width: calc(100% - 96px);\n  margin: 45px 96px 48px;\n  text-align: center;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-start;\n  overflow-y: auto;\n}\n.review-content .final-review-instruction {\n  margin: 0;\n  font-family: \"Poppins\", sans-serif;\n  font-size: 18px;\n  font-weight: 500;\n  color: #001b60;\n  text-align: center;\n}\n.review-content .subject-box {\n  margin: 0;\n  padding: 0;\n}\n.review-content .subject-box .subject-title-box {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 36px;\n  font-weight: 700;\n  color: #001b60;\n  margin: 0;\n}\n.review-content .subject-box .subject-selector {\n  margin-top: 2px;\n  margin-bottom: 12px;\n}\n.review-content .subject-box .subject-selector .ant-select-selector {\n  height: 34px;\n  border-radius: 6px;\n  border: 1px solid #001b60;\n  font-family: \"Poppins\", sans-serif;\n  font-size: 13px;\n  font-weight: 500;\n  color: #001b60;\n  background: #fff;\n  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);\n}\n.review-content .subject-box .subject-selector .ant-select-selector:hover {\n  border-color: #003087;\n  box-shadow: 0 3px 6px rgba(0, 27, 96, 0.15);\n}\n.review-content .subject-box .subject-selector .ant-select-arrow {\n  color: #001b60;\n}\n.review-content .warning-message {\n  font-size: 15px;\n  color: #e74c3c;\n  margin: 0;\n  font-weight: 600;\n  background: rgba(231, 76, 60, 0.08);\n  padding: 8px;\n  border-radius: 6px;\n  border: 1px solid #e74c3c;\n  order: -2;\n}\n.review-content .review-table-card:not(.final-review-card) {\n  background: #fff;\n  padding: 20px;\n  border-radius: 10px;\n  text-align: left;\n  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);\n  border: 1px solid #001b60;\n  max-width: 1500px;\n  width: 100%;\n  margin: 0 auto;\n  max-height: 500px;\n  overflow-y: auto;\n  flex-grow: 1;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar {\n  width: 8px;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-track {\n  background: #f8f9fc;\n  border-radius: 4px;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-thumb {\n  background: #001b60;\n  border-radius: 4px;\n}\n.review-content .review-table-card:not(.final-review-card)::-webkit-scrollbar-thumb:hover {\n  background: #003087;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 12px 16px;\n  border-bottom: 1px solid #ececec;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row:last-child {\n  border-bottom: none;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question {\n  flex: 1;\n  max-width: 1300px;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .question-number {\n  font-size: 16px;\n  font-weight: 500;\n  color: #666;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .question-text {\n  font-size: 20px;\n  font-weight: 600;\n  color: #001b60;\n  margin: 6px 0;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section {\n  font-size: 14px;\n  color: #333;\n  line-height: 1.4;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section .answer-text {\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .review-question .answer-section .warning-icon {\n  color: #e74c3c;\n  font-weight: 600;\n  font-size: 15px;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .edit-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 8px 18px;\n  font-size: 14px;\n  border-radius: 20px;\n  font-weight: 500;\n  transition: 0.3s ease;\n}\n.review-content .review-table-card:not(.final-review-card) .review-row .edit-button:hover {\n  background: #003087;\n  transform: translateY(-1px);\n}\n.review-content .review-table-card.final-review-card {\n  background: #fff;\n  padding: 20px;\n  border-radius: 10px;\n  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);\n  border: 1px solid #001b60;\n  max-width: 1500px;\n  width: 100%;\n  margin: 0 auto;\n  max-height: 500px;\n  overflow-y: auto;\n  flex-grow: 1;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar {\n  width: 8px;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar-track {\n  background: #f8f9fc;\n  border-radius: 4px;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar-thumb {\n  background: #001b60;\n  border-radius: 4px;\n}\n.review-content .review-table-card.final-review-card::-webkit-scrollbar-thumb:hover {\n  background: #003087;\n}\n.review-content .review-table-card.final-review-card .review-row {\n  width: 100%;\n  padding: 12px 16px;\n  border-bottom: 1px solid #ececec;\n}\n.review-content .review-table-card.final-review-card .review-row:last-child {\n  border-bottom: none;\n}\n.review-content .review-table-card.final-review-card .review-row .question-number {\n  font-size: 18px;\n  font-weight: 600;\n  color: #001b60;\n  display: block;\n}\n.review-content .review-table-card.final-review-card .review-row .question-text {\n  font-size: 20px;\n  font-weight: 600;\n  color: #001b60;\n  margin: 6px 0;\n  display: block;\n}\n.review-content .review-table-card.final-review-card .review-row .answer-section {\n  font-size: 14px;\n  color: #333;\n  line-height: 1.4;\n  display: block;\n}\n.review-content .review-table-card.final-review-card .review-row .answer-section .answer-text {\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 500;\n}\n.review-content .review-table-card.final-review-card .review-row .answer-section .warning-icon {\n  color: #e74c3c;\n  font-weight: 600;\n  font-size: 15px;\n}\n.review-content .review-navigation {\n  display: flex;\n  justify-content: center;\n  gap: 152px;\n  max-width: 1500px;\n  width: 100%;\n  margin: 4px auto 0;\n  padding: 0 20px;\n}\n.review-content .review-navigation .nav-button {\n  background: #001b60;\n  color: #fff;\n  border: none;\n  padding: 10px 24px;\n  font-size: 15px;\n  border-radius: 24px;\n  font-weight: 500;\n  transition: 0.3s ease;\n  min-width: 150px;\n}\n.review-content .review-navigation .nav-button:hover {\n  background: #003087;\n  transform: translateY(-1px);\n}\n.review-content .review-navigation .nav-button.back {\n  background: #fff;\n  color: #001b60;\n  border: 1px solid #001b60;\n}\n.review-content .review-navigation .nav-button.back:hover {\n  background: #e8f0fe;\n  transform: translateY(-1px);\n}\n.review-content.final-review .review-navigation {\n  justify-content: center;\n  gap: 0; /* Single button, no gap needed */\n}\n.review-content .exam-selection-modal .ant-modal-content {\n  padding: 0;\n  background: transparent;\n  box-shadow: none;\n  border-radius: 12px;\n}\n.review-content .exam-selection-modal .subject-card {\n  background: #f0f4f8;\n  border-radius: 12px;\n  padding: 25px;\n  text-align: center;\n  border: 1px solid #001b60;\n  box-shadow: 0 10px 25px rgba(0, 27, 96, 0.25);\n}\n.review-content .exam-selection-modal .modal-title {\n  font-family: \"Poppins\", sans-serif;\n  font-size: 22px;\n  font-weight: 600;\n  color: #001b60;\n  margin-bottom: 12px;\n}\n.review-content .exam-selection-modal .modal-instruction-text {\n  font-size: 16px;\n  color: #2c3e50;\n  font-family: \"Poppins\", sans-serif;\n  font-weight: 400;\n  margin-bottom: 25px;\n  display: block;\n}\n.review-content .exam-selection-modal .subject-selection {\n  display: flex;\n  flex-direction: column;\n  gap: 20px;\n  margin-bottom: 25px;\n}\n.review-content .exam-selection-modal .subject-option {\n  width: 100%;\n  max-width: 400px;\n  margin: 0 auto;\n  height: 60px;\n  border-radius: 8px;\n  background: #003087;\n  color: #fff;\n  font-size: 18px;\n  font-weight: 600;\n  transition: 0.3s;\n  border: none;\n}\n.review-content .exam-selection-modal .subject-option:hover:not(.ant-btn-disabled) {\n  background: #001b60;\n  transform: translateY(-3px);\n}\n.review-content .exam-selection-modal .subject-option.ant-btn-disabled {\n  background: #d3d3d3;\n  color: #7f8c8d;\n  cursor: not-allowed;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -118280,6 +118280,31 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
 ___CSS_LOADER_EXPORT___.push([module.id, ".login-container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 100vh;\n  background-color: #f0f2f5;\n}\n\n.login-card {\n  background: white;\n  padding: 2rem;\n  border-radius: 8px;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\n  width: 100%;\n  max-width: 400px;\n  text-align: center;\n}\n.login-card h2 {\n  margin-bottom: 1.5rem;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.form-group {\n  margin-bottom: 1.5rem;\n  text-align: left;\n}\n.form-group label {\n  display: block;\n  margin-bottom: 0.5rem;\n  font-weight: 600;\n  color: #555;\n}\n.form-group input {\n  width: 100%;\n  padding: 0.75rem;\n  border: 1px solid #d9d9d9;\n  border-radius: 4px;\n  font-size: 1rem;\n  transition: border-color 0.3s;\n}\n.form-group input:focus {\n  border-color: #1890ff;\n  outline: none;\n}\n\n.login-button {\n  width: 100%;\n  padding: 0.75rem;\n  background-color: #1890ff;\n  color: white;\n  border: none;\n  border-radius: 4px;\n  font-size: 1rem;\n  cursor: pointer;\n  transition: background-color 0.3s;\n}\n.login-button:hover {\n  background-color: #40a9ff;\n}\n\n.error-message {\n  color: #ff4d4f;\n  margin-bottom: 1rem;\n  font-size: 0.9rem;\n}", ""]);
+// Exports
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
+
+
+/***/ }),
+
+/***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/applicationForm.scss":
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/applicationForm.scss ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+/***/ ((module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../node_modules/css-loader/dist/runtime/api.js */ "./node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0__);
+// Imports
+
+var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
+___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=University&display=swap);"]);
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, ".application-form-container {\n  padding: 24px;\n  background: #001b60;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  font-family: \"Roboto\", sans-serif;\n  color: #fff;\n}\n.application-form-container .header-container {\n  display: flex;\n  align-items: center;\n  margin-bottom: 24px;\n  background: #001b60;\n  padding: 16px;\n  justify-content: center;\n}\n.application-form-container .header-container .logo {\n  width: 80px;\n  height: 80px;\n  margin-right: 16px;\n}\n.application-form-container .header-container .centered-title {\n  color: #fff;\n  font-family: \"University\", serif;\n  font-weight: 500;\n  margin: 0;\n  font-size: 28px;\n  text-align: center;\n}\n.application-form-container .form-card {\n  background: #ffffff;\n  border-radius: 8px;\n  max-width: 800px;\n  width: 100%;\n  margin: 0 auto;\n  padding: 24px;\n  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for formality */\n}\n.application-form-container .form-card .ant-card-head {\n  background: #001b60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  text-align: center;\n  border-radius: 4px 4px 0 0;\n}\n.application-form-container .form-card .form-item {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.application-form-container .form-card .form-item .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 400;\n}\n.application-form-container .form-card .form-item .ant-input,\n.application-form-container .form-card .form-item .ant-select,\n.application-form-container .form-card .form-item .ant-picker {\n  font-family: \"Roboto\", sans-serif;\n  color: #333;\n  height: 40px;\n  border: 1px solid #d9d9d9;\n  border-radius: 4px;\n}\n.application-form-container .form-card .custom-calendar {\n  width: 100%;\n  max-width: 400px;\n  margin: 0 auto;\n  font-size: 14px;\n  border: 1px solid #e8e8e8;\n  border-radius: 4px;\n  background: #ffffff;\n}\n.application-form-container .form-card .custom-calendar .MuiDateCalendar-root {\n  padding: 10px;\n}\n.application-form-container .form-card .custom-calendar .MuiPickersDay-root {\n  width: 40px;\n  height: 40px;\n  font-size: 14px;\n  margin: 2px;\n  border-radius: 4px;\n  transition: background-color 0.3s, color 0.3s;\n}\n.application-form-container .form-card .custom-calendar .MuiPickersDay-root.available {\n  background-color: #52c41a;\n  color: #fff;\n}\n.application-form-container .form-card .custom-calendar .MuiPickersDay-root.available:hover {\n  background-color: #73d13d;\n}\n.application-form-container .form-card .custom-calendar .MuiPickersDay-root.unavailable {\n  background-color: #ff4d4f;\n  color: #fff;\n  cursor: not-allowed;\n}\n.application-form-container .form-card .custom-calendar .MuiPickersDay-root.unavailable:hover {\n  background-color: #d9363e;\n}\n.application-form-container .form-card .custom-calendar .MuiPickersDay-root.MuiPickersDay-today {\n  border: 2px solid #1890ff;\n  background-color: #e6f7ff;\n  color: #1890ff;\n  font-weight: 500;\n}\n.application-form-container .form-card .availability-legend {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-between;\n  gap: 20px;\n  margin-top: 12px;\n  padding: 8px;\n  background: #f9f9f9;\n  border-radius: 4px;\n}\n.application-form-container .form-card .availability-legend .ant-typography {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  color: #333;\n  font-size: 12px;\n  font-weight: 500;\n}\n.application-form-container .form-card .availability-legend .legend-indicator {\n  width: 12px;\n  height: 12px;\n  display: inline-block;\n  border-radius: 2px;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.available {\n  background-color: #52c41a;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.unavailable {\n  background-color: #ff4d4f;\n}\n.application-form-container .form-card .selected-datetime {\n  margin-top: 12px;\n  padding: 8px;\n  background: #f0f7ff;\n  border: 1px solid #d9d9d9;\n  border-radius: 4px;\n  text-align: center;\n}\n.application-form-container .form-card .selected-datetime .ant-typography {\n  color: #1890ff;\n  font-weight: 500;\n}\n.application-form-container .form-card .submit-button {\n  background-color: #001b60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  width: 200px;\n  height: 40px;\n  border-radius: 4px;\n}\n.application-form-container .form-card .submit-button:hover {\n  background-color: #003087;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-modal-header {\n  background: #001b60;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-modal-header .ant-modal-title {\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.application-form-container .ant-modal .ant-modal-content {\n  border-radius: 8px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper {\n  display: flex;\n  align-items: center;\n  margin-bottom: 12px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio {\n  margin-right: 8px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner {\n  border-color: #d9d9d9;\n  width: 16px;\n  height: 16px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner:after {\n  background-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-checked .ant-radio-inner {\n  border-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-inner {\n  border-color: #ff4d4f;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-input:focus + .ant-radio-inner {\n  box-shadow: none;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -172443,7 +172468,7 @@ async function node_utils_fetchData(url) {
 class NodeFilterFactory extends BaseFilterFactory {}
 class NodeCanvasFactory extends BaseCanvasFactory {
   _createCanvas(width, height) {
-    const require = process.getBuiltinModule("module").createRequire("file:///C:/Exam/node_modules/pdfjs-dist/build/pdf.mjs");
+    const require = process.getBuiltinModule("module").createRequire("file:///C:/automated/node_modules/pdfjs-dist/build/pdf.mjs");
     const canvas = require("@napi-rs/canvas");
     return canvas.createCanvas(width, height);
   }
@@ -279261,15 +279286,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_6__);
-Object(function webpackMissingModule() { var e = new Error("Cannot find module '../css/applicationForm.scss'"); e.code = 'MODULE_NOT_FOUND'; throw e; }());
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/radio/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/LocalizationProvider'"); e.code = 'MODULE_NOT_FOUND'; throw e; }());
+Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/AdapterMoment'"); e.code = 'MODULE_NOT_FOUND'; throw e; }());
+Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/DateCalendar'"); e.code = 'MODULE_NOT_FOUND'; throw e; }());
+Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/PickersDay'"); e.code = 'MODULE_NOT_FOUND'; throw e; }());
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_11__);
+/* harmony import */ var _sass_applicationForm_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../sass/applicationForm.scss */ "./resources/sass/applicationForm.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["day"];
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
@@ -279285,10 +279321,14 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
- // Adjusted path assuming SCSS is in resources/css/
 
-var Title = antd__WEBPACK_IMPORTED_MODULE_5__["default"].Title;
-var Option = antd__WEBPACK_IMPORTED_MODULE_4__["default"].Option;
+
+
+
+
+var Title = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Title,
+  Text = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Text;
+var Option = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Option;
 var ApplicationForm = function ApplicationForm() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
       fullName: "",
@@ -279308,21 +279348,21 @@ var ApplicationForm = function ApplicationForm() {
     _useState6 = _slicedToArray(_useState5, 2),
     modalDate = _useState6[0],
     setModalDate = _useState6[1];
-  var courses = ["Accountancy", "Arts and Sciences", "Business Administration", "Criminal Justice Education", "Computer Studies", "Engineering and Technology", "Nursing", "Teacher Education", "Information Technology and Systems Management"];
+  var courses = ["Accountancy", "Arts and Sciences", "Business Administration", "Criminal Justice Education", "Computer Studies", "Engineering and Technology", "Nursing", "Teacher Education"];
   var availableDates = [{
-    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-02").toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-02").toDate(),
     available: true
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-03").toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-03").toDate(),
     available: true
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-04").toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-04").toDate(),
     available: false
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-05").toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-05").toDate(),
     available: false
   }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-06").toDate(),
+    date: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-06").toDate(),
     available: false
   }];
   var timeSlots = [{
@@ -279332,36 +279372,18 @@ var ApplicationForm = function ApplicationForm() {
     time: "1:00 PM - 3:00 PM",
     available: false
   }];
-
-  // Initialize Materialize CSS datepicker
-  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
-    var datepickers = document.querySelectorAll(".datepicker");
-    window.M.Datepicker.init(datepickers, {
-      format: "yyyy-mm-dd",
-      minDate: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-01").toDate(),
-      maxDate: moment__WEBPACK_IMPORTED_MODULE_6___default()("2025-08-31").toDate(),
-      onSelect: handleDateSelect,
-      disableDayFn: function disableDayFn(date) {
-        var dateStr = moment__WEBPACK_IMPORTED_MODULE_6___default()(date).format("YYYY-MM-DD");
-        var dateInfo = availableDates.find(function (item) {
-          return moment__WEBPACK_IMPORTED_MODULE_6___default()(item.date).format("YYYY-MM-DD") === dateStr;
-        });
-        return dateInfo && !dateInfo.available;
-      }
-    });
-  }, []);
   var handleFormChange = function handleFormChange(key, value) {
     setFormData(function (prev) {
       return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, key, value));
     });
   };
   var handleDateSelect = function handleDateSelect(date) {
-    var dateStr = moment__WEBPACK_IMPORTED_MODULE_6___default()(date).format("YYYY-MM-DD");
+    var dateStr = moment__WEBPACK_IMPORTED_MODULE_11___default()(date).format("YYYY-MM-DD");
     var dateInfo = availableDates.find(function (item) {
-      return moment__WEBPACK_IMPORTED_MODULE_6___default()(item.date).format("YYYY-MM-DD") === dateStr;
+      return moment__WEBPACK_IMPORTED_MODULE_11___default()(item.date).format("YYYY-MM-DD") === dateStr;
     });
     if (!dateInfo || !dateInfo.available) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("This date is fully booked");
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("This date is fully booked");
       return;
     }
     setModalDate(dateStr);
@@ -279372,12 +279394,13 @@ var ApplicationForm = function ApplicationForm() {
     });
     setIsModalOpen(true);
   };
-  var handleTimeSelect = function handleTimeSelect(time) {
+  var handleTimeSelect = function handleTimeSelect(e) {
+    var time = e.target.value;
     var slot = timeSlots.find(function (s) {
       return s.time === time;
     });
     if (!slot || !slot.available) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("This time slot is full");
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("This time slot is full");
       return;
     }
     setFormData(function (prev) {
@@ -279385,7 +279408,7 @@ var ApplicationForm = function ApplicationForm() {
         selectedTime: time
       });
     });
-    antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Time slot selected successfully");
+    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success("Time slot selected successfully");
   };
   var handleSubmit = function handleSubmit() {
     var fullName = formData.fullName,
@@ -279394,77 +279417,92 @@ var ApplicationForm = function ApplicationForm() {
       selectedDate = formData.selectedDate,
       selectedTime = formData.selectedTime;
     if (!fullName.trim()) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Full Name is required");
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Full Name is required");
       return;
     }
     if (!gmail.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please enter a valid Gmail address");
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please enter a valid Gmail address");
       return;
     }
     if (courses.length === 0) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please select at least one course");
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please select at least one course");
       return;
     }
     if (!selectedDate || !selectedTime) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please select a date and time");
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please select a date and time");
       return;
     }
     console.log("Form submitted:", formData);
-    antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Application submitted successfully");
+    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success("Application submitted successfully");
     setIsModalOpen(false);
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+  var customDayRenderer = function customDayRenderer(props) {
+    var day = props.day,
+      other = _objectWithoutProperties(props, _excluded);
+    var dateStr = day.format("YYYY-MM-DD");
+    var dateInfo = availableDates.find(function (item) {
+      return moment__WEBPACK_IMPORTED_MODULE_11___default()(item.date).format("YYYY-MM-DD") === dateStr;
+    });
+    var className = "";
+    if (dateInfo) {
+      className = dateInfo.available ? "available" : "unavailable";
+    }
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/PickersDay'"); e.code = 'MODULE_NOT_FOUND'; throw e; }()), _objectSpread(_objectSpread({}, other), {}, {
+      day: day,
+      className: className
+    }));
+  };
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
     className: "application-form-container",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
       className: "header-container",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("img", {
         src: "/logo.svg",
         alt: "FSUU Logo",
         className: "logo"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Title, {
         level: 1,
         className: "centered-title",
         children: "FATHER SATURNINO URIOS UNIVERSITY"
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+      title: "Application Form",
       className: "form-card",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
-        className: "card-header",
-        children: "Application Form"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
-        className: "form-content",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+        direction: "vertical",
+        size: "middle",
+        style: {
+          width: "100%"
+        },
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
-            className: "form-label",
-            children: "FULL NAME"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-            placeholder: "ENTER YOUR FULL NAME",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+            children: "Full Name (Please provide your complete legal name as per official records)"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            placeholder: "Enter your full name",
             value: formData.fullName,
             onChange: function onChange(e) {
               return handleFormChange("fullName", e.target.value);
             },
-            className: "form-input"
+            size: "large"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
-            className: "form-label",
-            children: "GMAIL ADDRESS"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-            placeholder: "ENTER YOUR GMAIL ADDRESS",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+            children: "Gmail Address (Please enter your active Gmail address for official correspondence)"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+            placeholder: "Enter your Gmail address",
             value: formData.gmail,
             onChange: function onChange(e) {
               return handleFormChange("gmail", e.target.value);
             },
-            className: "form-input"
+            size: "large"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
-            className: "form-label",
-            children: "TOP 3 COURSES"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+            children: "Top 3 Courses (Select up to three preferred courses of study)"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
             mode: "multiple",
             placeholder: "Select up to 3 courses",
             value: formData.courses,
@@ -279472,77 +279510,108 @@ var ApplicationForm = function ApplicationForm() {
               return handleFormChange("courses", value);
             },
             maxTagCount: 3,
-            className: "form-select",
-            dropdownStyle: {
-              minWidth: "300px"
+            style: {
+              width: "100%",
+              height: "auto"
             },
+            size: "large",
             children: courses.map(function (course) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Option, {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Option, {
                 value: course,
                 disabled: formData.courses.length >= 3 && !formData.courses.includes(course),
                 children: course
               }, course);
             })
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("label", {
-            className: "form-label",
-            children: "PREFERRED EXAM DATE"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("input", {
-            type: "text",
-            className: "form-input datepicker",
-            placeholder: "Select your preferred examination date"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+            children: "Preferred Exam Date (Select your preferred examination date)"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
+            className: "custom-calendar",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/LocalizationProvider'"); e.code = 'MODULE_NOT_FOUND'; throw e; }()), {
+              dateAdapter: Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/AdapterMoment'"); e.code = 'MODULE_NOT_FOUND'; throw e; }()),
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Object(function webpackMissingModule() { var e = new Error("Cannot find module '@mui/x-date-pickers/DateCalendar'"); e.code = 'MODULE_NOT_FOUND'; throw e; }()), {
+                defaultValue: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-02"),
+                minDate: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-01"),
+                maxDate: moment__WEBPACK_IMPORTED_MODULE_11___default()("2025-08-31"),
+                onChange: function onChange(newValue) {
+                  return handleDateSelect(newValue.toDate());
+                },
+                slots: {
+                  day: customDayRenderer
+                }
+              })
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
             className: "availability-legend",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
-              className: "legend-item",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
                 className: "legend-indicator available"
-              }), "Available - Green"]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
-              className: "legend-item",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+              }), " ", "Available - green (clickable)"]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
                 className: "legend-indicator unavailable"
-              }), "Slot Full - Red"]
+              }), " ", "Slot Full - Red (not clickable)"]
             })]
+          }), formData.selectedDate && formData.selectedTime && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
+            className: "selected-datetime",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
+              strong: true,
+              children: ["Selected Exam Date and Time:", " ", moment__WEBPACK_IMPORTED_MODULE_11___default()(formData.selectedDate).format("MMM D, YYYY"), " ", "- ", formData.selectedTime]
+            })
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          className: "submit-button",
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "primary",
           onClick: handleSubmit,
-          children: "SUBMIT"
+          className: "submit-button",
+          style: {
+            margin: "0 auto",
+            display: "block"
+          },
+          children: "Submit"
         })]
-      })]
-    }), isModalOpen && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
-      className: "modal-overlay",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
-        className: "modal-content",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
-          className: "modal-header",
-          children: ["Available Time Slots for", " ", modalDate ? moment__WEBPACK_IMPORTED_MODULE_6___default()(modalDate).format("MMM D, YYYY") : ""]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
-          className: "modal-body",
+      })
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+      title: "Available Time Slots for ".concat(modalDate ? moment__WEBPACK_IMPORTED_MODULE_11___default()(modalDate).format("MMM D, YYYY") : ""),
+      open: isModalOpen,
+      onCancel: function onCancel() {
+        return setIsModalOpen(false);
+      },
+      footer: null,
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+        direction: "vertical",
+        size: "middle",
+        style: {
+          width: "100%"
+        },
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"].Group, {
+          onChange: handleTimeSelect,
+          value: formData.selectedTime,
           children: timeSlots.map(function (slot) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
-              className: "time-slot ".concat(slot.available ? "available" : "unavailable"),
-              onClick: function onClick() {
-                return slot.available && handleTimeSelect(slot.time);
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+              value: slot.time,
+              disabled: !slot.available,
+              style: {
+                display: "block",
+                marginBottom: "10px",
+                color: slot.available ? "#52c41a" : "#ff4d4f"
               },
               children: [slot.time, " ", slot.available ? "" : "(Full Slot)"]
             }, slot.time);
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          className: "modal-button",
-          onClick: handleSubmit,
-          children: "Confirm Appointment"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          className: "modal-close-button",
-          onClick: function onClick() {
-            return setIsModalOpen(false);
-          },
-          children: "Close"
-        })]
-      })
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        type: "primary",
+        onClick: handleSubmit,
+        style: {
+          marginTop: "20px",
+          marginLeft: "auto",
+          marginRight: "auto",
+          display: "block"
+        },
+        children: "Confirm Appointment"
+      })]
     })]
   });
 };
@@ -279850,9 +279919,15 @@ var ExamPage = function ExamPage() {
     }
   };
   var handleEditQuestion = function handleEditQuestion(index) {
-    setEditedQuestionIndex(index);
-    setCurrentQuestionIndex(index);
-    setShowReviewPage(false);
+    if (index === null) {
+      // Return to exam page without changing question
+      setShowReviewPage(false);
+      setEditedQuestionIndex(null);
+    } else {
+      setEditedQuestionIndex(index);
+      setCurrentQuestionIndex(index);
+      setShowReviewPage(false);
+    }
   };
   var handleComplete = function handleComplete() {
     if (currentQuestionIndex === subjects[currentSubject].length - 1) {
@@ -279902,7 +279977,7 @@ var ExamPage = function ExamPage() {
         className: "time-remaining",
         children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
           className: "time-label",
-          children: "Time Remaining: "
+          children: "Time remaining: "
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
           className: "time-countdown",
           children: formatTime(timeLeft)
@@ -280059,7 +280134,7 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
 function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
- // Import useNavigate
+
 
 
 
@@ -280070,18 +280145,12 @@ var LandingPage = function LandingPage() {
     _useState2 = _slicedToArray(_useState, 2),
     isModalOpen = _useState2[0],
     setIsModalOpen = _useState2[1];
-  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState4 = _slicedToArray(_useState3, 2),
-    selectedSubject = _useState4[0],
-    setSelectedSubject = _useState4[1];
-  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
-    _useState6 = _slicedToArray(_useState5, 2),
-    completedSubjects = _useState6[0],
-    setCompletedSubjects = _useState6[1];
-  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_7__.useNavigate)(); // Hook for navigation
-
-  var subjects = ["English", "Math", "Science"]; // Match case with ExamPage
-
+    completedSubjects = _useState4[0],
+    setCompletedSubjects = _useState4[1];
+  var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_7__.useNavigate)();
+  var subjects = ["English", "Math", "Science"];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     console.log("LandingPage component mounted");
     console.log("Completed subjects:", completedSubjects);
@@ -280097,29 +280166,16 @@ var LandingPage = function LandingPage() {
     setIsModalOpen(true);
   };
   var handleSubjectSelect = function handleSubjectSelect(subject) {
-    setSelectedSubject(subject);
-  };
-  var handleConfirm = function handleConfirm() {
-    if (!selectedSubject) {
-      antd__WEBPACK_IMPORTED_MODULE_3__["default"].error("Please select a subject");
-      return;
-    }
-    console.log("Starting exam for:", selectedSubject);
-    setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [selectedSubject]));
-    // Navigate to ExamPage with selected subject and completed subjects
+    console.log("Starting exam for:", subject);
+    setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [subject]));
     navigate("/examinee/exam", {
       state: {
-        currentSubject: selectedSubject,
+        currentSubject: subject,
         completedSubjects: completedSubjects
       }
     });
-    antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Exam started for ".concat(selectedSubject));
+    antd__WEBPACK_IMPORTED_MODULE_3__["default"].success("Exam started for ".concat(subject));
     setIsModalOpen(false);
-    setSelectedSubject(null);
-  };
-  var handleCancel = function handleCancel() {
-    setIsModalOpen(false);
-    setSelectedSubject(null);
   };
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("div", {
     className: "landing-page-container",
@@ -280175,7 +280231,9 @@ var LandingPage = function LandingPage() {
       })
     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
       open: isModalOpen,
-      onCancel: handleCancel,
+      onCancel: function onCancel() {
+        return setIsModalOpen(false);
+      },
       footer: null,
       className: "exam-selection-modal",
       children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
@@ -280192,7 +280250,7 @@ var LandingPage = function LandingPage() {
           className: "subject-selection",
           children: subjects.map(function (subject) {
             return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              className: "subject-option ".concat(selectedSubject === subject ? "selected" : ""),
+              className: "subject-option",
               onClick: function onClick() {
                 return handleSubjectSelect(subject);
               },
@@ -280203,17 +280261,6 @@ var LandingPage = function LandingPage() {
               })
             }, subject);
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("div", {
-          className: "modal-footer-buttons",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: handleCancel,
-            className: "modal-cancel-button",
-            children: "Cancel"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: handleConfirm,
-            className: "modal-confirm-button",
-            children: "Confirm"
-          })]
         })]
       })
     })]
@@ -280241,41 +280288,17 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
 /* harmony import */ var _sass_Examinee_ResultPage_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../sass/Examinee/ResultPage.scss */ "./resources/sass/Examinee/ResultPage.scss");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
-function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
-function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
-function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
-function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
 
 
-
-var Title = antd__WEBPACK_IMPORTED_MODULE_3__["default"].Title,
-  Text = antd__WEBPACK_IMPORTED_MODULE_3__["default"].Text;
+var Title = antd__WEBPACK_IMPORTED_MODULE_3__["default"].Title;
 var ResultPage = function ResultPage() {
   var location = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_4__.useLocation)();
   var _ref = location.state || {},
     allSubjects = _ref.allSubjects,
     allAnswers = _ref.allAnswers;
-  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(true),
-    _useState2 = _slicedToArray(_useState, 2),
-    isLoading = _useState2[0],
-    setIsLoading = _useState2[1];
-  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Please Wait..."),
-    _useState4 = _slicedToArray(_useState3, 2),
-    loadingMessage = _useState4[0],
-    setLoadingMessage = _useState4[1];
-  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
-    setTimeout(function () {
-      setLoadingMessage("VIEWING YOUR RESULT...");
-    }, 1000);
-    setTimeout(function () {
-      setIsLoading(false);
-    }, 2000);
-  }, []);
   var calculateResultSummary = function calculateResultSummary() {
     var summary = {
       name: "Examinee Name",
@@ -280285,11 +280308,6 @@ var ResultPage = function ResultPage() {
       examDate: "2025-08-07",
       totalScore: 0,
       standardScores: [],
-      oslat: {
-        score: 0,
-        percentile: 0,
-        remarks: ""
-      },
       recommendations: [],
       chosenCourses: []
     };
@@ -280315,11 +280333,6 @@ var ResultPage = function ResultPage() {
         remarks: score >= 90 ? "Excellent" : score >= 80 ? "Good" : "Satisfactory"
       });
     });
-    summary.oslat = {
-      score: summary.totalScore,
-      percentile: summary.totalScore + 5,
-      remarks: "Strong Performance"
-    };
     summary.recommendations = [{
       course: "Computer Science",
       compatibility: 95
@@ -280348,8 +280361,7 @@ var ResultPage = function ResultPage() {
     month: "short",
     day: "numeric",
     year: "numeric"
-  }); // e.g., "Thursday, Aug 7, 2025" at 05:10 PM PST
-
+  });
   var summaryColumns = [{
     title: "Details",
     dataIndex: "details",
@@ -280393,22 +280405,6 @@ var ResultPage = function ResultPage() {
     dataIndex: "remarks",
     key: "remarks"
   }];
-  var oslatColumns = [{
-    title: "Score",
-    dataIndex: "score",
-    key: "score"
-  }, {
-    title: "Percentile (%)",
-    dataIndex: "percentile",
-    key: "percentile",
-    render: function render(p) {
-      return "".concat(p, "%");
-    }
-  }, {
-    title: "Remarks",
-    dataIndex: "remarks",
-    key: "remarks"
-  }];
   var recommendationColumns = [{
     title: "Course",
     dataIndex: "course",
@@ -280431,38 +280427,6 @@ var ResultPage = function ResultPage() {
       });
     }
   }];
-  if (isLoading) {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
-      className: "result-page",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("header", {
-        className: "exam-header",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
-          className: "header-left",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("img", {
-            src: "/logo.svg",
-            alt: "FSUU Logo",
-            className: "exam-logo"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
-            level: 2,
-            className: "exam-title",
-            children: "FATHER SATURNINO URIOS UNIVERSITY"
-          })]
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
-        className: "loading-content",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("div", {
-          className: "loading-circle"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Text, {
-          strong: true,
-          style: {
-            color: "#fff",
-            fontSize: "18px"
-          },
-          children: loadingMessage
-        })]
-      })]
-    });
-  }
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
     className: "result-page",
     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)("header", {
@@ -280506,20 +280470,6 @@ var ResultPage = function ResultPage() {
           }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
             columns: scoreColumns,
             dataSource: resultSummary.standardScores,
-            pagination: false,
-            size: "small",
-            bordered: true,
-            className: "data-table"
-          })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsxs)("div", {
-          className: "result-box",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(Title, {
-            level: 5,
-            className: "box-header",
-            children: "OSLAT Results"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_6__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-            columns: oslatColumns,
-            dataSource: [resultSummary.oslat],
             pagination: false,
             size: "small",
             bordered: true,
@@ -280581,8 +280531,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
 /* harmony import */ var react_router_dom__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! react-router-dom */ "./node_modules/react-router/index.js");
 /* harmony import */ var _sass_Examinee_ReviewPage_scss__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../sass/Examinee/ReviewPage.scss */ "./resources/sass/Examinee/ReviewPage.scss");
-/* harmony import */ var _sass_Examinee_ExamSelectionModal_scss__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../sass/Examinee/ExamSelectionModal.scss */ "./resources/sass/Examinee/ExamSelectionModal.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
@@ -280593,7 +280542,6 @@ function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) 
 function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
 function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
 function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
-
 
 
 
@@ -280636,8 +280584,8 @@ var ReviewPage = function ReviewPage(_ref) {
     setDisplaySubject = _useState0[1];
   var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState10 = _slicedToArray(_useState1, 2),
-    isLoading = _useState10[0],
-    setIsLoading = _useState10[1];
+    isLoadingResult = _useState10[0],
+    setIsLoadingResult = _useState10[1];
   var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Please Wait..."),
     _useState12 = _slicedToArray(_useState11, 2),
     loadingMessage = _useState12[0],
@@ -280660,20 +280608,14 @@ var ReviewPage = function ReviewPage(_ref) {
   };
   var handleSubjectSelect = function handleSubjectSelect(subject) {
     setSelectedSubject(subject);
-  };
-  var handleConfirm = function handleConfirm() {
-    if (!selectedSubject) {
+    if (subject) {
+      setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [subject]));
+      onProceed(subject);
+      setIsModalOpen(false);
+      setSelectedSubject(null);
+    } else {
       antd__WEBPACK_IMPORTED_MODULE_2__["default"].error("Please select a subject");
-      return;
     }
-    setCompletedSubjects([].concat(_toConsumableArray(completedSubjects), [subject]));
-    onProceed(selectedSubject);
-    setIsModalOpen(false);
-    setSelectedSubject(null);
-  };
-  var handleCancel = function handleCancel() {
-    setIsModalOpen(false);
-    setSelectedSubject(null);
   };
   var handleFinalReviewConfirm = function handleFinalReviewConfirm() {
     setFinalReview(true);
@@ -280684,97 +280626,100 @@ var ReviewPage = function ReviewPage(_ref) {
     setIsFinalReviewModalOpen(false);
   };
   var handleViewResult = function handleViewResult() {
-    setIsLoading(true);
-    setLoadingMessage("Please Wait...");
-
-    // Simulate loading sequence
-    setTimeout(function () {
-      setLoadingMessage("VIEWING YOUR RESULT...");
-    }, 1000);
-
-    // Navigate after 2 seconds total delay
-    setTimeout(function () {
-      navigate("/examinee/ResultPage", {
-        state: {
-          allSubjects: allSubjects,
-          allAnswers: allAnswers
-        }
-      });
-      setIsLoading(false);
-    }, 2000);
+    setIsLoadingResult(true);
   };
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    if (isLoadingResult) {
+      setTimeout(function () {
+        setLoadingMessage("VIEWING YOUR RESULT...");
+      }, 1000);
+      setTimeout(function () {
+        navigate("/examinee/ResultPage", {
+          state: {
+            allSubjects: allSubjects,
+            allAnswers: allAnswers
+          }
+        });
+      }, 2000);
+    }
+  }, [isLoadingResult, navigate, allSubjects, allAnswers]);
   var handleSubjectChange = function handleSubjectChange(value) {
     setDisplaySubject(value);
   };
-
-  // Common modal components to avoid duplication
+  var handleBack = function handleBack() {
+    if (finalReview) {
+      setFinalReview(false);
+      setIsFinalReviewModalOpen(true);
+      return;
+    }
+    var subjectOrder = ["English", "Math", "Science"];
+    var currentIndex = subjectOrder.indexOf(subject);
+    if (currentIndex > 0) {
+      var prevSubject = subjectOrder[currentIndex - 1];
+      if (completedSubjects.includes(subject)) {
+        setCompletedSubjects(completedSubjects.filter(function (s) {
+          return s !== subject;
+        }));
+      }
+      onProceed(prevSubject);
+    } else {
+      onEdit(null);
+    }
+  };
   var renderSubjectSelectionModal = function renderSubjectSelectionModal() {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
       open: isModalOpen,
-      onCancel: handleCancel,
       footer: null,
       className: "exam-selection-modal",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
         className: "subject-card",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
           level: 3,
           className: "modal-title",
           children: "Select Your Subject"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
           className: "modal-instruction-text",
           children: "Select a subject to begin. Each subject is limited to 40 minutes, with one subject at a time."
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
           className: "subject-selection",
           children: availableSubjects.map(function (subject) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               className: "subject-option ".concat(selectedSubject === subject ? "selected" : ""),
               onClick: function onClick() {
                 return handleSubjectSelect(subject);
               },
               disabled: completedSubjects.includes(subject),
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                 className: "option-text",
                 children: subject
               })
             }, subject);
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
-          className: "modal-footer-buttons",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: handleCancel,
-            className: "modal-cancel-button",
-            children: "Cancel"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-            onClick: handleConfirm,
-            className: "modal-confirm-button",
-            children: "Confirm"
-          })]
         })]
       })
     });
   };
   var renderFinalReviewModal = function renderFinalReviewModal() {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
       open: isFinalReviewModalOpen,
-      onCancel: handleFinalReviewCancel,
       footer: null,
       className: "exam-selection-modal",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
         className: "subject-card",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
           level: 3,
           className: "modal-title",
           children: "You have completed all subjects."
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
           className: "modal-instruction-text",
           children: "Please review the summary of your progress below before submitting your exam. Once you submit, you will not be able to return or change your answers."
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
           className: "modal-footer-buttons",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             onClick: handleFinalReviewCancel,
             className: "modal-cancel-button",
             children: "Cancel"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             onClick: handleFinalReviewConfirm,
             className: "modal-confirm-button",
             children: "Final Review"
@@ -280783,46 +280728,63 @@ var ReviewPage = function ReviewPage(_ref) {
       })
     });
   };
+  if (isLoadingResult) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+      className: "loading-page",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        className: "loading-content",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+          className: "loading-circle"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Text, {
+          strong: true,
+          style: {
+            color: "#fff",
+            fontSize: "18px"
+          },
+          children: loadingMessage
+        })]
+      })
+    });
+  }
   if (finalReview) {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
-      className: "review-page",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("header", {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+      className: "review-page final-review",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("header", {
         className: "exam-header",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
           className: "header-left",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("img", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
             src: "/logo.svg",
             alt: "FSUU Logo",
             className: "exam-logo"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
             level: 2,
             className: "exam-title",
             children: "FATHER SATURNINO URIOS UNIVERSITY"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
-          className: "time-remaining",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
-            className: "time-label",
-            children: "Time Remaining: "
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
-            className: "time-countdown",
-            children: formatTime(timeLeft)
-          })]
-        })]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
         className: "review-content",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+          className: "warning-message",
+          children: unansweredCount > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.Fragment, {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+              className: "warning-icon",
+              children: "\u26A0\uFE0F"
+            }), "You have left ", unansweredCount, " question", unansweredCount > 1 ? "s" : "", " unanswered"]
+          })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
           className: "final-review-instruction",
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Text, {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Text, {
             strong: true,
             style: {
               fontSize: "18px"
             },
             children: "All Subjects Complete! Here is a summary of your answers before we show your final result. All answers are locked. Click below to view your result."
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
           className: "subject-box",
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
             value: displaySubject,
             onChange: handleSubjectChange,
             className: "subject-selector",
@@ -280830,33 +280792,33 @@ var ReviewPage = function ReviewPage(_ref) {
               width: 200
             },
             children: ["English", "Math", "Science"].map(function (subj) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Option, {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Option, {
                 value: subj,
                 children: subj
               }, subj);
             })
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
-          className: "review-table-card",
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+          className: "review-table-card final-review-card",
           children: allSubjects[displaySubject].map(function (question, index) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
               className: "review-row",
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
                 className: "review-question",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
                   className: "question-number",
                   children: ["QUESTION ", index + 1, ".", " "]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                   className: "question-text",
                   children: question.question
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
                   className: "answer-section",
-                  children: allAnswers[displaySubject][index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
+                  children: allAnswers[displaySubject][index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
                     className: "answer-text",
-                    children: ["Answer:", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("strong", {
+                    children: ["Answer:", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("strong", {
                       children: question.type === "Multiple Choice" ? question.choices[allAnswers[displaySubject][index]] : allAnswers[displaySubject][index]
                     })]
-                  }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+                  }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                     className: "warning-icon",
                     children: "\u26A0\uFE0F Unanswered"
                   })
@@ -280864,84 +280826,84 @@ var ReviewPage = function ReviewPage(_ref) {
               })
             }, index);
           })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
           className: "review-navigation",
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             onClick: handleViewResult,
             className: "nav-button proceed",
-            disabled: isLoading,
-            children: isLoading ? loadingMessage : "View Final Result"
+            children: "View Final Result"
           })
         })]
       }), renderSubjectSelectionModal(), renderFinalReviewModal()]
     });
   }
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
     className: "review-page",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("header", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("header", {
       className: "exam-header",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
         className: "header-left",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("img", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
           src: "/logo.svg",
           alt: "FSUU Logo",
           className: "exam-logo"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
           level: 2,
           className: "exam-title",
           children: "FATHER SATURNINO URIOS UNIVERSITY"
         })]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
         className: "time-remaining",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
-          className: "time-label",
-          children: "Time Remaining: "
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
-          className: "time-countdown",
-          children: formatTime(timeLeft)
-        })]
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
+          style: {
+            color: "#ff0000"
+          },
+          children: ["Time remaining: ", formatTime(timeLeft)]
+        })
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
       className: "review-content",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+        className: "warning-message",
+        children: unansweredCount > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.Fragment, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+            className: "warning-icon",
+            children: "\u26A0\uFE0F"
+          }), "You have left ", unansweredCount, " question", unansweredCount > 1 ? "s" : "", " unanswered"]
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
         className: "subject-box",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(Title, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(Title, {
           level: 2,
           className: "subject-title-box",
           children: subject.toUpperCase()
         })
-      }), unansweredCount > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
-        className: "warning-message",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
-          className: "warning-icon",
-          children: "\u26A0\uFE0F"
-        }), "You have left ", unansweredCount, " question", unansweredCount > 1 ? "s" : "", " unanswered"]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
         className: "review-table-card",
         children: questions.map(function (question, index) {
-          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
             className: "review-row",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
               className: "review-question",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
                 className: "question-number",
                 children: ["QUESTION ", index + 1, ".", " "]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                 className: "question-text",
                 children: question.question
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
                 className: "answer-section",
-                children: answers[index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("span", {
+                children: answers[index] !== null ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("span", {
                   className: "answer-text",
-                  children: ["Answer:", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("strong", {
+                  children: ["Answer:", " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("strong", {
                     children: question.type === "Multiple Choice" ? question.choices[answers[index]] : answers[index]
                   })]
-                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
+                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
                   className: "warning-icon",
                   children: "\u26A0\uFE0F Unanswered"
                 })
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               className: "edit-button",
               onClick: function onClick() {
                 return onEdit(index);
@@ -280950,15 +280912,13 @@ var ReviewPage = function ReviewPage(_ref) {
             })]
           }, index);
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
         className: "review-navigation",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          onClick: function onClick() {
-            return onEdit(0);
-          },
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          onClick: handleBack,
           className: "nav-button back",
           children: "Back"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           onClick: handleProceed,
           className: "nav-button proceed",
           children: completedSubjects.length >= 2 ? "Review All Subjects" : "Proceed to Next Subject"
@@ -281804,6 +281764,36 @@ var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js
 __webpack_require__.r(__webpack_exports__);
 // extracted by mini-css-extract-plugin
 
+
+/***/ }),
+
+/***/ "./resources/sass/applicationForm.scss":
+/*!*********************************************!*\
+  !*** ./resources/sass/applicationForm.scss ***!
+  \*********************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicationForm_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !!../../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!../../node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./applicationForm.scss */ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/applicationForm.scss");
+
+            
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicationForm_scss__WEBPACK_IMPORTED_MODULE_1__["default"], options);
+
+
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_applicationForm_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
 
 /***/ }),
 

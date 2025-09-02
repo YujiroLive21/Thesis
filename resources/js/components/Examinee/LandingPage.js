@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Card, Button, Space, Typography, Modal, message } from "antd";
-import { useNavigate } from "react-router-dom"; // Import useNavigate
+import { useNavigate } from "react-router-dom";
 import "../../../sass/Examinee/LandingPage.scss";
 import "../../../sass/Examinee/ExamSelectionModal.scss";
 
@@ -8,11 +8,10 @@ const { Title, Text } = Typography;
 
 const LandingPage = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
-    const [selectedSubject, setSelectedSubject] = useState(null);
     const [completedSubjects, setCompletedSubjects] = useState([]);
-    const navigate = useNavigate(); // Hook for navigation
+    const navigate = useNavigate();
 
-    const subjects = ["English", "Math", "Science"]; // Match case with ExamPage
+    const subjects = ["English", "Math", "Science"];
 
     useEffect(() => {
         console.log("LandingPage component mounted");
@@ -33,28 +32,13 @@ const LandingPage = () => {
     };
 
     const handleSubjectSelect = (subject) => {
-        setSelectedSubject(subject);
-    };
-
-    const handleConfirm = () => {
-        if (!selectedSubject) {
-            message.error("Please select a subject");
-            return;
-        }
-        console.log("Starting exam for:", selectedSubject);
-        setCompletedSubjects([...completedSubjects, selectedSubject]);
-        // Navigate to ExamPage with selected subject and completed subjects
+        console.log("Starting exam for:", subject);
+        setCompletedSubjects([...completedSubjects, subject]);
         navigate("/examinee/exam", {
-            state: { currentSubject: selectedSubject, completedSubjects },
+            state: { currentSubject: subject, completedSubjects },
         });
-        message.success(`Exam started for ${selectedSubject}`);
+        message.success(`Exam started for ${subject}`);
         setIsModalOpen(false);
-        setSelectedSubject(null);
-    };
-
-    const handleCancel = () => {
-        setIsModalOpen(false);
-        setSelectedSubject(null);
     };
 
     return (
@@ -116,7 +100,7 @@ const LandingPage = () => {
 
             <Modal
                 open={isModalOpen}
-                onCancel={handleCancel}
+                onCancel={() => setIsModalOpen(false)}
                 footer={null}
                 className="exam-selection-modal"
             >
@@ -132,31 +116,13 @@ const LandingPage = () => {
                         {subjects.map((subject) => (
                             <Button
                                 key={subject}
-                                className={`subject-option ${
-                                    selectedSubject === subject
-                                        ? "selected"
-                                        : ""
-                                }`}
+                                className={`subject-option`}
                                 onClick={() => handleSubjectSelect(subject)}
                                 disabled={completedSubjects.includes(subject)}
                             >
                                 <span className="option-text">{subject}</span>
                             </Button>
                         ))}
-                    </div>
-                    <div className="modal-footer-buttons">
-                        <Button
-                            onClick={handleCancel}
-                            className="modal-cancel-button"
-                        >
-                            Cancel
-                        </Button>
-                        <Button
-                            onClick={handleConfirm}
-                            className="modal-confirm-button"
-                        >
-                            Confirm
-                        </Button>
                     </div>
                 </Card>
             </Modal>
