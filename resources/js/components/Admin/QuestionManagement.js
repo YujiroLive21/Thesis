@@ -14,7 +14,6 @@ import {
     Checkbox,
     Upload,
     message,
-    Alert,
 } from "antd";
 import {
     MenuFoldOutlined,
@@ -48,49 +47,65 @@ const QuestionManagement = () => {
     const [isArchiveViewModalVisible, setIsArchiveViewModalVisible] =
         useState(false);
     const [isViewModalVisible, setIsViewModalVisible] = useState(false);
-    const [isErrorModalVisible, setIsErrorModalVisible] = useState(false);
-    const [uploadErrors, setUploadErrors] = useState([]);
     const [viewingQuestion, setViewingQuestion] = useState(null);
     const [editingQuestion, setEditingQuestion] = useState(null);
     const [form] = Form.useForm();
     const [questionType, setQuestionType] = useState("Multiple Choice");
-    const [choices, setChoices] = useState([""]);
+    const [choices, setChoices] = useState([]);
     const [searchText, setSearchText] = useState("");
     const [subjectFilter, setSubjectFilter] = useState("All");
     const [typeFilter, setTypeFilter] = useState("All");
     const [imageFile, setImageFile] = useState(null);
+    const [removeImage, setRemoveImage] = useState(false);
     const [uploading, setUploading] = useState(false);
     const [fileList, setFileList] = useState([]);
     const {
         token: { colorBgContainer, borderRadiusLG },
     } = theme.useToken();
 
-    // Fetch questions
-    useEffect(() => {
-        fetchQuestions();
-        fetchArchivedQuestions();
-    }, [searchText, subjectFilter, typeFilter]);
-
-    const fetchQuestions = async () => {
-        try {
-            const response = await api.get("/api/admin/questions", {
-                params: {
-                    search: searchText,
-                    subject: subjectFilter,
-                    type: typeFilter,
-                },
-                headers: {
-                    Authorization: `Bearer ${localStorage.getItem(
-                        "access_token"
-                    )}`,
-                },
-            });
-            setQuestions(response.data);
-        } catch (error) {
-            message.error(
-                "Failed to fetch questions: " +
-                    (error.response?.data?.message || error.message)
-            );
+    // Fetch questions with retry mechanism
+    const fetchQuestions = async (retryCount = 3, delay = 500) => {
+        for (let attempt = 1; attempt <= retryCount; attempt++) {
+            try {
+                const response = await api.get("/api/admin/questions", {
+                    params: {
+                        search: searchText || null,
+                        subject: subjectFilter === "All" ? null : subjectFilter,
+                        type: typeFilter === "All" ? null : typeFilter,
+                        _t: new Date().getTime(),
+                    },
+                    headers: {
+                        Authorization: `Bearer ${localStorage.getItem(
+                            "access_token"
+                        )}`,
+                    },
+                });
+                console.log(
+                    "Fetched questions (attempt",
+                    attempt,
+                    "):",
+                    response.data
+                );
+                const questionsData = Array.isArray(response.data)
+                    ? response.data
+                    : [];
+                setQuestions(questionsData);
+                return; // Success, exit retry loop
+            } catch (error) {
+                console.error(
+                    `Fetch questions error (attempt ${attempt}):`,
+                    error
+                );
+                if (attempt === retryCount) {
+                    message.error(
+                        "Failed to fetch questions: " +
+                            (error.response?.data?.message || error.message)
+                    );
+                    setQuestions([]);
+                } else {
+                    await new Promise((resolve) => setTimeout(resolve, delay));
+                }
+            }
         }
     };
 
@@ -98,9 +113,10 @@ const QuestionManagement = () => {
         try {
             const response = await api.get("/api/admin/questions/archived", {
                 params: {
-                    search: searchText,
-                    subject: subjectFilter,
-                    type: typeFilter,
+                    search: searchText || null,
+                    subject: subjectFilter === "All" ? null : subjectFilter,
+                    type: typeFilter === "All" ? null : typeFilter,
+                    _t: new Date().getTime(),
                 },
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem(
@@ -108,36 +124,53 @@ const QuestionManagement = () => {
                     )}`,
                 },
             });
-            setArchivedQuestions(response.data);
+            console.log("Fetched archived questions:", response.data);
+            setArchivedQuestions(
+                Array.isArray(response.data) ? response.data : []
+            );
         } catch (error) {
+            console.error("Fetch archived questions error:", error);
             message.error(
                 "Failed to fetch archived questions: " +
                     (error.response?.data?.message || error.message)
             );
+            setArchivedQuestions([]);
         }
     };
 
-    // Handle modal visibility
+    useEffect(() => {
+        fetchQuestions();
+        fetchArchivedQuestions();
+    }, [searchText, subjectFilter, typeFilter]);
+
     const showAddModal = () => {
         setIsAddModalVisible(true);
-        setChoices([""]);
-        form.resetFields();
+        setChoices([]);
         setImageFile(null);
+        setQuestionType("Multiple Choice");
+        form.resetFields();
     };
 
     const showEditModal = (question) => {
         setEditingQuestion(question);
         setIsEditModalVisible(true);
         setQuestionType(question.type);
-        setChoices(question.choices || [""]);
-        setImageFile(
-            question.image ? { name: question.image.split("/").pop() } : null
+        setChoices(
+            question.choices ? question.choices.map((c) => c?.trim() || "") : []
         );
+        setImageFile(
+            question.image
+                ? { name: question.image.split("/").pop(), url: question.image }
+                : null
+        );
+        setRemoveImage(false);
         form.setFieldsValue({
-            ...question,
+            subject: question.subject,
+            type: question.type,
             question_text: question.questionText,
-            correct_answer: question.correctAnswer,
+            correct_answer: question.correctAnswer || undefined,
         });
+        console.log("Opening edit modal for question:", question);
     };
 
     const showArchiveModal = () => {
@@ -153,37 +186,22 @@ const QuestionManagement = () => {
         setIsViewModalVisible(true);
     };
 
-    const showErrorModal = (errors) => {
-        const formattedErrors = errors.map((error) => {
-            if (
-                error.includes("choices must be an array") ||
-                error.includes("choices must have at least 1 items")
-            ) {
-                return `${error} Ensure Multiple Choice questions have A-D choices. For Fill in the Blank, include an underscore (_). For Problem Solving, provide a correct answer without choices. For Essay, omit choices and answer.`;
-            } else if (error.includes("correct_answer is required")) {
-                return `${error} Provide an answer for Multiple Choice, Fill in the Blank, or Problem Solving questions. Essay questions do not require an answer.`;
-            } else if (error.includes("subject must be one of")) {
-                return `${error} Use Math, Science, or English as the subject.`;
-            }
-            return error;
-        });
-        setUploadErrors(formattedErrors);
-        setIsErrorModalVisible(true);
-    };
-
     const handleAddCancel = () => {
         setIsAddModalVisible(false);
         form.resetFields();
-        setChoices([""]);
+        setChoices([]);
         setImageFile(null);
+        setQuestionType("Multiple Choice");
     };
 
     const handleEditCancel = () => {
         setIsEditModalVisible(false);
         setEditingQuestion(null);
         form.resetFields();
-        setChoices([""]);
+        setChoices([]);
         setImageFile(null);
+        setRemoveImage(false);
+        setQuestionType("Multiple Choice");
     };
 
     const handleArchiveCancel = () => {
@@ -199,32 +217,44 @@ const QuestionManagement = () => {
         setViewingQuestion(null);
     };
 
-    const handleErrorModalCancel = () => {
-        setIsErrorModalVisible(false);
-        setUploadErrors([]);
-    };
-
-    // Handle form submission
     const handleAddConfirm = async (values) => {
         const formData = new FormData();
         formData.append("subject", values.subject);
         formData.append("type", values.type);
         formData.append("question_text", values.question_text);
+
         if (values.type === "Multiple Choice") {
-            formData.append(
-                "choices",
-                JSON.stringify(choices.filter((c) => c))
-            );
-            formData.append("correct_answer", values.correct_answer);
+            const validChoices = choices
+                .filter((c) => c.trim() !== "")
+                .map((c) => c.trim());
+            if (validChoices.length < 2) {
+                message.error(
+                    "Multiple Choice questions must have at least 2 non-empty choices."
+                );
+                return;
+            }
+            formData.append("choices", JSON.stringify(validChoices));
+            if (!values.correct_answer) {
+                message.error(
+                    "Please select a correct answer for Multiple Choice."
+                );
+                return;
+            }
+            formData.append("correct_answer", values.correct_answer.trim());
         } else if (
             values.type === "Fill in the Blank" ||
             values.type === "Problem Solving"
         ) {
-            formData.append("correct_answer", values.correct_answer);
+            if (values.correct_answer) {
+                formData.append("correct_answer", values.correct_answer.trim());
+            }
         }
-        if (imageFile) {
+
+        if (imageFile && imageFile instanceof File) {
             formData.append("image", imageFile);
         }
+
+        console.log("Add form data:", Object.fromEntries(formData));
 
         try {
             const response = await api.post("/api/admin/questions", formData, {
@@ -235,40 +265,97 @@ const QuestionManagement = () => {
                     "Content-Type": "multipart/form-data",
                 },
             });
-            setQuestions([...questions, response.data.question]);
+            console.log("Add response:", response.data);
             message.success("Question added successfully");
             setIsAddModalVisible(false);
             form.resetFields();
-            setChoices([""]);
+            setChoices([]);
             setImageFile(null);
+            setQuestionType("Multiple Choice");
+            await fetchQuestions();
         } catch (error) {
-            message.error(
-                "Failed to add question: " +
-                    (error.response?.data?.message || error.message)
-            );
+            console.error("Add question error:", error);
+            const errorMessage = error.response?.data?.message || error.message;
+            const errors = error.response?.data?.errors
+                ? Object.values(error.response.data.errors).flat().join("; ")
+                : errorMessage;
+            message.error(`Failed to add question: ${errors}`);
         }
     };
 
     const handleEditConfirm = async (values) => {
         const formData = new FormData();
-        formData.append("subject", values.subject);
-        formData.append("type", values.type);
-        formData.append("question_text", values.question_text);
-        if (values.type === "Multiple Choice") {
-            formData.append(
-                "choices",
-                JSON.stringify(choices.filter((c) => c))
-            );
-            formData.append("correct_answer", values.correct_answer);
+
+        // Append fields if provided
+        if (values.subject) formData.append("subject", values.subject);
+        if (values.type) formData.append("type", values.type);
+        if (values.question_text)
+            formData.append("question_text", values.question_text);
+
+        const currentType = values.type || editingQuestion.type;
+        if (currentType === "Multiple Choice") {
+            const validChoices = choices
+                .filter((c) => c.trim() !== "")
+                .map((c) => c.trim());
+            if (validChoices.length < 2) {
+                message.error(
+                    "Multiple Choice questions must have at least 2 non-empty choices."
+                );
+                return;
+            }
+            formData.append("choices", JSON.stringify(validChoices));
+            if (values.correct_answer) {
+                if (!validChoices.includes(values.correct_answer.trim())) {
+                    message.error(
+                        "Correct answer must be one of the choices for Multiple Choice."
+                    );
+                    return;
+                }
+                formData.append("correct_answer", values.correct_answer.trim());
+            }
         } else if (
-            values.type === "Fill in the Blank" ||
-            values.type === "Problem Solving"
+            currentType === "Fill in the Blank" ||
+            currentType === "Problem Solving"
         ) {
-            formData.append("correct_answer", values.correct_answer);
+            if (values.correct_answer) {
+                if (!values.correct_answer.trim()) {
+                    message.error(
+                        `Correct answer is required for ${currentType}.`
+                    );
+                    return;
+                }
+                formData.append("correct_answer", values.correct_answer.trim());
+            }
+        } else if (currentType === "Essay") {
+            formData.append("choices", JSON.stringify([]));
+            formData.append("correct_answer", "");
         }
-        if (imageFile) {
+
+        if (imageFile && imageFile instanceof File && removeImage) {
+            message.error(
+                "Cannot upload a new image and remove the existing image simultaneously."
+            );
+            return;
+        }
+        if (imageFile && imageFile instanceof File) {
             formData.append("image", imageFile);
         }
+        if (removeImage) {
+            formData.append("remove_image", "true");
+        }
+
+        // Check if there are any changes
+        if (!formData.entries().next().value) {
+            message.warning("No changes made to the question.");
+            setIsEditModalVisible(false);
+            return;
+        }
+
+        console.log(
+            "Edit form data for ID:",
+            editingQuestion.key,
+            Object.fromEntries(formData)
+        );
 
         try {
             const response = await api.put(
@@ -283,26 +370,49 @@ const QuestionManagement = () => {
                     },
                 }
             );
-            setQuestions(
-                questions.map((q) =>
-                    q.key === editingQuestion.key ? response.data.question : q
-                )
-            );
+            console.log("Update response:", response.data);
+            // Validate response
+            if (!response.data.question || !response.data.question.key) {
+                throw new Error("Invalid response format from server");
+            }
             message.success("Question updated successfully");
             setIsEditModalVisible(false);
             setEditingQuestion(null);
             form.resetFields();
-            setChoices([""]);
             setImageFile(null);
+            setRemoveImage(false);
+            setQuestionType("Multiple Choice");
+            // Temporarily clear filters to ensure updated question appears
+            const prevSearch = searchText;
+            const prevSubject = subjectFilter;
+            const prevType = typeFilter;
+            setSearchText("");
+            setSubjectFilter("All");
+            setTypeFilter("All");
+            await fetchQuestions();
+            // Restore filters
+            setSearchText(prevSearch);
+            setSubjectFilter(prevSubject);
+            setTypeFilter(prevType);
         } catch (error) {
-            message.error(
-                "Failed to update question: " +
-                    (error.response?.data?.message || error.message)
-            );
+            console.error("Update question error:", error);
+            let errorMessage = "Failed to update question";
+            if (error.response) {
+                errorMessage = error.response.data?.message || error.message;
+                const errors = error.response.data?.errors
+                    ? Object.values(error.response.data.errors)
+                          .flat()
+                          .join("; ")
+                    : null;
+                if (errors) errorMessage += `: ${errors}`;
+            } else if (error.request) {
+                errorMessage =
+                    "No response from server. Please check your network connection.";
+            }
+            message.error(errorMessage);
         }
     };
 
-    // Handle file upload
     const handleUpload = async ({ file, fileList }) => {
         const allowedTypes = [".docx", ".pdf"];
         const fileExtension = file.name
@@ -340,8 +450,8 @@ const QuestionManagement = () => {
                 }
             );
 
+            console.log("Upload response:", response.data);
             if (response.data.questions.length > 0) {
-                setQuestions([...questions, ...response.data.questions]);
                 message.success(
                     `Successfully uploaded ${response.data.questions.length} question(s) from ${file.name}!`,
                     3
@@ -349,29 +459,29 @@ const QuestionManagement = () => {
             }
 
             if (response.data.errors.length > 0) {
-                showErrorModal(response.data.errors);
+                message.error(
+                    `Upload errors: ${response.data.errors.join("; ")}`,
+                    5
+                );
             } else if (response.data.questions.length === 0) {
                 message.error("No valid questions found in the file.", 3);
             }
 
             setFileList([]);
             setUploading(false);
+            await fetchQuestions();
         } catch (error) {
-            if (error.response && error.response.status === 422) {
-                showErrorModal(error.response.data.errors);
-            } else {
-                message.error(
-                    "Failed to upload file: " +
-                        (error.response?.data?.message || error.message),
-                    3
-                );
-            }
+            console.error("Upload file error:", error);
+            const errorMessage = error.response?.data?.message || error.message;
+            const errors = error.response?.data?.errors
+                ? error.response.data.errors.join("; ")
+                : errorMessage;
+            message.error(`Failed to upload file: ${errors}`, 5);
             setFileList([]);
             setUploading(false);
         }
     };
 
-    // Handle choices for Multiple Choice
     const handleAddChoice = () => {
         if (choices.length < 4) {
             setChoices([...choices, ""]);
@@ -382,14 +492,19 @@ const QuestionManagement = () => {
         const newChoices = [...choices];
         newChoices[index] = value;
         setChoices(newChoices);
+        if (newChoices.length === 0) {
+            form.setFieldsValue({ correct_answer: undefined });
+        }
     };
 
     const handleRemoveChoice = (index) => {
         const newChoices = choices.filter((_, i) => i !== index);
         setChoices(newChoices);
+        if (newChoices.length === 0) {
+            form.setFieldsValue({ correct_answer: undefined });
+        }
     };
 
-    // Handle checkbox
     const handleCheckboxChange = (key, checked) => {
         const updatedQuestions = questions.map((q) =>
             q.key === key ? { ...q, selected: checked } : q
@@ -405,7 +520,6 @@ const QuestionManagement = () => {
         setQuestions(updatedQuestions);
     };
 
-    // Handle archive
     const handleArchive = async (question) => {
         try {
             await api.post(
@@ -425,7 +539,9 @@ const QuestionManagement = () => {
                 { ...question, selected: false },
             ]);
             message.success("Question archived successfully");
+            await fetchQuestions();
         } catch (error) {
+            console.error("Archive question error:", error);
             message.error(
                 "Failed to archive question: " +
                     (error.response?.data?.message || error.message)
@@ -460,7 +576,9 @@ const QuestionManagement = () => {
             ]);
             message.success("Questions archived successfully");
             setIsArchiveModalVisible(false);
+            await fetchQuestions();
         } catch (error) {
+            console.error("Archive all questions error:", error);
             message.error(
                 "Failed to archive questions: " +
                     (error.response?.data?.message || error.message)
@@ -468,7 +586,6 @@ const QuestionManagement = () => {
         }
     };
 
-    // Handle restore
     const handleRestore = async (question) => {
         try {
             await api.post(
@@ -487,7 +604,9 @@ const QuestionManagement = () => {
             );
             setQuestions([...questions, { ...question, selected: false }]);
             message.success("Question restored successfully");
+            await fetchQuestions();
         } catch (error) {
+            console.error("Restore question error:", error);
             message.error(
                 "Failed to restore question: " +
                     (error.response?.data?.message || error.message)
@@ -495,7 +614,6 @@ const QuestionManagement = () => {
         }
     };
 
-    // Handle image upload
     const handleImageUpload = ({ file }) => {
         const isImage = file.type.startsWith("image/");
         if (!isImage) {
@@ -503,12 +621,16 @@ const QuestionManagement = () => {
             return;
         }
         setImageFile(file);
+        setRemoveImage(false);
     };
 
-    // Filter questions (handled server-side)
+    const handleRemoveImage = () => {
+        setImageFile(null);
+        setRemoveImage(true);
+    };
+
     const hasSelected = questions.some((q) => q.selected);
 
-    // Table columns
     const columns = [
         {
             title: (
@@ -602,13 +724,17 @@ const QuestionManagement = () => {
         },
     ];
 
-    // Common form for Add/Edit
     const renderQuestionForm = (onFinish, title) => (
         <Form form={form} layout="vertical" onFinish={onFinish}>
             <Form.Item
                 name="subject"
                 label="Subject"
-                rules={[{ required: true, message: "Please select a subject" }]}
+                rules={[
+                    {
+                        required: title === "Add New Question",
+                        message: "Please select a subject",
+                    },
+                ]}
             >
                 <Select placeholder="Select subject">
                     <Option value="Math">Math</Option>
@@ -621,7 +747,7 @@ const QuestionManagement = () => {
                 label="Question Type"
                 rules={[
                     {
-                        required: true,
+                        required: title === "Add New Question",
                         message: "Please select a question type",
                     },
                 ]}
@@ -630,8 +756,16 @@ const QuestionManagement = () => {
                     placeholder="Select question type"
                     onChange={(value) => {
                         setQuestionType(value);
-                        setChoices([""]);
-                        form.setFieldsValue({ correct_answer: undefined });
+                        setChoices(
+                            value === "Multiple Choice"
+                                ? choices.length
+                                    ? choices
+                                    : [""]
+                                : []
+                        );
+                        if (value === "Essay" || value !== "Multiple Choice") {
+                            form.setFieldsValue({ correct_answer: undefined });
+                        }
                     }}
                 >
                     <Option value="Multiple Choice">Multiple Choice</Option>
@@ -644,27 +778,69 @@ const QuestionManagement = () => {
                 <Upload
                     accept="image/*"
                     beforeUpload={() => false}
-                    fileList={imageFile ? [imageFile] : []}
+                    fileList={
+                        imageFile && imageFile instanceof File
+                            ? [imageFile]
+                            : imageFile && imageFile.url
+                            ? [{ name: imageFile.name, url: imageFile.url }]
+                            : []
+                    }
                     onChange={handleImageUpload}
+                    onRemove={handleRemoveImage}
                 >
                     <Button icon={<UploadOutlined />}>Upload Image</Button>
                 </Upload>
+                {title === "Edit Question" && imageFile && imageFile.url && (
+                    <Button
+                        type="link"
+                        onClick={handleRemoveImage}
+                        style={{ marginTop: 8 }}
+                    >
+                        Remove Image
+                    </Button>
+                )}
+            </Form.Item>
+            <Form.Item
+                name="question_text"
+                label={
+                    questionType === "Fill in the Blank"
+                        ? "Question (Use _ for blank)"
+                        : questionType === "Problem Solving"
+                        ? "Problem Statement"
+                        : "Question"
+                }
+                rules={[
+                    {
+                        required: title === "Add New Question",
+                        message: "Please enter the question",
+                    },
+                ]}
+            >
+                <TextArea
+                    rows={3}
+                    placeholder={
+                        questionType === "Fill in the Blank"
+                            ? "Enter question with _ for blank"
+                            : questionType === "Problem Solving"
+                            ? "Enter problem statement"
+                            : questionType === "Essay"
+                            ? "Enter essay question"
+                            : "Enter question"
+                    }
+                />
             </Form.Item>
             {questionType === "Multiple Choice" && (
                 <>
                     <Form.Item
-                        name="question_text"
-                        label="Question"
+                        label="Choices"
                         rules={[
                             {
-                                required: true,
-                                message: "Please enter the question",
+                                required: title === "Add New Question",
+                                message:
+                                    "Please add at least 2 non-empty choices",
                             },
                         ]}
                     >
-                        <TextArea rows={3} placeholder="Enter question" />
-                    </Form.Item>
-                    <Form.Item label="Choices">
                         {choices.map((choice, index) => (
                             <Space
                                 key={index}
@@ -705,7 +881,9 @@ const QuestionManagement = () => {
                         label="Correct Answer"
                         rules={[
                             {
-                                required: true,
+                                required:
+                                    title === "Add New Question" &&
+                                    questionType === "Multiple Choice",
                                 message: "Please select the correct answer",
                             },
                         ]}
@@ -714,94 +892,33 @@ const QuestionManagement = () => {
                             {choices.map((choice, index) => (
                                 <Option
                                     key={index}
-                                    value={choice}
-                                    disabled={!choice}
+                                    value={choice.trim()}
+                                    disabled={!choice.trim()}
                                 >
-                                    {choice || `Choice ${index + 1}`}
+                                    {choice.trim() || `Choice ${index + 1}`}
                                 </Option>
                             ))}
                         </Select>
                     </Form.Item>
                 </>
             )}
-            {questionType === "Fill in the Blank" && (
-                <>
-                    <Form.Item
-                        name="question_text"
-                        label="Question (Use _ for blank)"
-                        rules={[
-                            {
-                                required: true,
-                                message:
-                                    "Please enter the question with _ for blank",
-                            },
-                        ]}
-                    >
-                        <TextArea
-                            rows={3}
-                            placeholder="Enter question with _ for blank"
-                        />
-                    </Form.Item>
-                    <Form.Item
-                        name="correct_answer"
-                        label="Correct Answer"
-                        rules={[
-                            {
-                                required: true,
-                                message: "Please enter the correct answer",
-                            },
-                        ]}
-                    >
-                        <Input placeholder="Enter correct answer" />
-                    </Form.Item>
-                </>
-            )}
-            {questionType === "Problem Solving" && (
-                <>
-                    <Form.Item
-                        name="question_text"
-                        label="Problem Statement"
-                        rules={[
-                            {
-                                required: true,
-                                message: "Please enter the problem statement",
-                            },
-                        ]}
-                    >
-                        <TextArea
-                            rows={3}
-                            placeholder="Enter problem statement"
-                        />
-                    </Form.Item>
-                    <Form.Item
-                        name="correct_answer"
-                        label="Correct Answer"
-                        rules={[
-                            {
-                                required: true,
-                                message: "Please enter the correct answer",
-                            },
-                        ]}
-                    >
-                        <Input placeholder="Enter correct answer" />
-                    </Form.Item>
-                </>
-            )}
-            {questionType === "Essay" && (
-                <>
-                    <Form.Item
-                        name="question_text"
-                        label="Question"
-                        rules={[
-                            {
-                                required: true,
-                                message: "Please enter the question",
-                            },
-                        ]}
-                    >
-                        <TextArea rows={3} placeholder="Enter essay question" />
-                    </Form.Item>
-                </>
+            {(questionType === "Fill in the Blank" ||
+                questionType === "Problem Solving") && (
+                <Form.Item
+                    name="correct_answer"
+                    label="Correct Answer"
+                    rules={[
+                        {
+                            required:
+                                title === "Add New Question" &&
+                                (questionType === "Fill in the Blank" ||
+                                    questionType === "Problem Solving"),
+                            message: "Please enter the correct answer",
+                        },
+                    ]}
+                >
+                    <Input placeholder="Enter correct answer" />
+                </Form.Item>
             )}
             <Form.Item>
                 <Space>
@@ -946,6 +1063,7 @@ const QuestionManagement = () => {
                             dataSource={questions}
                             pagination={{ pageSize: 10 }}
                             size="small"
+                            rowKey="key"
                         />
                         <Modal
                             title="Add New Question"
@@ -1003,6 +1121,7 @@ const QuestionManagement = () => {
                                 dataSource={archivedQuestions}
                                 pagination={{ pageSize: 10 }}
                                 size="small"
+                                rowKey="key"
                             />
                         </Modal>
                         <Modal
@@ -1039,78 +1158,79 @@ const QuestionManagement = () => {
                                     >
                                         Question: {viewingQuestion.questionText}
                                     </Text>
-                                    {viewingQuestion.choices && (
-                                        <div style={{ marginBottom: 16 }}>
-                                            <Text
-                                                strong
-                                                style={{
-                                                    display: "block",
-                                                    marginBottom: 8,
-                                                }}
-                                            >
-                                                Choices:
-                                            </Text>
-                                            <ul
-                                                style={{
-                                                    listStyleType: "none",
-                                                    padding: 0,
-                                                    border: "1px solid #e8e8e8",
-                                                    borderRadius: 4,
-                                                    background: "#fafafa",
-                                                }}
-                                            >
-                                                {viewingQuestion.choices.map(
-                                                    (choice, index) => (
-                                                        <li
-                                                            key={index}
-                                                            style={{
-                                                                padding:
-                                                                    "8px 16px",
-                                                                borderBottom:
-                                                                    index <
-                                                                    viewingQuestion
-                                                                        .choices
-                                                                        .length -
-                                                                        1
-                                                                        ? "1px solid #e8e8e8"
-                                                                        : "none",
-                                                                background:
-                                                                    choice ===
-                                                                    viewingQuestion.correctAnswer
-                                                                        ? "#e6f7e6"
-                                                                        : "transparent",
-                                                                color:
-                                                                    choice ===
-                                                                    viewingQuestion.correctAnswer
-                                                                        ? "#389e0d"
-                                                                        : "inherit",
-                                                                fontWeight:
-                                                                    choice ===
-                                                                    viewingQuestion.correctAnswer
-                                                                        ? "bold"
-                                                                        : "normal",
-                                                            }}
-                                                        >
-                                                            {String.fromCharCode(
-                                                                65 + index
-                                                            )}
-                                                            . {choice}
-                                                            {choice ===
-                                                                viewingQuestion.correctAnswer && (
-                                                                <span
-                                                                    style={{
-                                                                        marginLeft: 8,
-                                                                    }}
-                                                                >
-                                                                    (Correct)
-                                                                </span>
-                                                            )}
-                                                        </li>
-                                                    )
-                                                )}
-                                            </ul>
-                                        </div>
-                                    )}
+                                    {viewingQuestion.choices &&
+                                        viewingQuestion.choices.length > 0 && (
+                                            <div style={{ marginBottom: 16 }}>
+                                                <Text
+                                                    strong
+                                                    style={{
+                                                        display: "block",
+                                                        marginBottom: 8,
+                                                    }}
+                                                >
+                                                    Choices:
+                                                </Text>
+                                                <ul
+                                                    style={{
+                                                        listStyleType: "none",
+                                                        padding: 0,
+                                                        border: "1px solid #e8e8e8",
+                                                        borderRadius: 4,
+                                                        background: "#fafafa",
+                                                    }}
+                                                >
+                                                    {viewingQuestion.choices.map(
+                                                        (choice, index) => (
+                                                            <li
+                                                                key={index}
+                                                                style={{
+                                                                    padding:
+                                                                        "8px 16px",
+                                                                    borderBottom:
+                                                                        index <
+                                                                        viewingQuestion
+                                                                            .choices
+                                                                            .length -
+                                                                            1
+                                                                            ? "1px solid #e8e8e8"
+                                                                            : "none",
+                                                                    background:
+                                                                        choice ===
+                                                                        viewingQuestion.correctAnswer
+                                                                            ? "#e6f7e6"
+                                                                            : "transparent",
+                                                                    color:
+                                                                        choice ===
+                                                                        viewingQuestion.correctAnswer
+                                                                            ? "#389e0d"
+                                                                            : "inherit",
+                                                                    fontWeight:
+                                                                        choice ===
+                                                                        viewingQuestion.correctAnswer
+                                                                            ? "bold"
+                                                                            : "normal",
+                                                                }}
+                                                            >
+                                                                {String.fromCharCode(
+                                                                    65 + index
+                                                                )}
+                                                                . {choice}
+                                                                {choice ===
+                                                                    viewingQuestion.correctAnswer && (
+                                                                    <span
+                                                                        style={{
+                                                                            marginLeft: 8,
+                                                                        }}
+                                                                    >
+                                                                        (Correct)
+                                                                    </span>
+                                                                )}
+                                                            </li>
+                                                        )
+                                                    )}
+                                                </ul>
+                                            </div>
+                                        )}
                                     <Text
                                         strong
                                         style={{
@@ -1145,34 +1265,6 @@ const QuestionManagement = () => {
                                     )}
                                 </div>
                             )}
-                        </Modal>
-                        <Modal
-                            title="Upload Errors"
-                            open={isErrorModalVisible}
-                            onCancel={handleErrorModalCancel}
-                            footer={[
-                                <Button
-                                    key="close"
-                                    onClick={handleErrorModalCancel}
-                                >
-                                    Close
-                                </Button>,
-                            ]}
-                            width={600}
-                        >
-                            <div>
-                                <Alert
-                                    message="The following errors were found in the uploaded file:"
-                                    type="error"
-                                    showIcon
-                                    style={{ marginBottom: 16 }}
-                                />
-                                <ul className="upload-error-list">
-                                    {uploadErrors.map((error, index) => (
-                                        <li key={index}>{error}</li>
-                                    ))}
-                                </ul>
-                            </div>
                         </Modal>
                     </Card>
                 </Content>

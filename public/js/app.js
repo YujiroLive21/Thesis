@@ -107623,7 +107623,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.action-buttons {\n  display: flex;\n  gap: 8px;\n}\n\n.archive-button, .assign-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover, .assign-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.filter-select .ant-select-selector {\n  border-radius: 4px;\n}\n\n.view-modal .box-header {\n  background-color: #001B60;\n  color: white;\n  padding: 8px 16px;\n  margin-bottom: 8px;\n  border-radius: 4px;\n}\n.view-modal ul {\n  margin-top: 8px;\n  padding-left: 20px;\n}\n.view-modal li {\n  margin-bottom: 8px;\n}\n\n.date-full {\n  background-color: #ff4d4f !important;\n  color: white !important;\n  border-radius: 4px;\n}\n\n.date-available {\n  background-color: #52c41a !important;\n  color: white !important;\n  border-radius: 4px;\n}\n\n.examinee-count-full {\n  color: #ff4d4f;\n  font-weight: bold;\n  margin-top: 8px;\n}\n\n.examinee-count-available {\n  color: #52c41a;\n  font-weight: bold;\n  margin-top: 8px;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".ant-layout {\n  min-height: 100vh;\n}\n\n.ant-card {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n}\n\n.ant-table {\n  font-size: 14px;\n}\n\nh3 {\n  margin-bottom: 16px;\n  font-family: \"Montserrat\", sans-serif;\n  color: #333;\n}\n\n.action-buttons {\n  display: flex;\n  gap: 8px;\n}\n\n.archive-button,\n.assign-button {\n  background-color: #ff4d4f;\n  border-color: #ff4d4f;\n}\n\n.archive-button:hover,\n.assign-button:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n\n.archive-all-button {\n  color: #ff4d4f;\n}\n\n.archive-all-button:hover {\n  color: #d9363e;\n}\n\n.filter-select .ant-select-selector {\n  border-radius: 4px;\n}\n\n.view-modal .box-header {\n  background-color: #001b60;\n  color: white;\n  padding: 8px 16px;\n  margin-bottom: 8px;\n  border-radius: 4px;\n}\n.view-modal ul {\n  margin-top: 8px;\n  padding-left: 20px;\n}\n.view-modal li {\n  margin-bottom: 8px;\n}\n\n.date-full {\n  background-color: #ff4d4f !important;\n  color: white !important;\n  border-radius: 4px;\n}\n\n.date-available {\n  background-color: #52c41a !important;\n  color: white !important;\n  border-radius: 4px;\n}\n\n.date-unavailable {\n  background-color: #d9d9d9 !important;\n  color: #999 !important;\n  border-radius: 4px;\n}\n\n.examinee-count-full {\n  color: #ff4d4f;\n  font-weight: bold;\n  margin-top: 8px;\n}\n\n.examinee-count-available {\n  color: #52c41a;\n  font-weight: bold;\n  margin-top: 8px;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -107868,9 +107868,8 @@ __webpack_require__.r(__webpack_exports__);
 // Imports
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
-___CSS_LOADER_EXPORT___.push([module.id, "@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=University&display=swap);"]);
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".application-form-container {\n  padding: 24px;\n  background: #001B60;\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  font-family: \"Roboto\", sans-serif;\n  color: #fff;\n}\n.application-form-container .header-container {\n  display: flex;\n  align-items: center;\n  margin-bottom: 24px;\n  background: #001B60;\n  padding: 16px;\n  justify-content: center;\n}\n.application-form-container .header-container .logo {\n  width: 80px;\n  height: 80px;\n  margin-right: 16px;\n}\n.application-form-container .header-container .centered-title {\n  color: #fff;\n  font-family: \"University\", serif;\n  font-weight: 500;\n  margin: 0;\n  font-size: 28px;\n  text-align: center;\n}\n.application-form-container .form-card {\n  background: #ffffff;\n  border-radius: 8px;\n  max-width: 600px;\n  width: 100%;\n  margin: 0 auto;\n  padding: 24px;\n  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for formality */\n}\n.application-form-container .form-card .ant-card-head {\n  background: #001B60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  text-align: center;\n  border-radius: 4px 4px 0 0;\n}\n.application-form-container .form-card .form-item {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.application-form-container .form-card .form-item .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 400;\n}\n.application-form-container .form-card .form-item .ant-input,\n.application-form-container .form-card .form-item .ant-select,\n.application-form-container .form-card .form-item .ant-picker {\n  font-family: \"Roboto\", sans-serif;\n  color: #333;\n  height: 40px;\n  border: 1px solid #d9d9d9;\n  border-radius: 4px;\n}\n.application-form-container .form-card .custom-calendar {\n  width: 100%;\n  max-width: 400px;\n  margin: 0 auto;\n  font-size: 14px;\n  border: 1px solid #e8e8e8;\n  border-radius: 4px;\n  background: #ffffff;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__navigation {\n  background: #f0f0f0;\n  padding: 10px;\n  border-bottom: 1px solid #e8e8e8;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__month-view__days {\n  padding: 10px;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile {\n  width: 100%;\n  height: 40px;\n  line-height: 40px;\n  font-size: 14px;\n  text-align: center;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  border: 1px solid #e8e8e8;\n  margin: 2px 0;\n  border-radius: 4px;\n  transition: background-color 0.3s, color 0.3s;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.available {\n  background-color: #52c41a;\n  color: #fff;\n  border-color: #52c41a;\n  cursor: pointer;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.available:hover {\n  background-color: #73d13d;\n  border-color: #73d13d;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.unavailable {\n  background-color: #ff4d4f;\n  color: #fff;\n  border-color: #ff4d4f;\n  cursor: not-allowed;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.unavailable:hover {\n  background-color: #d9363e;\n  border-color: #d9363e;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--now {\n  border: 2px solid #1890ff;\n  background-color: #e6f7ff;\n  color: #1890ff;\n  font-weight: 500;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--weekend {\n  color: #666;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__month-view__days__day--neighboringMonth {\n  color: #999;\n  background: #f9f9f9;\n}\n.application-form-container .form-card .availability-legend {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-between;\n  gap: 20px;\n  margin-top: 12px;\n  padding: 8px;\n  background: #f9f9f9;\n  border-radius: 4px;\n}\n.application-form-container .form-card .availability-legend .ant-typography {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  color: #333;\n  font-size: 12px;\n  font-weight: 500;\n}\n.application-form-container .form-card .availability-legend .legend-indicator {\n  width: 12px;\n  height: 12px;\n  display: inline-block;\n  border-radius: 2px;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.available {\n  background-color: #52c41a;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.unavailable {\n  background-color: #ff4d4f;\n}\n.application-form-container .form-card .submit-button {\n  background-color: #001B60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  width: 200px;\n  height: 40px;\n  border-radius: 4px;\n}\n.application-form-container .form-card .submit-button:hover {\n  background-color: #003087;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-modal-header {\n  background: #001B60;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-modal-header .ant-modal-title {\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n}\n.application-form-container .ant-modal .ant-modal-content {\n  border-radius: 8px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper {\n  display: flex;\n  align-items: center;\n  margin-bottom: 12px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio {\n  margin-right: 8px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner {\n  border-color: #d9d9d9;\n  width: 16px;\n  height: 16px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner:after {\n  background-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-checked .ant-radio-inner {\n  border-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-inner {\n  border-color: #ff4d4f;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-input:focus + .ant-radio-inner {\n  box-shadow: none;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".application-form-container {\n  padding: 16px;\n  background: #001b60;\n  min-height: 100vh; /* Allow scrolling */\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: flex-start; /* Start from top for scroll */\n  font-family: \"Roboto\", sans-serif;\n  color: #fff;\n  overflow-y: auto; /* Enable vertical scrolling */\n}\n.application-form-container .header-container {\n  display: flex;\n  align-items: center;\n  margin-bottom: 16px;\n  background: #001b60;\n  padding: 12px;\n  justify-content: center;\n  width: 100%;\n  max-width: 700px; /* Consistent with card size */\n}\n.application-form-container .header-container .logo {\n  width: 70px;\n  height: 70px;\n  margin-right: 12px;\n}\n.application-form-container .header-container .centered-title {\n  color: #fff;\n  font-family: \"University\", serif;\n  font-weight: 500;\n  margin: 0;\n  font-size: 24px;\n  text-align: center;\n}\n.application-form-container .form-card {\n  background: #ffffff;\n  border-radius: 10px;\n  width: 95vw; /* Consistent size */\n  max-width: 700px; /* Consistent with previous */\n  height: auto; /* Allow content to dictate height */\n  margin: 0 auto;\n  padding: 20px;\n  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);\n  display: flex;\n  flex-direction: column; /* Portrait layout */\n  gap: 16px;\n  justify-content: center; /* Center content horizontally */\n  align-items: center; /* Center content vertically */\n  overflow: visible; /* Allow content to be scrollable */\n}\n.application-form-container .form-card .ant-card-head {\n  background: #001b60;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  text-align: center;\n  border-radius: 10px 10px 0 0;\n  width: 100%;\n  padding: 12px;\n  font-size: 20px;\n}\n.application-form-container .form-card .form-item {\n  width: 100%;\n  max-width: 500px; /* Constrain for portrait */\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.application-form-container .form-card .form-item .ant-typography {\n  font-size: 14px;\n  color: #333;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 400;\n}\n.application-form-container .form-card .form-item .ant-input {\n  font-family: \"Roboto\", sans-serif;\n  color: #333;\n  height: 38px;\n  border: 1px solid #d9d9d9;\n  border-radius: 5px;\n  transition: border-color 0.3s ease;\n}\n.application-form-container .form-card .form-item .ant-input:hover, .application-form-container .form-card .form-item .ant-input:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 3px rgba(24, 144, 255, 0.2);\n}\n.application-form-container .form-card .form-item .ant-select {\n  font-family: \"Roboto\", sans-serif;\n  color: #333;\n  min-height: 48px; /* Allow height to grow */\n  border: 1px solid #d9d9d9;\n  border-radius: 5px;\n  transition: border-color 0.3s ease;\n  width: 100%;\n  max-width: 500px; /* Consistent with form items */\n}\n.application-form-container .form-card .form-item .ant-select:hover, .application-form-container .form-card .form-item .ant-select:focus {\n  border-color: #1890ff;\n  box-shadow: 0 0 3px rgba(24, 144, 255, 0.2);\n}\n.application-form-container .form-card .form-item .ant-select .ant-select-selector {\n  min-height: 48px !important;\n  padding: 4px 10px !important;\n  font-size: 14px;\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap; /* Wrap long course names */\n  gap: 8px; /* Increased spacing to prevent overlap */\n}\n.application-form-container .form-card .form-item .ant-select .ant-select-selector .ant-select-selection-item {\n  line-height: 24px; /* Consistent height for tags */\n  padding: 2px 8px;\n  margin: 2px 2px;\n  background: #e6f7ff;\n  border-radius: 3px;\n  max-width: calc(100% - 24px); /* Prevent overlap */\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  flex: 0 1 auto; /* Allow tags to wrap properly */\n}\n.application-form-container .form-card .form-item .ant-select .ant-select-selection-overflow {\n  display: flex;\n  flex-wrap: wrap; /* Wrap long course names */\n  gap: 8px;\n  width: 100%;\n  min-height: 40px; /* Ensure space for multiple selections */\n  padding-bottom: 6px; /* Extra space for tags */\n}\n.application-form-container .form-card .custom-calendar {\n  width: 100%;\n  max-width: 350px; /* Consistent for portrait */\n  margin: 0 auto;\n  font-size: 13px;\n  border: 1px solid #e8e8e8;\n  border-radius: 6px;\n  background: #ffffff;\n  overflow: hidden;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__navigation {\n  background: #f0f0f0;\n  padding: 8px;\n  border-bottom: 1px solid #e8e8e8;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__month-view__days {\n  padding: 8px;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__month-view__weekdays {\n  display: flex;\n  justify-content: space-between;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__month-view__weekdays .react-calendar__month-view__weekdays__weekday {\n  flex: 1;\n  text-align: center;\n  font-size: 11px;\n  padding: 5px 0;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__month-view__weekdays .react-calendar__month-view__weekdays__weekday:nth-child(1), .application-form-container .form-card .custom-calendar .react-calendar__month-view__weekdays .react-calendar__month-view__weekdays__weekday:nth-child(2) {\n  /* Tuesday */\n  margin-left: 2px; /* Maintain alignment */\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile {\n  width: 100%;\n  height: 38px;\n  line-height: 38px;\n  font-size: 13px;\n  text-align: center;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  border: 1px solid #e8e8e8;\n  margin: 2px 0;\n  border-radius: 5px;\n  transition: background-color 0.3s, color 0.3s;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.available {\n  background-color: #52c41a;\n  color: #fff;\n  border-color: #52c41a;\n  cursor: pointer;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.available:hover {\n  background-color: #73d13d;\n  border-color: #73d13d;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile .unavailable {\n  background-color: #d9d9d9; /* Gray for unavailable */\n  color: #666;\n  border-color: #d9d9d9;\n  cursor: not-allowed;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile .unavailable:hover {\n  background-color: #bfbfbf;\n  border-color: #bfbfbf;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__tile--now {\n  border: 2px solid #1890ff;\n  background-color: #e6f7ff;\n  color: #1890ff;\n  font-weight: 500;\n}\n.application-form-container .form-card .custom-calendar .react-calendar__tile.react-calendar__month-view__days__day--neighboringMonth {\n  color: #999;\n  background: #f9f9f9;\n}\n.application-form-container .form-card .availability-legend {\n  display: flex;\n  flex-direction: row;\n  justify-content: center;\n  gap: 16px;\n  margin-top: 10px;\n  padding: 8px;\n  background: #f9f9f9;\n  border-radius: 5px;\n}\n@media (max-width: 768px) {\n  .application-form-container .form-card .availability-legend {\n    flex-direction: column;\n    align-items: center;\n    gap: 8px;\n  }\n}\n.application-form-container .form-card .availability-legend .ant-typography {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  color: #333;\n  font-size: 12px;\n  font-weight: 500;\n}\n.application-form-container .form-card .availability-legend .legend-indicator {\n  width: 10px;\n  height: 10px;\n  display: inline-block;\n  border-radius: 2px;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.available {\n  background-color: #52c41a;\n}\n.application-form-container .form-card .availability-legend .legend-indicator.unavailable {\n  background-color: #d9d9d9; /* Gray for consistency */\n}\n.application-form-container .form-card .submit-button {\n  background-color: #001b60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  width: 180px;\n  height: 38px;\n  border-radius: 5px;\n  transition: background-color 0.2s ease;\n}\n.application-form-container .form-card .submit-button:hover {\n  background-color: #003087;\n  color: #fff;\n}\n.application-form-container .ant-modal {\n  max-width: 450px; /* Consistent for portrait */\n  width: 90% !important;\n}\n.application-form-container .ant-modal .ant-modal-header {\n  background: #001b60;\n  color: #fff;\n  padding: 12px;\n  border-radius: 10px 10px 0 0;\n}\n.application-form-container .ant-modal .ant-modal-header .ant-modal-title {\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  font-size: 16px;\n}\n.application-form-container .ant-modal .ant-modal-content {\n  border-radius: 10px;\n  padding: 16px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper {\n  display: flex;\n  align-items: center;\n  margin-bottom: 10px;\n  font-size: 13px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio {\n  margin-right: 6px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner {\n  border-color: #d9d9d9;\n  width: 14px;\n  height: 14px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper .ant-radio-inner:after {\n  background-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-checked .ant-radio-inner {\n  border-color: #52c41a;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled {\n  color: #666;\n  background-color: #d9d9d9;\n  border-radius: 3px;\n  padding: 3px 6px;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-inner {\n  border-color: #d9d9d9;\n  background-color: #d9d9d9;\n}\n.application-form-container .ant-modal .ant-radio-wrapper.ant-radio-wrapper-disabled .ant-radio-input:focus + .ant-radio-inner {\n  box-shadow: none;\n}\n.application-form-container .ant-modal .ant-btn-primary {\n  background-color: #001b60;\n  border: none;\n  color: #fff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  width: 160px;\n  height: 38px;\n  border-radius: 5px;\n  transition: background-color 0.2s ease;\n}\n.application-form-container .ant-modal .ant-btn-primary:hover {\n  background-color: #003087;\n  color: #fff;\n}\n.application-form-container .ant-modal .ant-btn-primary:active, .application-form-container .ant-modal .ant-btn-primary:focus {\n  background-color: #002366;\n  outline: none;\n}\n.application-form-container .ant-modal .ant-modal-footer {\n  padding: 8px 12px;\n  border-top: none;\n}\n.application-form-container .ant-modal .exam-link {\n  display: block;\n  margin-top: 12px;\n  padding: 6px;\n  background: #f0f0f0;\n  border-radius: 5px;\n  color: #1890ff;\n  font-family: \"Roboto\", sans-serif;\n  font-weight: 500;\n  word-break: break-all;\n}\n.application-form-container .ant-modal .exam-link:hover {\n  color: #40a9ff;\n  text-decoration: underline;\n}\n@media (max-width: 768px) {\n  .application-form-container .form-card {\n    padding: 12px;\n    width: 98vw;\n    max-width: 700px; /* Consistent size */\n  }\n  .application-form-container .header-container {\n    flex-direction: column;\n    align-items: center;\n    gap: 10px;\n  }\n  .application-form-container .header-container .logo {\n    width: 50px;\n    height: 50px;\n  }\n  .application-form-container .header-container .centered-title {\n    font-size: 20px;\n  }\n  .application-form-container .form-item {\n    max-width: 100%;\n  }\n  .application-form-container .custom-calendar {\n    max-width: 100%;\n  }\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -230498,804 +230497,6 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
-/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
-/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
-/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_20__);
-/* harmony import */ var _sass_Admin_proctorAssignment_scss__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../../../sass/Admin/proctorAssignment.scss */ "./resources/sass/Admin/proctorAssignment.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
-function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
-function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
-function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
-function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
-function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
-function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
-function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
-function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
-function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
-function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
-function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
-
-
-
-
-
-
-
-
-
-var Header = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Header,
-  Sider = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Sider,
-  Content = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Content;
-var Text = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Text,
-  Title = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Title;
-var Option = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Option;
-
-// Static examinee mapping by date and time slot
-var examineeMapping = {
-  '2025-07-18': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 15
-    }, function (_, i) {
-      return "Examinee ".concat(i + 1);
-    }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 15
-    }, function (_, i) {
-      return "Examinee ".concat(i + 16);
-    })
-  },
-  '2025-07-19': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 15
-    }, function (_, i) {
-      return "Examinee ".concat(i + 31);
-    }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 15
-    }, function (_, i) {
-      return "Examinee ".concat(i + 46);
-    })
-  },
-  '2025-07-20': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 20
-    }, function (_, i) {
-      return "Examinee ".concat(i + 61);
-    }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 20
-    }, function (_, i) {
-      return "Examinee ".concat(i + 81);
-    })
-  },
-  '2025-07-21': {
-    '9:00 AM - 12:00 PM': Array.from({
-      length: 20
-    }, function (_, i) {
-      return "Examinee ".concat(i + 101);
-    }),
-    '1:00 PM - 3:00 PM': Array.from({
-      length: 20
-    }, function (_, i) {
-      return "Examinee ".concat(i + 121);
-    })
-  }
-};
-
-// Fake data with auto-generated examinee lists and dynamic status
-var initialAssignments = [{
-  key: '1',
-  name: 'Alice Brown',
-  email: 'alice@example.com',
-  assignedDate: '2025-07-18',
-  timeSlot: '9:00 AM - 12:00 PM',
-  examineeList: examineeMapping['2025-07-18']['9:00 AM - 12:00 PM'],
-  status: 'Completed',
-  // Past date/time
-  selected: false
-}, {
-  key: '2',
-  name: 'Bob Wilson',
-  email: 'bob@example.com',
-  assignedDate: '2025-07-19',
-  timeSlot: '1:00 PM - 3:00 PM',
-  examineeList: examineeMapping['2025-07-19']['1:00 PM - 3:00 PM'],
-  status: 'Completed',
-  // Past date/time
-  selected: false
-}, {
-  key: '3',
-  name: 'Carol Davis',
-  email: 'carol@example.com',
-  assignedDate: '2025-07-20',
-  timeSlot: '9:00 AM - 12:00 PM',
-  examineeList: examineeMapping['2025-07-20']['9:00 AM - 12:00 PM'],
-  status: 'Completed',
-  // Past date/time
-  selected: false
-}, {
-  key: '4',
-  name: 'David Lee',
-  email: 'david@example.com',
-  assignedDate: '2025-07-21',
-  timeSlot: '1:00 PM - 3:00 PM',
-  examineeList: examineeMapping['2025-07-21']['1:00 PM - 3:00 PM'],
-  status: 'Active',
-  // Current or future date/time
-  selected: false
-}];
-var ProctorAssignment = function ProctorAssignment() {
-  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState2 = _slicedToArray(_useState, 2),
-    collapsed = _useState2[0],
-    setCollapsed = _useState2[1];
-  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(initialAssignments),
-    _useState4 = _slicedToArray(_useState3, 2),
-    assignments = _useState4[0],
-    setAssignments = _useState4[1];
-  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
-    _useState6 = _slicedToArray(_useState5, 2),
-    archivedAssignments = _useState6[0],
-    setArchivedAssignments = _useState6[1];
-  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
-    _useState8 = _slicedToArray(_useState7, 2),
-    searchText = _useState8[0],
-    setSearchText = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
-    _useState0 = _slicedToArray(_useState9, 2),
-    sortOption = _useState0[0],
-    setSortOption = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
-    _useState10 = _slicedToArray(_useState1, 2),
-    timeSlotFilter = _useState10[0],
-    setTimeSlotFilter = _useState10[1];
-  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState12 = _slicedToArray(_useState11, 2),
-    isArchiveModalVisible = _useState12[0],
-    setIsArchiveModalVisible = _useState12[1];
-  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState14 = _slicedToArray(_useState13, 2),
-    isArchiveViewModalVisible = _useState14[0],
-    setIsArchiveViewModalVisible = _useState14[1];
-  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState16 = _slicedToArray(_useState15, 2),
-    isEditModalVisible = _useState16[0],
-    setIsEditModalVisible = _useState16[1];
-  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
-    _useState18 = _slicedToArray(_useState17, 2),
-    isViewModalVisible = _useState18[0],
-    setIsViewModalVisible = _useState18[1];
-  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
-    _useState20 = _slicedToArray(_useState19, 2),
-    selectedAssignment = _useState20[0],
-    setSelectedAssignment = _useState20[1];
-  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
-    _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
-    form = _Form$useForm2[0];
-  var _Form$useForm3 = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
-    _Form$useForm4 = _slicedToArray(_Form$useForm3, 1),
-    assignForm = _Form$useForm4[0];
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
-    _theme$useToken$token = _theme$useToken.token,
-    colorBgContainer = _theme$useToken$token.colorBgContainer,
-    borderRadiusLG = _theme$useToken$token.borderRadiusLG;
-
-  // Current date/time for status check (July 21, 2025, 9:05 AM PST)
-  var currentDateTime = moment__WEBPACK_IMPORTED_MODULE_20___default()('2025-07-21 09:05:00');
-
-  // Helper to check if assignment is in the past
-  var isPastAssignment = function isPastAssignment(date, timeSlot) {
-    var endHour = timeSlot.includes('12:00 PM') ? '12:00 PM' : '3:00 PM';
-    var endTime = moment__WEBPACK_IMPORTED_MODULE_20___default()("".concat(date, " ").concat(endHour), 'YYYY-MM-DD h:mm A');
-    return endTime.isBefore(currentDateTime);
-  };
-
-  // Custom date render for DatePicker
-  var dateRender = function dateRender(current) {
-    var _counts$900AM, _counts$100PM;
-    var formattedDate = current.format('YYYY-MM-DD');
-    var counts = examineeMapping[formattedDate] || {};
-    var isFull = ((_counts$900AM = counts['9:00 AM - 12:00 PM']) === null || _counts$900AM === void 0 ? void 0 : _counts$900AM.length) === 20 || ((_counts$100PM = counts['1:00 PM - 3:00 PM']) === null || _counts$100PM === void 0 ? void 0 : _counts$100PM.length) === 20;
-    var isWeekend = current.day() === 0 || current.day() === 6; // Sunday (0) or Saturday (6)
-    var className = isWeekend ? '' : isFull ? 'date-full' : 'date-available';
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("div", {
-      className: "ant-picker-cell-inner ".concat(className),
-      children: current.date()
-    });
-  };
-
-  // Handle search
-  var handleSearch = function handleSearch(value) {
-    setSearchText(value);
-  };
-
-  // Handle sort
-  var handleSort = function handleSort(value) {
-    setSortOption(value);
-  };
-
-  // Handle time slot filter
-  var handleTimeSlotFilter = function handleTimeSlotFilter(value) {
-    setTimeSlotFilter(value);
-  };
-
-  // Filter and sort assignments
-  var filteredAssignments = assignments.filter(function (a) {
-    return (a.name.toLowerCase().includes(searchText.toLowerCase()) || a.email.toLowerCase().includes(searchText.toLowerCase())) && (timeSlotFilter ? a.timeSlot === timeSlotFilter : true);
-  }).sort(function (a, b) {
-    if (sortOption === 'name') {
-      return a.name.localeCompare(b.name);
-    }
-    return 0;
-  });
-
-  // Handle checkbox
-  var handleCheckboxChange = function handleCheckboxChange(key, checked) {
-    var updatedAssignments = assignments.map(function (a) {
-      return a.key === key ? _objectSpread(_objectSpread({}, a), {}, {
-        selected: checked
-      }) : a;
-    });
-    setAssignments(updatedAssignments);
-  };
-  var handleCheckAll = function handleCheckAll(checked) {
-    var updatedAssignments = assignments.map(function (a) {
-      return _objectSpread(_objectSpread({}, a), {}, {
-        selected: checked
-      });
-    });
-    setAssignments(updatedAssignments);
-  };
-
-  // Handle archive
-  var handleArchive = function handleArchive(assignment) {
-    setAssignments(assignments.filter(function (a) {
-      return a.key !== assignment.key;
-    }));
-    setArchivedAssignments([].concat(_toConsumableArray(archivedAssignments), [_objectSpread(_objectSpread({}, assignment), {}, {
-      selected: false
-    })]));
-  };
-  var handleArchiveAll = function handleArchiveAll() {
-    var selectedAssignments = assignments.filter(function (a) {
-      return a.selected;
-    });
-    setAssignments(assignments.filter(function (a) {
-      return !a.selected;
-    }));
-    setArchivedAssignments([].concat(_toConsumableArray(archivedAssignments), _toConsumableArray(selectedAssignments.map(function (a) {
-      return _objectSpread(_objectSpread({}, a), {}, {
-        selected: false
-      });
-    }))));
-    setIsArchiveModalVisible(false);
-  };
-
-  // Handle restore
-  var handleRestore = function handleRestore(assignment) {
-    var restoredAssignment = _objectSpread(_objectSpread({}, assignment), {}, {
-      status: isPastAssignment(assignment.assignedDate, assignment.timeSlot) ? 'Completed' : assignment.status,
-      selected: false
-    });
-    setArchivedAssignments(archivedAssignments.filter(function (a) {
-      return a.key !== assignment.key;
-    }));
-    setAssignments([].concat(_toConsumableArray(assignments), [restoredAssignment]));
-  };
-
-  // Handle view
-  var handleView = function handleView(assignment) {
-    setSelectedAssignment(assignment);
-    setIsViewModalVisible(true);
-  };
-
-  // Handle edit
-  var handleEdit = function handleEdit(assignment) {
-    setSelectedAssignment(assignment);
-    form.setFieldsValue({
-      name: assignment.name,
-      email: assignment.email,
-      assignedDate: moment__WEBPACK_IMPORTED_MODULE_20___default()(assignment.assignedDate),
-      timeSlot: assignment.timeSlot,
-      status: assignment.status
-    });
-    setIsEditModalVisible(true);
-  };
-
-  // Handle edit form submission
-  var handleEditSubmit = function handleEditSubmit(values) {
-    var updatedAssignments = assignments.map(function (a) {
-      var _examineeMapping$valu;
-      return a.key === selectedAssignment.key ? _objectSpread(_objectSpread({}, a), {}, {
-        name: values.name,
-        email: values.email,
-        assignedDate: values.assignedDate.format('YYYY-MM-DD'),
-        timeSlot: values.timeSlot,
-        examineeList: ((_examineeMapping$valu = examineeMapping[values.assignedDate.format('YYYY-MM-DD')]) === null || _examineeMapping$valu === void 0 ? void 0 : _examineeMapping$valu[values.timeSlot]) || [],
-        status: isPastAssignment(values.assignedDate.format('YYYY-MM-DD'), values.timeSlot) ? 'Completed' : values.status
-      }) : a;
-    });
-    setAssignments(updatedAssignments);
-    setIsEditModalVisible(false);
-    form.resetFields();
-  };
-
-  // Handle assign proctor
-  var handleAssignProctor = function handleAssignProctor() {
-    assignForm.resetFields();
-    setIsEditModalVisible(true);
-    setSelectedAssignment(null);
-  };
-
-  // Handle assign form submission
-  var handleAssignSubmit = function handleAssignSubmit(values) {
-    var _examineeMapping$valu2;
-    var newAssignment = {
-      key: (assignments.length + 1).toString(),
-      name: values.name,
-      email: values.email,
-      assignedDate: values.assignedDate.format('YYYY-MM-DD'),
-      timeSlot: values.timeSlot,
-      examineeList: ((_examineeMapping$valu2 = examineeMapping[values.assignedDate.format('YYYY-MM-DD')]) === null || _examineeMapping$valu2 === void 0 ? void 0 : _examineeMapping$valu2[values.timeSlot]) || [],
-      status: isPastAssignment(values.assignedDate.format('YYYY-MM-DD'), values.timeSlot) ? 'Completed' : values.status,
-      selected: false
-    };
-    setAssignments([].concat(_toConsumableArray(assignments), [newAssignment]));
-    setIsEditModalVisible(false);
-    assignForm.resetFields();
-  };
-
-  // Check if any assignments are selected
-  var hasSelected = assignments.some(function (a) {
-    return a.selected;
-  });
-
-  // Table columns
-  var columns = [{
-    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-      onChange: function onChange(e) {
-        return handleCheckAll(e.target.checked);
-      }
-    }),
-    key: 'select',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-        checked: record.selected,
-        onChange: function onChange(e) {
-          return handleCheckboxChange(record.key, e.target.checked);
-        }
-      });
-    },
-    width: 50
-  }, {
-    title: 'Actions',
-    key: 'actions',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faEye
-          }),
-          onClick: function onClick() {
-            return handleView(record);
-          }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faEdit
-          }),
-          onClick: function onClick() {
-            return handleEdit(record);
-          }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
-          }),
-          onClick: function onClick() {
-            return handleArchive(record);
-          }
-        })]
-      });
-    },
-    width: 120
-  }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
-  }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
-  }, {
-    title: 'Assigned Date',
-    dataIndex: 'assignedDate',
-    key: 'assignedDate'
-  }, {
-    title: 'Time Slot',
-    dataIndex: 'timeSlot',
-    key: 'timeSlot'
-  }, {
-    title: 'Number of Examinees',
-    dataIndex: 'examineeList',
-    key: 'examineeList',
-    render: function render(list) {
-      return list.length;
-    }
-  }, {
-    title: 'Status',
-    dataIndex: 'status',
-    key: 'status'
-  }];
-
-  // Archive table columns
-  var archiveColumns = [{
-    title: 'Actions',
-    key: 'actions',
-    render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-        type: "link",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faUndo
-        }),
-        onClick: function onClick() {
-          return handleRestore(record);
-        }
-      });
-    },
-    width: 100
-  }, {
-    title: 'Name',
-    dataIndex: 'name',
-    key: 'name'
-  }, {
-    title: 'Email',
-    dataIndex: 'email',
-    key: 'email'
-  }, {
-    title: 'Assigned Date',
-    dataIndex: 'assignedDate',
-    key: 'assignedDate'
-  }, {
-    title: 'Time Slot',
-    dataIndex: 'timeSlot',
-    key: 'timeSlot'
-  }, {
-    title: 'Number of Examinees',
-    dataIndex: 'examineeList',
-    key: 'examineeList',
-    render: function render(list) {
-      return list.length;
-    }
-  }, {
-    title: 'Status',
-    dataIndex: 'status',
-    key: 'status'
-  }];
-
-  // Component for examinee count display in modal
-  var ExamineeCountDisplay = function ExamineeCountDisplay(_ref) {
-    var formInstance = _ref.formInstance;
-    var assignedDate = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch('assignedDate', formInstance);
-    var timeSlot = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch('timeSlot', formInstance);
-    if (assignedDate && timeSlot) {
-      var _examineeMapping$form;
-      var formattedDate = assignedDate.format('YYYY-MM-DD');
-      var count = ((_examineeMapping$form = examineeMapping[formattedDate]) === null || _examineeMapping$form === void 0 || (_examineeMapping$form = _examineeMapping$form[timeSlot]) === null || _examineeMapping$form === void 0 ? void 0 : _examineeMapping$form.length) || 0;
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-        className: count === 20 ? 'examinee-count-full' : 'examinee-count-available',
-        children: ["Number of Examinees: ", count, " ", count === 20 ? '(Full)' : '(Available)']
-      });
-    }
-    return null;
-  };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
-    style: {
-      minHeight: '100vh'
-    },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Sider, {
-      trigger: null,
-      collapsible: true,
-      collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_19__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Header, {
-        style: {
-          padding: 0,
-          background: colorBgContainer
-        },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_14__["default"], {}),
-          onClick: function onClick() {
-            return setCollapsed(!collapsed);
-          },
-          style: {
-            fontSize: '16px',
-            width: 64,
-            height: 64
-          }
-        })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Content, {
-        style: {
-          margin: '24px 16px',
-          padding: 24,
-          minHeight: 280,
-          background: colorBgContainer,
-          borderRadius: borderRadiusLG
-        },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("h3", {
-          children: "Proctor Assignment"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-          variant: "outlined",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-            style: {
-              marginBottom: 16,
-              width: '100%',
-              justifyContent: 'space-between'
-            },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
-                placeholder: "Search by name or email",
-                value: searchText,
-                onChange: function onChange(e) {
-                  return handleSearch(e.target.value);
-                },
-                style: {
-                  width: 200
-                }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                placeholder: "Sort by",
-                style: {
-                  width: 200
-                },
-                onChange: handleSort,
-                allowClear: true,
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                  value: "name",
-                  children: "A-Z (Name)"
-                })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                placeholder: "Filter by Time Slot",
-                style: {
-                  width: 200
-                },
-                onChange: handleTimeSlotFilter,
-                allowClear: true,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                  value: "9:00 AM - 12:00 PM",
-                  children: "9:00 AM - 12:00 PM"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                  value: "1:00 PM - 3:00 PM",
-                  children: "1:00 PM - 3:00 PM"
-                })]
-              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                type: "link",
-                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_17__.FontAwesomeIcon, {
-                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_18__.faTrash
-                }),
-                onClick: function onClick() {
-                  return setIsArchiveModalVisible(true);
-                },
-                className: "archive-all-button"
-              })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                type: "primary",
-                onClick: handleAssignProctor,
-                className: "assign-button",
-                children: "Assign Proctor"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                type: "primary",
-                onClick: function onClick() {
-                  return setIsArchiveViewModalVisible(true);
-                },
-                className: "archive-button",
-                children: "Archive View"
-              })]
-            })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-            columns: columns,
-            dataSource: filteredAssignments,
-            pagination: {
-              pageSize: 10
-            },
-            size: "small"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: "Confirm Archive",
-            open: isArchiveModalVisible,
-            onOk: handleArchiveAll,
-            onCancel: function onCancel() {
-              return setIsArchiveModalVisible(false);
-            },
-            okText: "Yes",
-            cancelText: "No",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("p", {
-              children: "Are you sure you want to archive all selected assignments?"
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: "Archived Proctor Assignments",
-            open: isArchiveViewModalVisible,
-            onCancel: function onCancel() {
-              return setIsArchiveViewModalVisible(false);
-            },
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              onClick: function onClick() {
-                return setIsArchiveViewModalVisible(false);
-              },
-              children: "Close"
-            }, "close")],
-            width: 800,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-              columns: archiveColumns,
-              dataSource: archivedAssignments,
-              pagination: {
-                pageSize: 10
-              },
-              size: "small"
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: "View Examinee List",
-            open: isViewModalVisible,
-            onCancel: function onCancel() {
-              return setIsViewModalVisible(false);
-            },
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-              onClick: function onClick() {
-                return setIsViewModalVisible(false);
-              },
-              children: "Close"
-            }, "close")],
-            width: 600,
-            children: selectedAssignment && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)("div", {
-              className: "view-modal",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(Title, {
-                level: 5,
-                className: "box-header",
-                children: ["Examinees for ", selectedAssignment.assignedDate, ", ", selectedAssignment.timeSlot]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("ul", {
-                children: selectedAssignment.examineeList.length > 0 ? selectedAssignment.examineeList.map(function (examinee, index) {
-                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)("li", {
-                    children: examinee
-                  }, index);
-                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Text, {
-                  children: "No examinees assigned."
-                })
-              })]
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
-            title: selectedAssignment ? 'Edit Proctor Assignment' : 'Assign New Proctor',
-            open: isEditModalVisible,
-            onOk: function onOk() {
-              return selectedAssignment ? form.submit() : assignForm.submit();
-            },
-            onCancel: function onCancel() {
-              setIsEditModalVisible(false);
-              form.resetFields();
-              assignForm.resetFields();
-            },
-            okText: "Save",
-            cancelText: "Cancel",
-            width: 600,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-              form: selectedAssignment ? form : assignForm,
-              layout: "vertical",
-              onFinish: selectedAssignment ? handleEditSubmit : handleAssignSubmit,
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-                name: "name",
-                label: "Name",
-                rules: [{
-                  required: true,
-                  message: 'Please enter Name'
-                }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {})
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-                name: "email",
-                label: "Email",
-                rules: [{
-                  required: true,
-                  message: 'Please enter Email'
-                }, {
-                  type: 'email',
-                  message: 'Invalid email'
-                }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {})
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-                name: "assignedDate",
-                label: "Assigned Date",
-                rules: [{
-                  required: true,
-                  message: 'Please select Assigned Date'
-                }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
-                  style: {
-                    width: '100%'
-                  },
-                  dateRender: dateRender
-                })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-                name: "timeSlot",
-                label: "Time Slot",
-                rules: [{
-                  required: true,
-                  message: 'Please select Time Slot'
-                }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                    value: "9:00 AM - 12:00 PM",
-                    children: "9:00 AM - 12:00 PM"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                    value: "1:00 PM - 3:00 PM",
-                    children: "1:00 PM - 3:00 PM"
-                  })]
-                })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-                name: "status",
-                label: "Status",
-                rules: [{
-                  required: true,
-                  message: 'Please select Status'
-                }],
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                    value: "Active",
-                    children: "Active"
-                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(Option, {
-                    value: "Unavailable",
-                    children: "Unavailable"
-                  })]
-                })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_22__.jsx)(ExamineeCountDisplay, {
-                formInstance: selectedAssignment ? form : assignForm
-              })]
-            })
-          })]
-        })]
-      })]
-    })]
-  });
-};
-/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ProctorAssignment);
-
-/***/ }),
-
-/***/ "./resources/js/components/Admin/QuestionManagement.js":
-/*!*************************************************************!*\
-  !*** ./resources/js/components/Admin/QuestionManagement.js ***!
-  \*************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/alert/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/checkbox/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
@@ -231303,17 +230504,17 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
 /* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
-/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/upload/index.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
-/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/UploadOutlined.js");
-/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
-/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
-/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
-/* harmony import */ var _axiosInstance__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../axiosInstance */ "./resources/js/components/axiosInstance.js");
-/* harmony import */ var _sass_Admin_questionManagement_scss__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ../../../sass/Admin/questionManagement.scss */ "./resources/sass/Admin/questionManagement.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
+/* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_21___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_21__);
+/* harmony import */ var _axiosInstance__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../axiosInstance */ "./resources/js/components/axiosInstance.js");
+/* harmony import */ var _sass_Admin_proctorAssignment_scss__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../../../sass/Admin/proctorAssignment.scss */ "./resources/sass/Admin/proctorAssignment.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -231343,13 +230544,979 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
+
 var Header = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Header,
   Sider = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Sider,
   Content = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Content;
 var Text = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Text,
   Title = antd__WEBPACK_IMPORTED_MODULE_14__["default"].Title;
 var Option = antd__WEBPACK_IMPORTED_MODULE_10__["default"].Option;
-var TextArea = antd__WEBPACK_IMPORTED_MODULE_6__["default"].TextArea;
+var ProctorAssignment = function ProctorAssignment() {
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    collapsed = _useState2[0],
+    setCollapsed = _useState2[1];
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState4 = _slicedToArray(_useState3, 2),
+    assignments = _useState4[0],
+    setAssignments = _useState4[1];
+  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState6 = _slicedToArray(_useState5, 2),
+    archivedAssignments = _useState6[0],
+    setArchivedAssignments = _useState6[1];
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState8 = _slicedToArray(_useState7, 2),
+    searchText = _useState8[0],
+    setSearchText = _useState8[1];
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState0 = _slicedToArray(_useState9, 2),
+    sortOption = _useState0[0],
+    setSortOption = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    _useState10 = _slicedToArray(_useState1, 2),
+    timeSlotFilter = _useState10[0],
+    setTimeSlotFilter = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState12 = _slicedToArray(_useState11, 2),
+    isArchiveModalVisible = _useState12[0],
+    setIsArchiveModalVisible = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState14 = _slicedToArray(_useState13, 2),
+    isArchiveViewModalVisible = _useState14[0],
+    setIsArchiveViewModalVisible = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState16 = _slicedToArray(_useState15, 2),
+    isEditModalVisible = _useState16[0],
+    setIsEditModalVisible = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState18 = _slicedToArray(_useState17, 2),
+    isViewModalVisible = _useState18[0],
+    setIsViewModalVisible = _useState18[1];
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState20 = _slicedToArray(_useState19, 2),
+    selectedAssignment = _useState20[0],
+    setSelectedAssignment = _useState20[1];
+  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
+    _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
+    form = _Form$useForm2[0];
+  var _Form$useForm3 = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
+    _Form$useForm4 = _slicedToArray(_Form$useForm3, 1),
+    assignForm = _Form$useForm4[0];
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_13__["default"].useToken(),
+    _theme$useToken$token = _theme$useToken.token,
+    colorBgContainer = _theme$useToken$token.colorBgContainer,
+    borderRadiusLG = _theme$useToken$token.borderRadiusLG;
+
+  // Fetch assignments
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    fetchAssignments();
+    fetchArchivedAssignments();
+  }, [searchText, timeSlotFilter, sortOption]);
+  var fetchAssignments = /*#__PURE__*/function () {
+    var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
+      var response, _error$response, _error$response2, errorMessage, _t;
+      return _regenerator().w(function (_context) {
+        while (1) switch (_context.p = _context.n) {
+          case 0:
+            _context.p = 0;
+            _context.n = 1;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].get("/api/admin/proctors", {
+              params: {
+                search: searchText,
+                time_slot: timeSlotFilter,
+                sort: sortOption
+              },
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 1:
+            response = _context.v;
+            setAssignments(Array.isArray(response.data) ? response.data : []);
+            _context.n = 3;
+            break;
+          case 2:
+            _context.p = 2;
+            _t = _context.v;
+            console.error("Error fetching assignments:", _t);
+            errorMessage = ((_error$response = _t.response) === null || _error$response === void 0 || (_error$response = _error$response.data) === null || _error$response === void 0 ? void 0 : _error$response.error) || ((_error$response2 = _t.response) === null || _error$response2 === void 0 || (_error$response2 = _error$response2.data) === null || _error$response2 === void 0 ? void 0 : _error$response2.message) || _t.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to fetch assignments: ".concat(errorMessage));
+            setAssignments([]);
+          case 3:
+            return _context.a(2);
+        }
+      }, _callee, null, [[0, 2]]);
+    }));
+    return function fetchAssignments() {
+      return _ref.apply(this, arguments);
+    };
+  }();
+  var fetchArchivedAssignments = /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
+      var response, _error$response3, _error$response4, errorMessage, _t2;
+      return _regenerator().w(function (_context2) {
+        while (1) switch (_context2.p = _context2.n) {
+          case 0:
+            _context2.p = 0;
+            _context2.n = 1;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].get("/api/admin/proctors/archived", {
+              params: {
+                search: searchText,
+                time_slot: timeSlotFilter
+              },
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 1:
+            response = _context2.v;
+            setArchivedAssignments(Array.isArray(response.data) ? response.data : []);
+            _context2.n = 3;
+            break;
+          case 2:
+            _context2.p = 2;
+            _t2 = _context2.v;
+            console.error("Error fetching archived assignments:", _t2);
+            errorMessage = ((_error$response3 = _t2.response) === null || _error$response3 === void 0 || (_error$response3 = _error$response3.data) === null || _error$response3 === void 0 ? void 0 : _error$response3.error) || ((_error$response4 = _t2.response) === null || _error$response4 === void 0 || (_error$response4 = _error$response4.data) === null || _error$response4 === void 0 ? void 0 : _error$response4.message) || _t2.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to fetch archived assignments: ".concat(errorMessage));
+            setArchivedAssignments([]);
+          case 3:
+            return _context2.a(2);
+        }
+      }, _callee2, null, [[0, 2]]);
+    }));
+    return function fetchArchivedAssignments() {
+      return _ref2.apply(this, arguments);
+    };
+  }();
+
+  // Custom date render for DatePicker
+  var dateRender = function dateRender(current) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("div", {
+      className: "ant-picker-cell-inner date-available",
+      children: current.date()
+    });
+  };
+
+  // Handle search
+  var handleSearch = function handleSearch(value) {
+    setSearchText(value);
+  };
+
+  // Handle sort
+  var handleSort = function handleSort(value) {
+    setSortOption(value);
+  };
+
+  // Handle time slot filter
+  var handleTimeSlotFilter = function handleTimeSlotFilter(value) {
+    setTimeSlotFilter(value);
+  };
+
+  // Handle checkbox
+  var handleCheckboxChange = function handleCheckboxChange(key, checked) {
+    setAssignments(function (prev) {
+      return prev.map(function (a) {
+        return a.key === key ? _objectSpread(_objectSpread({}, a), {}, {
+          selected: checked
+        }) : a;
+      });
+    });
+  };
+  var handleCheckAll = function handleCheckAll(checked) {
+    setAssignments(function (prev) {
+      return prev.map(function (a) {
+        return _objectSpread(_objectSpread({}, a), {}, {
+          selected: checked
+        });
+      });
+    });
+  };
+
+  // Handle archive
+  var handleArchive = /*#__PURE__*/function () {
+    var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(assignment) {
+      var _error$response5, _error$response6, errorMessage, _t3;
+      return _regenerator().w(function (_context3) {
+        while (1) switch (_context3.p = _context3.n) {
+          case 0:
+            _context3.p = 0;
+            _context3.n = 1;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/proctors/archive", {
+              ids: [assignment.key]
+            }, {
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 1:
+            setAssignments(function (prev) {
+              return prev.filter(function (a) {
+                return a.key !== assignment.key;
+              });
+            });
+            setArchivedAssignments(function (prev) {
+              return [].concat(_toConsumableArray(prev), [_objectSpread(_objectSpread({}, assignment), {}, {
+                selected: false
+              })]);
+            });
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Proctor archived successfully");
+            _context3.n = 3;
+            break;
+          case 2:
+            _context3.p = 2;
+            _t3 = _context3.v;
+            errorMessage = ((_error$response5 = _t3.response) === null || _error$response5 === void 0 || (_error$response5 = _error$response5.data) === null || _error$response5 === void 0 ? void 0 : _error$response5.error) || ((_error$response6 = _t3.response) === null || _error$response6 === void 0 || (_error$response6 = _error$response6.data) === null || _error$response6 === void 0 ? void 0 : _error$response6.message) || _t3.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to archive proctor: ".concat(errorMessage));
+          case 3:
+            return _context3.a(2);
+        }
+      }, _callee3, null, [[0, 2]]);
+    }));
+    return function handleArchive(_x) {
+      return _ref3.apply(this, arguments);
+    };
+  }();
+
+  // Handle archive all
+  var handleArchiveAll = /*#__PURE__*/function () {
+    var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4() {
+      var selectedIds, _error$response7, _error$response8, errorMessage, _t4;
+      return _regenerator().w(function (_context4) {
+        while (1) switch (_context4.p = _context4.n) {
+          case 0:
+            selectedIds = assignments.filter(function (a) {
+              return a.selected;
+            }).map(function (a) {
+              return a.key;
+            });
+            if (!(selectedIds.length === 0)) {
+              _context4.n = 1;
+              break;
+            }
+            return _context4.a(2);
+          case 1:
+            _context4.p = 1;
+            _context4.n = 2;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/proctors/archive", {
+              ids: selectedIds
+            }, {
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 2:
+            setAssignments(function (prev) {
+              return prev.filter(function (a) {
+                return !a.selected;
+              });
+            });
+            setArchivedAssignments(function (prev) {
+              return [].concat(_toConsumableArray(prev), _toConsumableArray(assignments.filter(function (a) {
+                return a.selected;
+              }).map(function (a) {
+                return _objectSpread(_objectSpread({}, a), {}, {
+                  selected: false
+                });
+              })));
+            });
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Proctors archived successfully");
+            setIsArchiveModalVisible(false);
+            _context4.n = 4;
+            break;
+          case 3:
+            _context4.p = 3;
+            _t4 = _context4.v;
+            errorMessage = ((_error$response7 = _t4.response) === null || _error$response7 === void 0 || (_error$response7 = _error$response7.data) === null || _error$response7 === void 0 ? void 0 : _error$response7.error) || ((_error$response8 = _t4.response) === null || _error$response8 === void 0 || (_error$response8 = _error$response8.data) === null || _error$response8 === void 0 ? void 0 : _error$response8.message) || _t4.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to archive proctors: ".concat(errorMessage));
+          case 4:
+            return _context4.a(2);
+        }
+      }, _callee4, null, [[1, 3]]);
+    }));
+    return function handleArchiveAll() {
+      return _ref4.apply(this, arguments);
+    };
+  }();
+
+  // Handle restore
+  var handleRestore = /*#__PURE__*/function () {
+    var _ref5 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(assignment) {
+      var _error$response9, _error$response0, errorMessage, _t5;
+      return _regenerator().w(function (_context5) {
+        while (1) switch (_context5.p = _context5.n) {
+          case 0:
+            _context5.p = 0;
+            _context5.n = 1;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/proctors/restore", {
+              ids: [assignment.key]
+            }, {
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 1:
+            setArchivedAssignments(function (prev) {
+              return prev.filter(function (a) {
+                return a.key !== assignment.key;
+              });
+            });
+            setAssignments(function (prev) {
+              return [].concat(_toConsumableArray(prev), [_objectSpread(_objectSpread({}, assignment), {}, {
+                selected: false
+              })]);
+            });
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Proctor restored successfully");
+            _context5.n = 3;
+            break;
+          case 2:
+            _context5.p = 2;
+            _t5 = _context5.v;
+            errorMessage = ((_error$response9 = _t5.response) === null || _error$response9 === void 0 || (_error$response9 = _error$response9.data) === null || _error$response9 === void 0 ? void 0 : _error$response9.error) || ((_error$response0 = _t5.response) === null || _error$response0 === void 0 || (_error$response0 = _error$response0.data) === null || _error$response0 === void 0 ? void 0 : _error$response0.message) || _t5.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to restore proctor: ".concat(errorMessage));
+          case 3:
+            return _context5.a(2);
+        }
+      }, _callee5, null, [[0, 2]]);
+    }));
+    return function handleRestore(_x2) {
+      return _ref5.apply(this, arguments);
+    };
+  }();
+
+  // Handle view
+  var handleView = function handleView(assignment) {
+    setSelectedAssignment(assignment);
+    setIsViewModalVisible(true);
+  };
+
+  // Handle edit
+  var handleEdit = function handleEdit(assignment) {
+    setSelectedAssignment(assignment);
+    form.setFieldsValue({
+      name: assignment.name,
+      email: assignment.email,
+      assignedDate: moment__WEBPACK_IMPORTED_MODULE_21___default()(assignment.assignedDate),
+      timeSlot: assignment.timeSlot,
+      maxExaminees: assignment.maxExaminees,
+      status: assignment.status
+    });
+    setIsEditModalVisible(true);
+  };
+
+  // Handle edit form submission
+  var handleEditSubmit = /*#__PURE__*/function () {
+    var _ref6 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee6(values) {
+      var response, _error$response1, _error$response10, errorMessage, _t6;
+      return _regenerator().w(function (_context6) {
+        while (1) switch (_context6.p = _context6.n) {
+          case 0:
+            _context6.p = 0;
+            _context6.n = 1;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].put("/api/admin/proctors/".concat(selectedAssignment.key), {
+              name: values.name,
+              email: values.email,
+              assigned_date: values.assignedDate.format("YYYY-MM-DD"),
+              time_slot: values.timeSlot,
+              max_examinees: Number(values.maxExaminees),
+              status: values.status
+            }, {
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 1:
+            response = _context6.v;
+            setAssignments(function (prev) {
+              return prev.map(function (a) {
+                return a.key === selectedAssignment.key ? _objectSpread(_objectSpread({}, a), response.data.proctor) : a;
+              });
+            });
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Proctor updated successfully");
+            setIsEditModalVisible(false);
+            form.resetFields();
+            setSelectedAssignment(null);
+            _context6.n = 3;
+            break;
+          case 2:
+            _context6.p = 2;
+            _t6 = _context6.v;
+            errorMessage = (_error$response1 = _t6.response) !== null && _error$response1 !== void 0 && (_error$response1 = _error$response1.data) !== null && _error$response1 !== void 0 && _error$response1.errors ? Object.values(_t6.response.data.errors).flat().join(", ") : ((_error$response10 = _t6.response) === null || _error$response10 === void 0 || (_error$response10 = _error$response10.data) === null || _error$response10 === void 0 ? void 0 : _error$response10.message) || _t6.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to update proctor: ".concat(errorMessage));
+          case 3:
+            return _context6.a(2);
+        }
+      }, _callee6, null, [[0, 2]]);
+    }));
+    return function handleEditSubmit(_x3) {
+      return _ref6.apply(this, arguments);
+    };
+  }();
+
+  // Handle assign proctor
+  var handleAssignProctor = function handleAssignProctor() {
+    assignForm.resetFields();
+    setIsEditModalVisible(true);
+    setSelectedAssignment(null);
+  };
+
+  // Handle assign form submission
+  var handleAssignSubmit = /*#__PURE__*/function () {
+    var _ref7 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee7(values) {
+      var response, _error$response11, _error$response12, errorMessage, _t7;
+      return _regenerator().w(function (_context7) {
+        while (1) switch (_context7.p = _context7.n) {
+          case 0:
+            _context7.p = 0;
+            _context7.n = 1;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/proctors", {
+              name: values.name,
+              email: values.email,
+              assigned_date: values.assignedDate.format("YYYY-MM-DD"),
+              time_slot: values.timeSlot,
+              max_examinees: Number(values.maxExaminees),
+              status: values.status
+            }, {
+              headers: {
+                Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
+              }
+            });
+          case 1:
+            response = _context7.v;
+            setAssignments(function (prev) {
+              return [].concat(_toConsumableArray(prev), [response.data.proctor]);
+            });
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Proctor assigned successfully");
+            setIsEditModalVisible(false);
+            assignForm.resetFields();
+            _context7.n = 3;
+            break;
+          case 2:
+            _context7.p = 2;
+            _t7 = _context7.v;
+            errorMessage = (_error$response11 = _t7.response) !== null && _error$response11 !== void 0 && (_error$response11 = _error$response11.data) !== null && _error$response11 !== void 0 && _error$response11.errors ? Object.values(_t7.response.data.errors).flat().join(", ") : ((_error$response12 = _t7.response) === null || _error$response12 === void 0 || (_error$response12 = _error$response12.data) === null || _error$response12 === void 0 ? void 0 : _error$response12.message) || _t7.message;
+            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to assign proctor: ".concat(errorMessage));
+          case 3:
+            return _context7.a(2);
+        }
+      }, _callee7, null, [[0, 2]]);
+    }));
+    return function handleAssignSubmit(_x4) {
+      return _ref7.apply(this, arguments);
+    };
+  }();
+
+  // Check if any assignments are selected
+  var hasSelected = Array.isArray(assignments) && assignments.some(function (a) {
+    return a.selected;
+  });
+
+  // Examinee count display
+  var ExamineeCountDisplay = function ExamineeCountDisplay(_ref8) {
+    var formInstance = _ref8.formInstance;
+    var assignedDate = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch("assignedDate", formInstance);
+    var timeSlot = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch("timeSlot", formInstance);
+    var maxExaminees = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useWatch("maxExaminees", formInstance);
+    if (assignedDate && timeSlot && maxExaminees) {
+      var formattedDate = assignedDate.format("YYYY-MM-DD");
+      var count = Array.isArray(assignments) ? assignments.filter(function (a) {
+        return a.assignedDate === formattedDate && a.timeSlot === timeSlot;
+      }).reduce(function (sum, a) {
+        return sum + a.examineeCount;
+      }, 0) : 0;
+      var isFull = count >= maxExaminees;
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+        className: isFull ? "examinee-count-full" : "examinee-count-available",
+        children: ["Examinees: ", count, "/", maxExaminees, " ", isFull ? "(Full)" : "(Available)"]
+      });
+    }
+    return null;
+  };
+
+  // Table columns
+  var columns = [{
+    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+      onChange: function onChange(e) {
+        return handleCheckAll(e.target.checked);
+      }
+    }),
+    key: "select",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+        checked: record.selected,
+        onChange: function onChange(e) {
+          return handleCheckboxChange(record.key, e.target.checked);
+        }
+      });
+    },
+    width: 50
+  }, {
+    title: "Actions",
+    key: "actions",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_19__.faEye
+          }),
+          onClick: function onClick() {
+            return handleView(record);
+          }
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_19__.faEdit
+          }),
+          onClick: function onClick() {
+            return handleEdit(record);
+          }
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_19__.faTrash
+          }),
+          onClick: function onClick() {
+            return handleArchive(record);
+          }
+        })]
+      });
+    },
+    width: 120
+  }, {
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
+  }, {
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
+  }, {
+    title: "Assigned Date",
+    dataIndex: "assignedDate",
+    key: "assignedDate"
+  }, {
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
+  }, {
+    title: "Number of Examinees",
+    dataIndex: "examineeCount",
+    key: "examineeCount",
+    render: function render(count, record) {
+      return "".concat(count, "/").concat(record.maxExaminees);
+    }
+  }, {
+    title: "Status",
+    dataIndex: "status",
+    key: "status"
+  }];
+
+  // Archive table columns
+  var archiveColumns = [{
+    title: "Actions",
+    key: "actions",
+    render: function render(_, record) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        type: "link",
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_19__.faUndo
+        }),
+        onClick: function onClick() {
+          return handleRestore(record);
+        }
+      });
+    },
+    width: 100
+  }, {
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
+  }, {
+    title: "Email",
+    dataIndex: "email",
+    key: "email"
+  }, {
+    title: "Assigned Date",
+    dataIndex: "assignedDate",
+    key: "assignedDate"
+  }, {
+    title: "Time Slot",
+    dataIndex: "timeSlot",
+    key: "timeSlot"
+  }, {
+    title: "Number of Examinees",
+    dataIndex: "examineeCount",
+    key: "examineeCount",
+    render: function render(count, record) {
+      return "".concat(count, "/").concat(record.maxExaminees);
+    }
+  }, {
+    title: "Status",
+    dataIndex: "status",
+    key: "status"
+  }];
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+    style: {
+      minHeight: "100vh"
+    },
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Sider, {
+      trigger: null,
+      collapsible: true,
+      collapsed: collapsed,
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_20__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Header, {
+        style: {
+          padding: 0,
+          background: colorBgContainer
+        },
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "text",
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
+          onClick: function onClick() {
+            return setCollapsed(!collapsed);
+          },
+          style: {
+            fontSize: "16px",
+            width: 64,
+            height: 64
+          }
+        })
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Content, {
+        style: {
+          margin: "24px 16px",
+          padding: 24,
+          minHeight: 280,
+          background: colorBgContainer,
+          borderRadius: borderRadiusLG
+        },
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("h3", {
+          children: "Proctor Assignment"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          variant: "outlined",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+            style: {
+              marginBottom: 16,
+              width: "100%",
+              justifyContent: "space-between"
+            },
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}),
+                placeholder: "Search by name or email",
+                value: searchText,
+                onChange: function onChange(e) {
+                  return handleSearch(e.target.value);
+                },
+                style: {
+                  width: 200
+                }
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                placeholder: "Sort by",
+                style: {
+                  width: 200
+                },
+                onChange: handleSort,
+                allowClear: true,
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                  value: "name",
+                  children: "A-Z (Name)"
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                placeholder: "Filter by Time Slot",
+                style: {
+                  width: 200
+                },
+                onChange: handleTimeSlotFilter,
+                allowClear: true,
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                  value: "9:00 AM - 12:00 PM",
+                  children: "9:00 AM - 12:00 PM"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                  value: "1:00 PM - 3:00 PM",
+                  children: "1:00 PM - 3:00 PM"
+                })]
+              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "link",
+                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_18__.FontAwesomeIcon, {
+                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_19__.faTrash
+                }),
+                onClick: function onClick() {
+                  return setIsArchiveModalVisible(true);
+                },
+                className: "archive-all-button"
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                onClick: handleAssignProctor,
+                className: "assign-button",
+                children: "Assign Proctor"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                type: "primary",
+                onClick: function onClick() {
+                  return setIsArchiveViewModalVisible(true);
+                },
+                className: "archive-button",
+                children: "Archive View"
+              })]
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
+            columns: columns,
+            dataSource: assignments,
+            pagination: {
+              pageSize: 10
+            },
+            size: "small"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+            title: "Confirm Archive",
+            open: isArchiveModalVisible,
+            onOk: handleArchiveAll,
+            onCancel: function onCancel() {
+              return setIsArchiveModalVisible(false);
+            },
+            okText: "Yes",
+            cancelText: "No",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("p", {
+              children: "Are you sure you want to archive all selected assignments?"
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+            title: "Archived Proctor Assignments",
+            open: isArchiveViewModalVisible,
+            onCancel: function onCancel() {
+              return setIsArchiveViewModalVisible(false);
+            },
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              onClick: function onClick() {
+                return setIsArchiveViewModalVisible(false);
+              },
+              children: "Close"
+            }, "close")],
+            width: 800,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
+              columns: archiveColumns,
+              dataSource: archivedAssignments,
+              pagination: {
+                pageSize: 10
+              },
+              size: "small"
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+            title: "View Examinee List",
+            open: isViewModalVisible,
+            onCancel: function onCancel() {
+              return setIsViewModalVisible(false);
+            },
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+              onClick: function onClick() {
+                return setIsViewModalVisible(false);
+              },
+              children: "Close"
+            }, "close")],
+            width: 600,
+            children: selectedAssignment && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+              className: "view-modal",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Title, {
+                level: 5,
+                className: "box-header",
+                children: ["Examinees for ", selectedAssignment.name, " ", "(", selectedAssignment.assignedDate, ",", " ", selectedAssignment.timeSlot, ")"]
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("ul", {
+                children: selectedAssignment.examineeList.length > 0 ? selectedAssignment.examineeList.map(function (examinee, index) {
+                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("li", {
+                    children: examinee
+                  }, index);
+                }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
+                  children: "No examinees assigned."
+                })
+              })]
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+            title: selectedAssignment ? "Edit Proctor Assignment" : "Assign New Proctor",
+            open: isEditModalVisible,
+            onOk: function onOk() {
+              return selectedAssignment ? form.submit() : assignForm.submit();
+            },
+            onCancel: function onCancel() {
+              setIsEditModalVisible(false);
+              form.resetFields();
+              assignForm.resetFields();
+            },
+            okText: "Save",
+            cancelText: "Cancel",
+            width: 600,
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+              form: selectedAssignment ? form : assignForm,
+              layout: "vertical",
+              onFinish: selectedAssignment ? handleEditSubmit : handleAssignSubmit,
+              initialValues: {
+                maxExaminees: 20
+              },
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                name: "name",
+                label: "Name",
+                rules: [{
+                  required: true,
+                  message: "Please enter Name"
+                }],
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {})
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                name: "email",
+                label: "Email",
+                rules: [{
+                  required: true,
+                  message: "Please enter Email"
+                }, {
+                  type: "email",
+                  message: "Invalid email"
+                }],
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {})
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                name: "assignedDate",
+                label: "Assigned Date",
+                rules: [{
+                  required: true,
+                  message: "Please select Assigned Date"
+                }],
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+                  style: {
+                    width: "100%"
+                  },
+                  dateRender: dateRender
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                name: "timeSlot",
+                label: "Time Slot",
+                rules: [{
+                  required: true,
+                  message: "Please select Time Slot"
+                }],
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                    value: "9:00 AM - 12:00 PM",
+                    children: "9:00 AM - 12:00 PM"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                    value: "1:00 PM - 3:00 PM",
+                    children: "1:00 PM - 3:00 PM"
+                  })]
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                name: "maxExaminees",
+                label: "Max Examinees",
+                rules: [{
+                  required: true,
+                  message: "Please enter max examinees"
+                }, {
+                  type: "number",
+                  min: 1,
+                  max: 50,
+                  message: "Max examinees must be between 1 and 50"
+                }],
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+                  type: "number"
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+                name: "status",
+                label: "Status",
+                rules: [{
+                  required: true,
+                  message: "Please select Status"
+                }],
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                    value: "Active",
+                    children: "Active"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                    value: "Unavailable",
+                    children: "Unavailable"
+                  })]
+                })
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(ExamineeCountDisplay, {
+                formInstance: selectedAssignment ? form : assignForm
+              })]
+            })
+          })]
+        })]
+      })]
+    })]
+  });
+};
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ProctorAssignment);
+
+/***/ }),
+
+/***/ "./resources/js/components/Admin/QuestionManagement.js":
+/*!*************************************************************!*\
+  !*** ./resources/js/components/Admin/QuestionManagement.js ***!
+  \*************************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/button/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/card/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/checkbox/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/form/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/input/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/layout/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/message/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/modal/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/select/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/space/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/table/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/theme/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/typography/index.js");
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/upload/index.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuFoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/MenuUnfoldOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/SearchOutlined.js");
+/* harmony import */ var _ant_design_icons__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @ant-design/icons */ "./node_modules/@ant-design/icons/es/icons/UploadOutlined.js");
+/* harmony import */ var _fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @fortawesome/react-fontawesome */ "./node_modules/@fortawesome/react-fontawesome/index.es.js");
+/* harmony import */ var _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @fortawesome/free-solid-svg-icons */ "./node_modules/@fortawesome/free-solid-svg-icons/index.mjs");
+/* harmony import */ var _Sidebar__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../Sidebar */ "./resources/js/components/Sidebar.js");
+/* harmony import */ var _axiosInstance__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../axiosInstance */ "./resources/js/components/axiosInstance.js");
+/* harmony import */ var _sass_Admin_questionManagement_scss__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../../../sass/Admin/questionManagement.scss */ "./resources/sass/Admin/questionManagement.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
+function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var e, t, r = "function" == typeof Symbol ? Symbol : {}, n = r.iterator || "@@iterator", o = r.toStringTag || "@@toStringTag"; function i(r, n, o, i) { var c = n && n.prototype instanceof Generator ? n : Generator, u = Object.create(c.prototype); return _regeneratorDefine2(u, "_invoke", function (r, n, o) { var i, c, u, f = 0, p = o || [], y = !1, G = { p: 0, n: 0, v: e, a: d, f: d.bind(e, 4), d: function d(t, r) { return i = t, c = 0, u = e, G.n = r, a; } }; function d(r, n) { for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) { var o, i = p[t], d = G.p, l = i[2]; r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0)); } if (o || r > 1) return a; throw y = !0, n; } return function (o, p, l) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) { i || (c ? c < 3 ? (c > 1 && (G.n = -1), d(c, u)) : G.n = u : G.v = u); try { if (f = 2, i) { if (c || (o = "next"), t = i[o]) { if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object"); if (!t.done) return t; u = t.value, c < 2 && (c = 0); } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1); i = e; } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break; } catch (t) { i = e, c = 1, u = t; } finally { f = 1; } } return { value: t, done: y }; }; }(r, o, i), !0), u; } var a = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} t = Object.getPrototypeOf; var c = [][n] ? t(t([][n]())) : (_regeneratorDefine2(t = {}, n, function () { return this; }), t), u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c); function f(e) { return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(u, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, o, "GeneratorFunction"), _regeneratorDefine2(u), _regeneratorDefine2(u, o, "Generator"), _regeneratorDefine2(u, n, function () { return this; }), _regeneratorDefine2(u, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: f }; })(); }
+function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { if (r) i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n;else { var o = function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); }; o("next", 0), o("throw", 1), o("return", 2); } }, _regeneratorDefine2(e, r, n, t); }
+function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
+function _asyncToGenerator(n) { return function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }; }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+
+
+
+
+
+
+var Header = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Header,
+  Sider = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Sider,
+  Content = antd__WEBPACK_IMPORTED_MODULE_6__["default"].Content;
+var Text = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Text,
+  Title = antd__WEBPACK_IMPORTED_MODULE_13__["default"].Title;
+var Option = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Option;
+var TextArea = antd__WEBPACK_IMPORTED_MODULE_5__["default"].TextArea;
 var QuestionManagement = function QuestionManagement() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState2 = _slicedToArray(_useState, 2),
@@ -231383,98 +231550,124 @@ var QuestionManagement = function QuestionManagement() {
     _useState14 = _slicedToArray(_useState13, 2),
     isViewModalVisible = _useState14[0],
     setIsViewModalVisible = _useState14[1];
-  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState16 = _slicedToArray(_useState15, 2),
-    isErrorModalVisible = _useState16[0],
-    setIsErrorModalVisible = _useState16[1];
-  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    viewingQuestion = _useState16[0],
+    setViewingQuestion = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState18 = _slicedToArray(_useState17, 2),
-    uploadErrors = _useState18[0],
-    setUploadErrors = _useState18[1];
-  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
-    _useState20 = _slicedToArray(_useState19, 2),
-    viewingQuestion = _useState20[0],
-    setViewingQuestion = _useState20[1];
-  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
-    _useState22 = _slicedToArray(_useState21, 2),
-    editingQuestion = _useState22[0],
-    setEditingQuestion = _useState22[1];
-  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_5__["default"].useForm(),
+    editingQuestion = _useState18[0],
+    setEditingQuestion = _useState18[1];
+  var _Form$useForm = antd__WEBPACK_IMPORTED_MODULE_4__["default"].useForm(),
     _Form$useForm2 = _slicedToArray(_Form$useForm, 1),
     form = _Form$useForm2[0];
-  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Multiple Choice"),
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("Multiple Choice"),
+    _useState20 = _slicedToArray(_useState19, 2),
+    questionType = _useState20[0],
+    setQuestionType = _useState20[1];
+  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState22 = _slicedToArray(_useState21, 2),
+    choices = _useState22[0],
+    setChoices = _useState22[1];
+  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState24 = _slicedToArray(_useState23, 2),
-    questionType = _useState24[0],
-    setQuestionType = _useState24[1];
-  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([""]),
+    searchText = _useState24[0],
+    setSearchText = _useState24[1];
+  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
     _useState26 = _slicedToArray(_useState25, 2),
-    choices = _useState26[0],
-    setChoices = _useState26[1];
-  var _useState27 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+    subjectFilter = _useState26[0],
+    setSubjectFilter = _useState26[1];
+  var _useState27 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
     _useState28 = _slicedToArray(_useState27, 2),
-    searchText = _useState28[0],
-    setSearchText = _useState28[1];
-  var _useState29 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
+    typeFilter = _useState28[0],
+    setTypeFilter = _useState28[1];
+  var _useState29 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState30 = _slicedToArray(_useState29, 2),
-    subjectFilter = _useState30[0],
-    setSubjectFilter = _useState30[1];
-  var _useState31 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("All"),
+    imageFile = _useState30[0],
+    setImageFile = _useState30[1];
+  var _useState31 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState32 = _slicedToArray(_useState31, 2),
-    typeFilter = _useState32[0],
-    setTypeFilter = _useState32[1];
-  var _useState33 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    removeImage = _useState32[0],
+    setRemoveImage = _useState32[1];
+  var _useState33 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
     _useState34 = _slicedToArray(_useState33, 2),
-    imageFile = _useState34[0],
-    setImageFile = _useState34[1];
-  var _useState35 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    uploading = _useState34[0],
+    setUploading = _useState34[1];
+  var _useState35 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState36 = _slicedToArray(_useState35, 2),
-    uploading = _useState36[0],
-    setUploading = _useState36[1];
-  var _useState37 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
-    _useState38 = _slicedToArray(_useState37, 2),
-    fileList = _useState38[0],
-    setFileList = _useState38[1];
-  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_13__["default"].useToken(),
+    fileList = _useState36[0],
+    setFileList = _useState36[1];
+  var _theme$useToken = antd__WEBPACK_IMPORTED_MODULE_12__["default"].useToken(),
     _theme$useToken$token = _theme$useToken.token,
     colorBgContainer = _theme$useToken$token.colorBgContainer,
     borderRadiusLG = _theme$useToken$token.borderRadiusLG;
 
-  // Fetch questions
-  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
-    fetchQuestions();
-    fetchArchivedQuestions();
-  }, [searchText, subjectFilter, typeFilter]);
+  // Fetch questions with retry mechanism
   var fetchQuestions = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-      var response, _error$response, _t;
+      var retryCount,
+        delay,
+        attempt,
+        response,
+        questionsData,
+        _error$response,
+        _args = arguments,
+        _t;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.p = _context.n) {
           case 0:
-            _context.p = 0;
-            _context.n = 1;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].get("/api/admin/questions", {
+            retryCount = _args.length > 0 && _args[0] !== undefined ? _args[0] : 3;
+            delay = _args.length > 1 && _args[1] !== undefined ? _args[1] : 500;
+            attempt = 1;
+          case 1:
+            if (!(attempt <= retryCount)) {
+              _context.n = 7;
+              break;
+            }
+            _context.p = 2;
+            _context.n = 3;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].get("/api/admin/questions", {
               params: {
-                search: searchText,
-                subject: subjectFilter,
-                type: typeFilter
+                search: searchText || null,
+                subject: subjectFilter === "All" ? null : subjectFilter,
+                type: typeFilter === "All" ? null : typeFilter,
+                _t: new Date().getTime()
               },
               headers: {
                 Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
               }
             });
-          case 1:
-            response = _context.v;
-            setQuestions(response.data);
-            _context.n = 3;
-            break;
-          case 2:
-            _context.p = 2;
-            _t = _context.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to fetch questions: " + (((_error$response = _t.response) === null || _error$response === void 0 || (_error$response = _error$response.data) === null || _error$response === void 0 ? void 0 : _error$response.message) || _t.message));
           case 3:
+            response = _context.v;
+            console.log("Fetched questions (attempt", attempt, "):", response.data);
+            questionsData = Array.isArray(response.data) ? response.data : [];
+            setQuestions(questionsData);
+            return _context.a(2);
+          case 4:
+            _context.p = 4;
+            _t = _context.v;
+            console.error("Fetch questions error (attempt ".concat(attempt, "):"), _t);
+            if (!(attempt === retryCount)) {
+              _context.n = 5;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to fetch questions: " + (((_error$response = _t.response) === null || _error$response === void 0 || (_error$response = _error$response.data) === null || _error$response === void 0 ? void 0 : _error$response.message) || _t.message));
+            setQuestions([]);
+            _context.n = 6;
+            break;
+          case 5:
+            _context.n = 6;
+            return new Promise(function (resolve) {
+              return setTimeout(resolve, delay);
+            });
+          case 6:
+            attempt++;
+            _context.n = 1;
+            break;
+          case 7:
             return _context.a(2);
         }
-      }, _callee, null, [[0, 2]]);
+      }, _callee, null, [[2, 4]]);
     }));
     return function fetchQuestions() {
       return _ref.apply(this, arguments);
@@ -231488,11 +231681,12 @@ var QuestionManagement = function QuestionManagement() {
           case 0:
             _context2.p = 0;
             _context2.n = 1;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].get("/api/admin/questions/archived", {
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].get("/api/admin/questions/archived", {
               params: {
-                search: searchText,
-                subject: subjectFilter,
-                type: typeFilter
+                search: searchText || null,
+                subject: subjectFilter === "All" ? null : subjectFilter,
+                type: typeFilter === "All" ? null : typeFilter,
+                _t: new Date().getTime()
               },
               headers: {
                 Authorization: "Bearer ".concat(localStorage.getItem("access_token"))
@@ -231500,13 +231694,16 @@ var QuestionManagement = function QuestionManagement() {
             });
           case 1:
             response = _context2.v;
-            setArchivedQuestions(response.data);
+            console.log("Fetched archived questions:", response.data);
+            setArchivedQuestions(Array.isArray(response.data) ? response.data : []);
             _context2.n = 3;
             break;
           case 2:
             _context2.p = 2;
             _t2 = _context2.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to fetch archived questions: " + (((_error$response2 = _t2.response) === null || _error$response2 === void 0 || (_error$response2 = _error$response2.data) === null || _error$response2 === void 0 ? void 0 : _error$response2.message) || _t2.message));
+            console.error("Fetch archived questions error:", _t2);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to fetch archived questions: " + (((_error$response2 = _t2.response) === null || _error$response2 === void 0 || (_error$response2 = _error$response2.data) === null || _error$response2 === void 0 ? void 0 : _error$response2.message) || _t2.message));
+            setArchivedQuestions([]);
           case 3:
             return _context2.a(2);
         }
@@ -231516,26 +231713,36 @@ var QuestionManagement = function QuestionManagement() {
       return _ref2.apply(this, arguments);
     };
   }();
-
-  // Handle modal visibility
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    fetchQuestions();
+    fetchArchivedQuestions();
+  }, [searchText, subjectFilter, typeFilter]);
   var showAddModal = function showAddModal() {
     setIsAddModalVisible(true);
-    setChoices([""]);
-    form.resetFields();
+    setChoices([]);
     setImageFile(null);
+    setQuestionType("Multiple Choice");
+    form.resetFields();
   };
   var showEditModal = function showEditModal(question) {
     setEditingQuestion(question);
     setIsEditModalVisible(true);
     setQuestionType(question.type);
-    setChoices(question.choices || [""]);
+    setChoices(question.choices ? question.choices.map(function (c) {
+      return (c === null || c === void 0 ? void 0 : c.trim()) || "";
+    }) : []);
     setImageFile(question.image ? {
-      name: question.image.split("/").pop()
+      name: question.image.split("/").pop(),
+      url: question.image
     } : null);
-    form.setFieldsValue(_objectSpread(_objectSpread({}, question), {}, {
+    setRemoveImage(false);
+    form.setFieldsValue({
+      subject: question.subject,
+      type: question.type,
       question_text: question.questionText,
-      correct_answer: question.correctAnswer
-    }));
+      correct_answer: question.correctAnswer || undefined
+    });
+    console.log("Opening edit modal for question:", question);
   };
   var showArchiveModal = function showArchiveModal() {
     setIsArchiveModalVisible(true);
@@ -231547,32 +231754,21 @@ var QuestionManagement = function QuestionManagement() {
     setViewingQuestion(question);
     setIsViewModalVisible(true);
   };
-  var showErrorModal = function showErrorModal(errors) {
-    var formattedErrors = errors.map(function (error) {
-      if (error.includes("choices must be an array") || error.includes("choices must have at least 1 items")) {
-        return "".concat(error, " Ensure Multiple Choice questions have A-D choices. For Fill in the Blank, include an underscore (_). For Problem Solving, provide a correct answer without choices. For Essay, omit choices and answer.");
-      } else if (error.includes("correct_answer is required")) {
-        return "".concat(error, " Provide an answer for Multiple Choice, Fill in the Blank, or Problem Solving questions. Essay questions do not require an answer.");
-      } else if (error.includes("subject must be one of")) {
-        return "".concat(error, " Use Math, Science, or English as the subject.");
-      }
-      return error;
-    });
-    setUploadErrors(formattedErrors);
-    setIsErrorModalVisible(true);
-  };
   var handleAddCancel = function handleAddCancel() {
     setIsAddModalVisible(false);
     form.resetFields();
-    setChoices([""]);
+    setChoices([]);
     setImageFile(null);
+    setQuestionType("Multiple Choice");
   };
   var handleEditCancel = function handleEditCancel() {
     setIsEditModalVisible(false);
     setEditingQuestion(null);
     form.resetFields();
-    setChoices([""]);
+    setChoices([]);
     setImageFile(null);
+    setRemoveImage(false);
+    setQuestionType("Multiple Choice");
   };
   var handleArchiveCancel = function handleArchiveCancel() {
     setIsArchiveModalVisible(false);
@@ -231584,15 +231780,9 @@ var QuestionManagement = function QuestionManagement() {
     setIsViewModalVisible(false);
     setViewingQuestion(null);
   };
-  var handleErrorModalCancel = function handleErrorModalCancel() {
-    setIsErrorModalVisible(false);
-    setUploadErrors([]);
-  };
-
-  // Handle form submission
   var handleAddConfirm = /*#__PURE__*/function () {
     var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(values) {
-      var formData, response, _error$response3, _t3;
+      var formData, validChoices, response, _error$response3, _error$response4, errorMessage, errors, _t3;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.p = _context3.n) {
           case 0:
@@ -231600,43 +231790,77 @@ var QuestionManagement = function QuestionManagement() {
             formData.append("subject", values.subject);
             formData.append("type", values.type);
             formData.append("question_text", values.question_text);
-            if (values.type === "Multiple Choice") {
-              formData.append("choices", JSON.stringify(choices.filter(function (c) {
-                return c;
-              })));
-              formData.append("correct_answer", values.correct_answer);
-            } else if (values.type === "Fill in the Blank" || values.type === "Problem Solving") {
-              formData.append("correct_answer", values.correct_answer);
+            if (!(values.type === "Multiple Choice")) {
+              _context3.n = 3;
+              break;
             }
-            if (imageFile) {
+            validChoices = choices.filter(function (c) {
+              return c.trim() !== "";
+            }).map(function (c) {
+              return c.trim();
+            });
+            if (!(validChoices.length < 2)) {
+              _context3.n = 1;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Multiple Choice questions must have at least 2 non-empty choices.");
+            return _context3.a(2);
+          case 1:
+            formData.append("choices", JSON.stringify(validChoices));
+            if (values.correct_answer) {
+              _context3.n = 2;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Please select a correct answer for Multiple Choice.");
+            return _context3.a(2);
+          case 2:
+            formData.append("correct_answer", values.correct_answer.trim());
+            _context3.n = 4;
+            break;
+          case 3:
+            if (values.type === "Fill in the Blank" || values.type === "Problem Solving") {
+              if (values.correct_answer) {
+                formData.append("correct_answer", values.correct_answer.trim());
+              }
+            }
+          case 4:
+            if (imageFile && imageFile instanceof File) {
               formData.append("image", imageFile);
             }
-            _context3.p = 1;
-            _context3.n = 2;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].post("/api/admin/questions", formData, {
+            console.log("Add form data:", Object.fromEntries(formData));
+            _context3.p = 5;
+            _context3.n = 6;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/questions", formData, {
               headers: {
                 Authorization: "Bearer ".concat(localStorage.getItem("access_token")),
                 "Content-Type": "multipart/form-data"
               }
             });
-          case 2:
+          case 6:
             response = _context3.v;
-            setQuestions([].concat(_toConsumableArray(questions), [response.data.question]));
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Question added successfully");
+            console.log("Add response:", response.data);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Question added successfully");
             setIsAddModalVisible(false);
             form.resetFields();
-            setChoices([""]);
+            setChoices([]);
             setImageFile(null);
-            _context3.n = 4;
+            setQuestionType("Multiple Choice");
+            _context3.n = 7;
+            return fetchQuestions();
+          case 7:
+            _context3.n = 9;
             break;
-          case 3:
-            _context3.p = 3;
+          case 8:
+            _context3.p = 8;
             _t3 = _context3.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to add question: " + (((_error$response3 = _t3.response) === null || _error$response3 === void 0 || (_error$response3 = _error$response3.data) === null || _error$response3 === void 0 ? void 0 : _error$response3.message) || _t3.message));
-          case 4:
+            console.error("Add question error:", _t3);
+            errorMessage = ((_error$response3 = _t3.response) === null || _error$response3 === void 0 || (_error$response3 = _error$response3.data) === null || _error$response3 === void 0 ? void 0 : _error$response3.message) || _t3.message;
+            errors = (_error$response4 = _t3.response) !== null && _error$response4 !== void 0 && (_error$response4 = _error$response4.data) !== null && _error$response4 !== void 0 && _error$response4.errors ? Object.values(_t3.response.data.errors).flat().join("; ") : errorMessage;
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to add question: ".concat(errors));
+          case 9:
             return _context3.a(2);
         }
-      }, _callee3, null, [[1, 3]]);
+      }, _callee3, null, [[5, 8]]);
     }));
     return function handleAddConfirm(_x) {
       return _ref3.apply(this, arguments);
@@ -231644,64 +231868,163 @@ var QuestionManagement = function QuestionManagement() {
   }();
   var handleEditConfirm = /*#__PURE__*/function () {
     var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(values) {
-      var formData, response, _error$response4, _t4;
+      var formData, currentType, validChoices, response, prevSearch, prevSubject, prevType, errorMessage, _error$response$data, _error$response$data2, errors, _t4;
       return _regenerator().w(function (_context4) {
         while (1) switch (_context4.p = _context4.n) {
           case 0:
-            formData = new FormData();
-            formData.append("subject", values.subject);
-            formData.append("type", values.type);
-            formData.append("question_text", values.question_text);
-            if (values.type === "Multiple Choice") {
-              formData.append("choices", JSON.stringify(choices.filter(function (c) {
-                return c;
-              })));
-              formData.append("correct_answer", values.correct_answer);
-            } else if (values.type === "Fill in the Blank" || values.type === "Problem Solving") {
-              formData.append("correct_answer", values.correct_answer);
+            formData = new FormData(); // Append fields if provided
+            if (values.subject) formData.append("subject", values.subject);
+            if (values.type) formData.append("type", values.type);
+            if (values.question_text) formData.append("question_text", values.question_text);
+            currentType = values.type || editingQuestion.type;
+            if (!(currentType === "Multiple Choice")) {
+              _context4.n = 4;
+              break;
             }
-            if (imageFile) {
+            validChoices = choices.filter(function (c) {
+              return c.trim() !== "";
+            }).map(function (c) {
+              return c.trim();
+            });
+            if (!(validChoices.length < 2)) {
+              _context4.n = 1;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Multiple Choice questions must have at least 2 non-empty choices.");
+            return _context4.a(2);
+          case 1:
+            formData.append("choices", JSON.stringify(validChoices));
+            if (!values.correct_answer) {
+              _context4.n = 3;
+              break;
+            }
+            if (validChoices.includes(values.correct_answer.trim())) {
+              _context4.n = 2;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Correct answer must be one of the choices for Multiple Choice.");
+            return _context4.a(2);
+          case 2:
+            formData.append("correct_answer", values.correct_answer.trim());
+          case 3:
+            _context4.n = 8;
+            break;
+          case 4:
+            if (!(currentType === "Fill in the Blank" || currentType === "Problem Solving")) {
+              _context4.n = 7;
+              break;
+            }
+            if (!values.correct_answer) {
+              _context4.n = 6;
+              break;
+            }
+            if (values.correct_answer.trim()) {
+              _context4.n = 5;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Correct answer is required for ".concat(currentType, "."));
+            return _context4.a(2);
+          case 5:
+            formData.append("correct_answer", values.correct_answer.trim());
+          case 6:
+            _context4.n = 8;
+            break;
+          case 7:
+            if (currentType === "Essay") {
+              formData.append("choices", JSON.stringify([]));
+              formData.append("correct_answer", "");
+            }
+          case 8:
+            if (!(imageFile && imageFile instanceof File && removeImage)) {
+              _context4.n = 9;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Cannot upload a new image and remove the existing image simultaneously.");
+            return _context4.a(2);
+          case 9:
+            if (imageFile && imageFile instanceof File) {
               formData.append("image", imageFile);
             }
-            _context4.p = 1;
-            _context4.n = 2;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].put("/api/admin/questions/".concat(editingQuestion.key), formData, {
+            if (removeImage) {
+              formData.append("remove_image", "true");
+            }
+
+            // Check if there are any changes
+            if (formData.entries().next().value) {
+              _context4.n = 10;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].warning("No changes made to the question.");
+            setIsEditModalVisible(false);
+            return _context4.a(2);
+          case 10:
+            console.log("Edit form data for ID:", editingQuestion.key, Object.fromEntries(formData));
+            _context4.p = 11;
+            _context4.n = 12;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].put("/api/admin/questions/".concat(editingQuestion.key), formData, {
               headers: {
                 Authorization: "Bearer ".concat(localStorage.getItem("access_token")),
                 "Content-Type": "multipart/form-data"
               }
             });
-          case 2:
+          case 12:
             response = _context4.v;
-            setQuestions(questions.map(function (q) {
-              return q.key === editingQuestion.key ? response.data.question : q;
-            }));
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Question updated successfully");
+            console.log("Update response:", response.data);
+            // Validate response
+            if (!(!response.data.question || !response.data.question.key)) {
+              _context4.n = 13;
+              break;
+            }
+            throw new Error("Invalid response format from server");
+          case 13:
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Question updated successfully");
             setIsEditModalVisible(false);
             setEditingQuestion(null);
             form.resetFields();
-            setChoices([""]);
             setImageFile(null);
-            _context4.n = 4;
+            setRemoveImage(false);
+            setQuestionType("Multiple Choice");
+            // Temporarily clear filters to ensure updated question appears
+            prevSearch = searchText;
+            prevSubject = subjectFilter;
+            prevType = typeFilter;
+            setSearchText("");
+            setSubjectFilter("All");
+            setTypeFilter("All");
+            _context4.n = 14;
+            return fetchQuestions();
+          case 14:
+            // Restore filters
+            setSearchText(prevSearch);
+            setSubjectFilter(prevSubject);
+            setTypeFilter(prevType);
+            _context4.n = 16;
             break;
-          case 3:
-            _context4.p = 3;
+          case 15:
+            _context4.p = 15;
             _t4 = _context4.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to update question: " + (((_error$response4 = _t4.response) === null || _error$response4 === void 0 || (_error$response4 = _error$response4.data) === null || _error$response4 === void 0 ? void 0 : _error$response4.message) || _t4.message));
-          case 4:
+            console.error("Update question error:", _t4);
+            errorMessage = "Failed to update question";
+            if (_t4.response) {
+              errorMessage = ((_error$response$data = _t4.response.data) === null || _error$response$data === void 0 ? void 0 : _error$response$data.message) || _t4.message;
+              errors = (_error$response$data2 = _t4.response.data) !== null && _error$response$data2 !== void 0 && _error$response$data2.errors ? Object.values(_t4.response.data.errors).flat().join("; ") : null;
+              if (errors) errorMessage += ": ".concat(errors);
+            } else if (_t4.request) {
+              errorMessage = "No response from server. Please check your network connection.";
+            }
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error(errorMessage);
+          case 16:
             return _context4.a(2);
         }
-      }, _callee4, null, [[1, 3]]);
+      }, _callee4, null, [[11, 15]]);
     }));
     return function handleEditConfirm(_x2) {
       return _ref4.apply(this, arguments);
     };
   }();
-
-  // Handle file upload
   var handleUpload = /*#__PURE__*/function () {
     var _ref6 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(_ref5) {
-      var file, fileList, allowedTypes, fileExtension, formData, response, _error$response5, _t5;
+      var file, fileList, allowedTypes, fileExtension, formData, response, _error$response5, _error$response6, errorMessage, errors, _t5;
       return _regenerator().w(function (_context5) {
         while (1) switch (_context5.p = _context5.n) {
           case 0:
@@ -231712,7 +232035,7 @@ var QuestionManagement = function QuestionManagement() {
               _context5.n = 1;
               break;
             }
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Please upload a .docx or .pdf file.", 3);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Please upload a .docx or .pdf file.", 3);
             setFileList([]);
             return _context5.a(2);
           case 1:
@@ -231723,7 +232046,7 @@ var QuestionManagement = function QuestionManagement() {
               _context5.n = 3;
               break;
             }
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Uploaded file is empty.", 3);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Uploaded file is empty.", 3);
             setFileList([]);
             setUploading(false);
             return _context5.a(2);
@@ -231731,7 +232054,7 @@ var QuestionManagement = function QuestionManagement() {
             formData = new FormData();
             formData.append("file", file);
             _context5.n = 4;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].post("/api/admin/questions/parse-upload", formData, {
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/questions/parse-upload", formData, {
               headers: {
                 Authorization: "Bearer ".concat(localStorage.getItem("access_token")),
                 "Content-Type": "multipart/form-data"
@@ -231739,40 +232062,40 @@ var QuestionManagement = function QuestionManagement() {
             });
           case 4:
             response = _context5.v;
+            console.log("Upload response:", response.data);
             if (response.data.questions.length > 0) {
-              setQuestions([].concat(_toConsumableArray(questions), _toConsumableArray(response.data.questions)));
-              antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Successfully uploaded ".concat(response.data.questions.length, " question(s) from ").concat(file.name, "!"), 3);
+              antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Successfully uploaded ".concat(response.data.questions.length, " question(s) from ").concat(file.name, "!"), 3);
             }
             if (response.data.errors.length > 0) {
-              showErrorModal(response.data.errors);
+              antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Upload errors: ".concat(response.data.errors.join("; ")), 5);
             } else if (response.data.questions.length === 0) {
-              antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("No valid questions found in the file.", 3);
+              antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("No valid questions found in the file.", 3);
             }
             setFileList([]);
             setUploading(false);
-            _context5.n = 6;
-            break;
+            _context5.n = 5;
+            return fetchQuestions();
           case 5:
-            _context5.p = 5;
+            _context5.n = 7;
+            break;
+          case 6:
+            _context5.p = 6;
             _t5 = _context5.v;
-            if (_t5.response && _t5.response.status === 422) {
-              showErrorModal(_t5.response.data.errors);
-            } else {
-              antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to upload file: " + (((_error$response5 = _t5.response) === null || _error$response5 === void 0 || (_error$response5 = _error$response5.data) === null || _error$response5 === void 0 ? void 0 : _error$response5.message) || _t5.message), 3);
-            }
+            console.error("Upload file error:", _t5);
+            errorMessage = ((_error$response5 = _t5.response) === null || _error$response5 === void 0 || (_error$response5 = _error$response5.data) === null || _error$response5 === void 0 ? void 0 : _error$response5.message) || _t5.message;
+            errors = (_error$response6 = _t5.response) !== null && _error$response6 !== void 0 && (_error$response6 = _error$response6.data) !== null && _error$response6 !== void 0 && _error$response6.errors ? _t5.response.data.errors.join("; ") : errorMessage;
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to upload file: ".concat(errors), 5);
             setFileList([]);
             setUploading(false);
-          case 6:
+          case 7:
             return _context5.a(2);
         }
-      }, _callee5, null, [[2, 5]]);
+      }, _callee5, null, [[2, 6]]);
     }));
     return function handleUpload(_x3) {
       return _ref6.apply(this, arguments);
     };
   }();
-
-  // Handle choices for Multiple Choice
   var handleAddChoice = function handleAddChoice() {
     if (choices.length < 4) {
       setChoices([].concat(_toConsumableArray(choices), [""]));
@@ -231782,15 +232105,23 @@ var QuestionManagement = function QuestionManagement() {
     var newChoices = _toConsumableArray(choices);
     newChoices[index] = value;
     setChoices(newChoices);
+    if (newChoices.length === 0) {
+      form.setFieldsValue({
+        correct_answer: undefined
+      });
+    }
   };
   var handleRemoveChoice = function handleRemoveChoice(index) {
     var newChoices = choices.filter(function (_, i) {
       return i !== index;
     });
     setChoices(newChoices);
+    if (newChoices.length === 0) {
+      form.setFieldsValue({
+        correct_answer: undefined
+      });
+    }
   };
-
-  // Handle checkbox
   var handleCheckboxChange = function handleCheckboxChange(key, checked) {
     var updatedQuestions = questions.map(function (q) {
       return q.key === key ? _objectSpread(_objectSpread({}, q), {}, {
@@ -231807,17 +232138,15 @@ var QuestionManagement = function QuestionManagement() {
     });
     setQuestions(updatedQuestions);
   };
-
-  // Handle archive
   var handleArchive = /*#__PURE__*/function () {
     var _ref7 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee6(question) {
-      var _error$response6, _t6;
+      var _error$response7, _t6;
       return _regenerator().w(function (_context6) {
         while (1) switch (_context6.p = _context6.n) {
           case 0:
             _context6.p = 0;
             _context6.n = 1;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].post("/api/admin/questions/archive", {
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/questions/archive", {
               ids: [question.key]
             }, {
               headers: {
@@ -231831,17 +232160,21 @@ var QuestionManagement = function QuestionManagement() {
             setArchivedQuestions([].concat(_toConsumableArray(archivedQuestions), [_objectSpread(_objectSpread({}, question), {}, {
               selected: false
             })]));
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Question archived successfully");
-            _context6.n = 3;
-            break;
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Question archived successfully");
+            _context6.n = 2;
+            return fetchQuestions();
           case 2:
-            _context6.p = 2;
-            _t6 = _context6.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to archive question: " + (((_error$response6 = _t6.response) === null || _error$response6 === void 0 || (_error$response6 = _error$response6.data) === null || _error$response6 === void 0 ? void 0 : _error$response6.message) || _t6.message));
+            _context6.n = 4;
+            break;
           case 3:
+            _context6.p = 3;
+            _t6 = _context6.v;
+            console.error("Archive question error:", _t6);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to archive question: " + (((_error$response7 = _t6.response) === null || _error$response7 === void 0 || (_error$response7 = _error$response7.data) === null || _error$response7 === void 0 ? void 0 : _error$response7.message) || _t6.message));
+          case 4:
             return _context6.a(2);
         }
-      }, _callee6, null, [[0, 2]]);
+      }, _callee6, null, [[0, 3]]);
     }));
     return function handleArchive(_x4) {
       return _ref7.apply(this, arguments);
@@ -231849,7 +232182,7 @@ var QuestionManagement = function QuestionManagement() {
   }();
   var handleArchiveAll = /*#__PURE__*/function () {
     var _ref8 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee7() {
-      var selectedIds, _error$response7, _t7;
+      var selectedIds, _error$response8, _t7;
       return _regenerator().w(function (_context7) {
         while (1) switch (_context7.p = _context7.n) {
           case 0:
@@ -231866,7 +232199,7 @@ var QuestionManagement = function QuestionManagement() {
           case 1:
             _context7.p = 1;
             _context7.n = 2;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].post("/api/admin/questions/archive", {
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/questions/archive", {
               ids: selectedIds
             }, {
               headers: {
@@ -231884,34 +232217,36 @@ var QuestionManagement = function QuestionManagement() {
                 selected: false
               });
             }))));
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Questions archived successfully");
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Questions archived successfully");
             setIsArchiveModalVisible(false);
-            _context7.n = 4;
-            break;
+            _context7.n = 3;
+            return fetchQuestions();
           case 3:
-            _context7.p = 3;
-            _t7 = _context7.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to archive questions: " + (((_error$response7 = _t7.response) === null || _error$response7 === void 0 || (_error$response7 = _error$response7.data) === null || _error$response7 === void 0 ? void 0 : _error$response7.message) || _t7.message));
+            _context7.n = 5;
+            break;
           case 4:
+            _context7.p = 4;
+            _t7 = _context7.v;
+            console.error("Archive all questions error:", _t7);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to archive questions: " + (((_error$response8 = _t7.response) === null || _error$response8 === void 0 || (_error$response8 = _error$response8.data) === null || _error$response8 === void 0 ? void 0 : _error$response8.message) || _t7.message));
+          case 5:
             return _context7.a(2);
         }
-      }, _callee7, null, [[1, 3]]);
+      }, _callee7, null, [[1, 4]]);
     }));
     return function handleArchiveAll() {
       return _ref8.apply(this, arguments);
     };
   }();
-
-  // Handle restore
   var handleRestore = /*#__PURE__*/function () {
     var _ref9 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee8(question) {
-      var _error$response8, _t8;
+      var _error$response9, _t8;
       return _regenerator().w(function (_context8) {
         while (1) switch (_context8.p = _context8.n) {
           case 0:
             _context8.p = 0;
             _context8.n = 1;
-            return _axiosInstance__WEBPACK_IMPORTED_MODULE_23__["default"].post("/api/admin/questions/restore", {
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_22__["default"].post("/api/admin/questions/restore", {
               ids: [question.key]
             }, {
               headers: {
@@ -231925,49 +232260,52 @@ var QuestionManagement = function QuestionManagement() {
             setQuestions([].concat(_toConsumableArray(questions), [_objectSpread(_objectSpread({}, question), {}, {
               selected: false
             })]));
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].success("Question restored successfully");
-            _context8.n = 3;
-            break;
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].success("Question restored successfully");
+            _context8.n = 2;
+            return fetchQuestions();
           case 2:
-            _context8.p = 2;
-            _t8 = _context8.v;
-            antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Failed to restore question: " + (((_error$response8 = _t8.response) === null || _error$response8 === void 0 || (_error$response8 = _error$response8.data) === null || _error$response8 === void 0 ? void 0 : _error$response8.message) || _t8.message));
+            _context8.n = 4;
+            break;
           case 3:
+            _context8.p = 3;
+            _t8 = _context8.v;
+            console.error("Restore question error:", _t8);
+            antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Failed to restore question: " + (((_error$response9 = _t8.response) === null || _error$response9 === void 0 || (_error$response9 = _error$response9.data) === null || _error$response9 === void 0 ? void 0 : _error$response9.message) || _t8.message));
+          case 4:
             return _context8.a(2);
         }
-      }, _callee8, null, [[0, 2]]);
+      }, _callee8, null, [[0, 3]]);
     }));
     return function handleRestore(_x5) {
       return _ref9.apply(this, arguments);
     };
   }();
-
-  // Handle image upload
   var handleImageUpload = function handleImageUpload(_ref0) {
     var file = _ref0.file;
     var isImage = file.type.startsWith("image/");
     if (!isImage) {
-      antd__WEBPACK_IMPORTED_MODULE_8__["default"].error("Please upload an image file (JPEG, PNG, etc.)");
+      antd__WEBPACK_IMPORTED_MODULE_7__["default"].error("Please upload an image file (JPEG, PNG, etc.)");
       return;
     }
     setImageFile(file);
+    setRemoveImage(false);
   };
-
-  // Filter questions (handled server-side)
+  var handleRemoveImage = function handleRemoveImage() {
+    setImageFile(null);
+    setRemoveImage(true);
+  };
   var hasSelected = questions.some(function (q) {
     return q.selected;
   });
-
-  // Table columns
   var columns = [{
-    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+    title: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
       onChange: function onChange(e) {
         return handleCheckAll(e.target.checked);
       }
     }),
     key: "select",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
         checked: record.selected,
         onChange: function onChange(e) {
           return handleCheckboxChange(record.key, e.target.checked);
@@ -231979,27 +232317,27 @@ var QuestionManagement = function QuestionManagement() {
     title: "Actions",
     key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faEye
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faEye
           }),
           onClick: function onClick() {
             return showViewModal(record);
           }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faTrash
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faTrash
           }),
           onClick: function onClick() {
             return handleArchive(record);
           }
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "link",
-          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
-            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faEdit
+          icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+            icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faEdit
           }),
           onClick: function onClick() {
             return showEditModal(record);
@@ -232036,10 +232374,10 @@ var QuestionManagement = function QuestionManagement() {
     title: "Actions",
     key: "actions",
     render: function render(_, record) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
         type: "link",
-        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
-          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faUndo
+        icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+          icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faUndo
         }),
         onClick: function onClick() {
           return handleRestore(record);
@@ -232071,100 +232409,115 @@ var QuestionManagement = function QuestionManagement() {
       return image ? "Yes" : "No";
     }
   }];
-
-  // Common form for Add/Edit
   var renderQuestionForm = function renderQuestionForm(onFinish, title) {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"], {
       form: form,
       layout: "vertical",
       onFinish: onFinish,
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "subject",
         label: "Subject",
         rules: [{
-          required: true,
+          required: title === "Add New Question",
           message: "Please select a subject"
         }],
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
           placeholder: "Select subject",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Math",
             children: "Math"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Science",
             children: "Science"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "English",
             children: "English"
           })]
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "type",
         label: "Question Type",
         rules: [{
-          required: true,
+          required: title === "Add New Question",
           message: "Please select a question type"
         }],
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
           placeholder: "Select question type",
           onChange: function onChange(value) {
             setQuestionType(value);
-            setChoices([""]);
-            form.setFieldsValue({
-              correct_answer: undefined
-            });
+            setChoices(value === "Multiple Choice" ? choices.length ? choices : [""] : []);
+            if (value === "Essay" || value !== "Multiple Choice") {
+              form.setFieldsValue({
+                correct_answer: undefined
+              });
+            }
           },
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Multiple Choice",
             children: "Multiple Choice"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Fill in the Blank",
             children: "Fill in the Blank"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Problem Solving",
             children: "Problem Solving"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
             value: "Essay",
             children: "Essay"
           })]
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
         name: "image",
         label: "Image (Optional)",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_15__["default"], {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_14__["default"], {
           accept: "image/*",
           beforeUpload: function beforeUpload() {
             return false;
           },
-          fileList: imageFile ? [imageFile] : [],
+          fileList: imageFile && imageFile instanceof File ? [imageFile] : imageFile && imageFile.url ? [{
+            name: imageFile.name,
+            url: imageFile.url
+          }] : [],
           onChange: handleImageUpload,
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-            icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_19__["default"], {}),
+          onRemove: handleRemoveImage,
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
             children: "Upload Image"
           })
+        }), title === "Edit Question" && imageFile && imageFile.url && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+          type: "link",
+          onClick: handleRemoveImage,
+          style: {
+            marginTop: 8
+          },
+          children: "Remove Image"
+        })]
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        name: "question_text",
+        label: questionType === "Fill in the Blank" ? "Question (Use _ for blank)" : questionType === "Problem Solving" ? "Problem Statement" : "Question",
+        rules: [{
+          required: title === "Add New Question",
+          message: "Please enter the question"
+        }],
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(TextArea, {
+          rows: 3,
+          placeholder: questionType === "Fill in the Blank" ? "Enter question with _ for blank" : questionType === "Problem Solving" ? "Enter problem statement" : questionType === "Essay" ? "Enter essay question" : "Enter question"
         })
-      }), questionType === "Multiple Choice" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-          name: "question_text",
-          label: "Question",
-          rules: [{
-            required: true,
-            message: "Please enter the question"
-          }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TextArea, {
-            rows: 3,
-            placeholder: "Enter question"
-          })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+      }), questionType === "Multiple Choice" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.Fragment, {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           label: "Choices",
+          rules: [{
+            required: title === "Add New Question",
+            message: "Please add at least 2 non-empty choices"
+          }],
           children: [choices.map(function (choice, index) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
               style: {
                 marginBottom: 8,
                 display: "flex"
               },
               className: "choice-input",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
                 value: choice,
                 onChange: function onChange(e) {
                   return handleChoiceChange(index, e.target.value);
@@ -232173,7 +232526,7 @@ var QuestionManagement = function QuestionManagement() {
                 style: {
                   width: 300
                 }
-              }), choices.length > 1 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              }), choices.length > 1 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "link",
                 onClick: function onClick() {
                   return handleRemoveChoice(index);
@@ -232181,95 +232534,46 @@ var QuestionManagement = function QuestionManagement() {
                 children: "Remove"
               })]
             }, index);
-          }), choices.length < 4 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          }), choices.length < 4 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             type: "dashed",
             onClick: handleAddChoice,
             children: "+ Add Choice"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
           name: "correct_answer",
           label: "Correct Answer",
           rules: [{
-            required: true,
+            required: title === "Add New Question" && questionType === "Multiple Choice",
             message: "Please select the correct answer"
           }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
             placeholder: "Select correct answer",
             children: choices.map(function (choice, index) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
-                value: choice,
-                disabled: !choice,
-                children: choice || "Choice ".concat(index + 1)
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
+                value: choice.trim(),
+                disabled: !choice.trim(),
+                children: choice.trim() || "Choice ".concat(index + 1)
               }, index);
             })
           })
         })]
-      }), questionType === "Fill in the Blank" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-          name: "question_text",
-          label: "Question (Use _ for blank)",
-          rules: [{
-            required: true,
-            message: "Please enter the question with _ for blank"
-          }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TextArea, {
-            rows: 3,
-            placeholder: "Enter question with _ for blank"
-          })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-          name: "correct_answer",
-          label: "Correct Answer",
-          rules: [{
-            required: true,
-            message: "Please enter the correct answer"
-          }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-            placeholder: "Enter correct answer"
-          })
-        })]
-      }), questionType === "Problem Solving" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.Fragment, {
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-          name: "question_text",
-          label: "Problem Statement",
-          rules: [{
-            required: true,
-            message: "Please enter the problem statement"
-          }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TextArea, {
-            rows: 3,
-            placeholder: "Enter problem statement"
-          })
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-          name: "correct_answer",
-          label: "Correct Answer",
-          rules: [{
-            required: true,
-            message: "Please enter the correct answer"
-          }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-            placeholder: "Enter correct answer"
-          })
-        })]
-      }), questionType === "Essay" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.Fragment, {
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-          name: "question_text",
-          label: "Question",
-          rules: [{
-            required: true,
-            message: "Please enter the question"
-          }],
-          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(TextArea, {
-            rows: 3,
-            placeholder: "Enter essay question"
-          })
+      }), (questionType === "Fill in the Blank" || questionType === "Problem Solving") && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        name: "correct_answer",
+        label: "Correct Answer",
+        rules: [{
+          required: title === "Add New Question" && (questionType === "Fill in the Blank" || questionType === "Problem Solving"),
+          message: "Please enter the correct answer"
+        }],
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+          placeholder: "Enter correct answer"
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"].Item, {
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_4__["default"].Item, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             type: "primary",
             htmlType: "submit",
             children: "Confirm"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
             onClick: title === "Add New Question" ? handleAddCancel : handleEditCancel,
             children: "Back"
           })]
@@ -232277,24 +232581,24 @@ var QuestionManagement = function QuestionManagement() {
       })]
     });
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
     style: {
       minHeight: "100vh"
     },
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Sider, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Sider, {
       trigger: null,
       collapsible: true,
       collapsed: collapsed,
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_22__["default"], {})
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Header, {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_Sidebar__WEBPACK_IMPORTED_MODULE_21__["default"], {})
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Header, {
         style: {
           padding: 0,
           background: colorBgContainer
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "text",
-          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}),
+          icon: collapsed ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_16__["default"], {}) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_15__["default"], {}),
           onClick: function onClick() {
             return setCollapsed(!collapsed);
           },
@@ -232304,7 +232608,7 @@ var QuestionManagement = function QuestionManagement() {
             height: 64
           }
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Content, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Content, {
         style: {
           margin: "24px 16px",
           padding: 24,
@@ -232312,18 +232616,18 @@ var QuestionManagement = function QuestionManagement() {
           background: colorBgContainer,
           borderRadius: borderRadiusLG
         },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("h3", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("h3", {
           children: "Question Management"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
             style: {
               marginBottom: 16,
               width: "100%",
               justifyContent: "space-between"
             },
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
-                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+                prefix: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_17__["default"], {}),
                 placeholder: "Search questions",
                 value: searchText,
                 onChange: function onChange(e) {
@@ -232332,57 +232636,57 @@ var QuestionManagement = function QuestionManagement() {
                 style: {
                   width: 200
                 }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
                 value: subjectFilter,
                 style: {
                   width: 120
                 },
                 onChange: setSubjectFilter,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "All",
                   children: "All Subjects"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Math",
                   children: "Math"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Science",
                   children: "Science"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "English",
                   children: "English"
                 })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
                 value: typeFilter,
                 style: {
                   width: 150
                 },
                 onChange: setTypeFilter,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "All",
                   children: "All Types"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Multiple Choice",
                   children: "Multiple Choice"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Fill in the Blank",
                   children: "Fill in the Blank"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Problem Solving",
                   children: "Problem Solving"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Option, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Option, {
                   value: "Essay",
                   children: "Essay"
                 })]
-              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              }), hasSelected && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "link",
-                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_20__.FontAwesomeIcon, {
-                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_21__.faTrash
+                icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_fortawesome_react_fontawesome__WEBPACK_IMPORTED_MODULE_19__.FontAwesomeIcon, {
+                  icon: _fortawesome_free_solid_svg_icons__WEBPACK_IMPORTED_MODULE_20__.faTrash
                 }),
                 onClick: showArchiveModal,
                 className: "archive-all-button"
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_15__["default"], {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_10__["default"], {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_14__["default"], {
                 accept: ".docx,.pdf",
                 beforeUpload: function beforeUpload() {
                   return false;
@@ -232390,119 +232694,121 @@ var QuestionManagement = function QuestionManagement() {
                 fileList: fileList,
                 onChange: handleUpload,
                 disabled: uploading,
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                   type: "primary",
-                  icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_19__["default"], {}),
+                  icon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(_ant_design_icons__WEBPACK_IMPORTED_MODULE_18__["default"], {}),
                   className: "upload-button",
                   loading: uploading,
                   children: uploading ? "Uploading..." : "Upload"
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: showAddModal,
                 className: "add-button",
                 children: "Add Question"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
                 type: "primary",
                 onClick: showArchiveViewModal,
                 className: "archive-button",
                 children: "Archive View"
               })]
             })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
             columns: columns,
             dataSource: questions,
             pagination: {
               pageSize: 10
             },
-            size: "small"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+            size: "small",
+            rowKey: "key"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Add New Question",
             open: isAddModalVisible,
             onCancel: handleAddCancel,
             footer: null,
             width: 600,
             children: renderQuestionForm(handleAddConfirm, "Add New Question")
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Edit Question",
             open: isEditModalVisible,
             onCancel: handleEditCancel,
             footer: null,
             width: 600,
             children: renderQuestionForm(handleEditConfirm, "Edit Question")
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Confirm Archive",
             open: isArchiveModalVisible,
             onOk: handleArchiveAll,
             onCancel: handleArchiveCancel,
             okText: "Yes",
             cancelText: "No",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("p", {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("p", {
               children: "Are you sure you want to archive all selected questions?"
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "Archived Questions",
             open: isArchiveViewModalVisible,
             onCancel: handleArchiveViewCancel,
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               onClick: handleArchiveViewCancel,
               children: "Close"
             }, "close")],
             width: 800,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_12__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_11__["default"], {
               columns: archiveColumns,
               dataSource: archivedQuestions,
               pagination: {
                 pageSize: 10
               },
-              size: "small"
+              size: "small",
+              rowKey: "key"
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
             title: "View Question",
             open: isViewModalVisible,
             onCancel: handleViewCancel,
             footer: null,
-            closeIcon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+            closeIcon: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
               type: "text",
               children: "X"
             }),
             width: 600,
-            children: viewingQuestion && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+            children: viewingQuestion && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
               style: {
                 padding: "16px 0"
               },
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Title, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Title, {
                 level: 5,
                 style: {
                   marginBottom: 16
                 },
                 children: ["Subject: ", viewingQuestion.subject]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Text, {
                 strong: true,
                 style: {
                   display: "block",
                   marginBottom: 8
                 },
                 children: ["Type: ", viewingQuestion.type]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Text, {
                 strong: true,
                 style: {
                   display: "block",
                   marginBottom: 8
                 },
                 children: ["Question: ", viewingQuestion.questionText]
-              }), viewingQuestion.choices && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
+              }), viewingQuestion.choices && viewingQuestion.choices.length > 0 && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
                 style: {
                   marginBottom: 16
                 },
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
                   strong: true,
                   style: {
                     display: "block",
                     marginBottom: 8
                   },
                   children: "Choices:"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("ul", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("ul", {
                   style: {
                     listStyleType: "none",
                     padding: 0,
@@ -232511,7 +232817,7 @@ var QuestionManagement = function QuestionManagement() {
                     background: "#fafafa"
                   },
                   children: viewingQuestion.choices.map(function (choice, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("li", {
+                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("li", {
                       style: {
                         padding: "8px 16px",
                         borderBottom: index < viewingQuestion.choices.length - 1 ? "1px solid #e8e8e8" : "none",
@@ -232519,7 +232825,7 @@ var QuestionManagement = function QuestionManagement() {
                         color: choice === viewingQuestion.correctAnswer ? "#389e0d" : "inherit",
                         fontWeight: choice === viewingQuestion.correctAnswer ? "bold" : "normal"
                       },
-                      children: [String.fromCharCode(65 + index), ". ", choice, choice === viewingQuestion.correctAnswer && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("span", {
+                      children: [String.fromCharCode(65 + index), ". ", choice, choice === viewingQuestion.correctAnswer && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("span", {
                         style: {
                           marginLeft: 8
                         },
@@ -232528,22 +232834,22 @@ var QuestionManagement = function QuestionManagement() {
                     }, index);
                   })
                 })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)(Text, {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)(Text, {
                 strong: true,
                 style: {
                   display: "block",
                   marginBottom: 8
                 },
                 children: ["Correct Answer:", " ", viewingQuestion.correctAnswer || "N/A"]
-              }), viewingQuestion.image && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(Text, {
+              }), viewingQuestion.image && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsxs)("div", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)(Text, {
                   strong: true,
                   style: {
                     display: "block",
                     marginBottom: 8
                   },
                   children: "Image:"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("img", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_24__.jsx)("img", {
                   src: viewingQuestion.image,
                   alt: "Question",
                   style: {
@@ -232552,32 +232858,6 @@ var QuestionManagement = function QuestionManagement() {
                   },
                   className: "view-modal"
                 })]
-              })]
-            })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_9__["default"], {
-            title: "Upload Errors",
-            open: isErrorModalVisible,
-            onCancel: handleErrorModalCancel,
-            footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
-              onClick: handleErrorModalCancel,
-              children: "Close"
-            }, "close")],
-            width: 600,
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsxs)("div", {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
-                message: "The following errors were found in the uploaded file:",
-                type: "error",
-                showIcon: true,
-                style: {
-                  marginBottom: 16
-                }
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("ul", {
-                className: "upload-error-list",
-                children: uploadErrors.map(function (error, index) {
-                  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_25__.jsx)("li", {
-                    children: error
-                  }, index);
-                })
               })]
             })
           })]
@@ -233540,14 +233820,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! moment */ "./node_modules/moment/moment.js");
 /* harmony import */ var moment__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(moment__WEBPACK_IMPORTED_MODULE_10__);
 /* harmony import */ var react_calendar__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! react-calendar */ "./node_modules/react-calendar/dist/esm/index.js");
-/* harmony import */ var _sass_applicationForm_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../sass/applicationForm.scss */ "./resources/sass/applicationForm.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var _axiosInstance__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./axiosInstance */ "./resources/js/components/axiosInstance.js");
+/* harmony import */ var _sass_applicationForm_scss__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../../sass/applicationForm.scss */ "./resources/sass/applicationForm.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var e, t, r = "function" == typeof Symbol ? Symbol : {}, n = r.iterator || "@@iterator", o = r.toStringTag || "@@toStringTag"; function i(r, n, o, i) { var c = n && n.prototype instanceof Generator ? n : Generator, u = Object.create(c.prototype); return _regeneratorDefine2(u, "_invoke", function (r, n, o) { var i, c, u, f = 0, p = o || [], y = !1, G = { p: 0, n: 0, v: e, a: d, f: d.bind(e, 4), d: function d(t, r) { return i = t, c = 0, u = e, G.n = r, a; } }; function d(r, n) { for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) { var o, i = p[t], d = G.p, l = i[2]; r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0)); } if (o || r > 1) return a; throw y = !0, n; } return function (o, p, l) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) { i || (c ? c < 3 ? (c > 1 && (G.n = -1), d(c, u)) : G.n = u : G.v = u); try { if (f = 2, i) { if (c || (o = "next"), t = i[o]) { if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object"); if (!t.done) return t; u = t.value, c < 2 && (c = 0); } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1); i = e; } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break; } catch (t) { i = e, c = 1, u = t; } finally { f = 1; } } return { value: t, done: y }; }; }(r, o, i), !0), u; } var a = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} t = Object.getPrototypeOf; var c = [][n] ? t(t([][n]())) : (_regeneratorDefine2(t = {}, n, function () { return this; }), t), u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c); function f(e) { return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(u, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, o, "GeneratorFunction"), _regeneratorDefine2(u), _regeneratorDefine2(u, o, "Generator"), _regeneratorDefine2(u, n, function () { return this; }), _regeneratorDefine2(u, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: f }; })(); }
+function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { if (r) i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n;else { var o = function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); }; o("next", 0), o("throw", 1), o("return", 2); } }, _regeneratorDefine2(e, r, n, t); }
+function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
+function _asyncToGenerator(n) { return function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -233558,7 +233843,8 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
- // <-- correct
+
+
 
 
 var Title = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Title,
@@ -233566,8 +233852,8 @@ var Title = antd__WEBPACK_IMPORTED_MODULE_9__["default"].Title,
 var Option = antd__WEBPACK_IMPORTED_MODULE_7__["default"].Option;
 var ApplicationForm = function ApplicationForm() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
-      fullName: '',
-      gmail: '',
+      fullName: "",
+      gmail: "",
       courses: [],
       selectedDate: null,
       selectedTime: null
@@ -233583,59 +233869,96 @@ var ApplicationForm = function ApplicationForm() {
     _useState6 = _slicedToArray(_useState5, 2),
     modalDate = _useState6[0],
     setModalDate = _useState6[1];
-  var courses = ['Accountancy', 'Arts and Sciences', 'Business Administration', 'Criminal Justice Education', 'Computer Studies', 'Engineering and Technology', 'Nursing', 'Teacher Education'];
-  var availableDates = [{
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-02').toDate(),
-    available: true
-  }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-03').toDate(),
-    available: true
-  }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-04').toDate(),
-    available: false
-  }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-05').toDate(),
-    available: false
-  }, {
-    date: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-06').toDate(),
-    available: false
-  }];
-  var timeSlots = [{
-    time: '9:00 AM - 12:00 PM',
-    available: true
-  }, {
-    time: '1:00 PM - 3:00 PM',
-    available: false
-  }];
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState8 = _slicedToArray(_useState7, 2),
+    proctors = _useState8[0],
+    setProctors = _useState8[1];
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState0 = _slicedToArray(_useState9, 2),
+    examLink = _useState0[0],
+    setExamLink = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState10 = _slicedToArray(_useState1, 2),
+    isLinkModalOpen = _useState10[0],
+    setIsLinkModalOpen = _useState10[1];
+  var courses = ["Accountancy", "Arts and Sciences", "Business Administration", "Criminal Justice Education", "Computer Studies", "Engineering and Technology", "Nursing", "Teacher Education"];
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    var fetchProctors = /*#__PURE__*/function () {
+      var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
+        var response, _error$response, _error$response2, errorMessage, _t;
+        return _regenerator().w(function (_context) {
+          while (1) switch (_context.p = _context.n) {
+            case 0:
+              _context.p = 0;
+              _context.n = 1;
+              return _axiosInstance__WEBPACK_IMPORTED_MODULE_12__["default"].get("/api/admin/proctors/public-schedules");
+            case 1:
+              response = _context.v;
+              setProctors(Array.isArray(response.data) ? response.data : []);
+              _context.n = 3;
+              break;
+            case 2:
+              _context.p = 2;
+              _t = _context.v;
+              errorMessage = ((_error$response = _t.response) === null || _error$response === void 0 || (_error$response = _error$response.data) === null || _error$response === void 0 ? void 0 : _error$response.error) || ((_error$response2 = _t.response) === null || _error$response2 === void 0 || (_error$response2 = _error$response2.data) === null || _error$response2 === void 0 ? void 0 : _error$response2.message) || _t.message;
+              antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Failed to fetch proctor schedules: ".concat(errorMessage));
+              setProctors([]);
+            case 3:
+              return _context.a(2);
+          }
+        }, _callee, null, [[0, 2]]);
+      }));
+      return function fetchProctors() {
+        return _ref.apply(this, arguments);
+      };
+    }();
+    fetchProctors();
+  }, []);
+  var getAvailableTimeSlots = function getAvailableTimeSlots(dateStr) {
+    var timeSlots = ["9:00 AM - 12:00 PM", "1:00 PM - 3:00 PM"];
+    return timeSlots.map(function (time) {
+      var proctorsForSlot = proctors.filter(function (p) {
+        return p.assignedDate === dateStr && p.timeSlot === time;
+      });
+      var isAvailable = proctorsForSlot.some(function (p) {
+        return p.examineeCount < p.maxExaminees;
+      });
+      return {
+        time: time,
+        available: isAvailable
+      };
+    });
+  };
   var handleFormChange = function handleFormChange(key, value) {
     setFormData(function (prev) {
       return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, key, value));
     });
   };
   var handleDateSelect = function handleDateSelect(date) {
-    var dateStr = moment__WEBPACK_IMPORTED_MODULE_10___default()(date).format('YYYY-MM-DD');
-    var dateInfo = availableDates.find(function (item) {
-      return moment__WEBPACK_IMPORTED_MODULE_10___default()(item.date).format('YYYY-MM-DD') === dateStr;
-    });
-    if (!dateInfo || !dateInfo.available) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('This date is fully booked');
+    var dateStr = moment__WEBPACK_IMPORTED_MODULE_10___default()(date).format("YYYY-MM-DD");
+    var timeSlots = getAvailableTimeSlots(dateStr);
+    if (!timeSlots.some(function (slot) {
+      return slot.available;
+    })) {
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("This date is fully booked");
       return;
     }
     setModalDate(dateStr);
     setFormData(function (prev) {
       return _objectSpread(_objectSpread({}, prev), {}, {
-        selectedDate: dateStr
+        selectedDate: dateStr,
+        selectedTime: null
       });
     });
     setIsModalOpen(true);
   };
   var handleTimeSelect = function handleTimeSelect(e) {
     var time = e.target.value;
-    var slot = timeSlots.find(function (s) {
+    var slot = getAvailableTimeSlots(formData.selectedDate).find(function (s) {
       return s.time === time;
     });
     if (!slot || !slot.available) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('This time slot is full');
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("This time slot is full");
       return;
     }
     setFormData(function (prev) {
@@ -233643,191 +233966,267 @@ var ApplicationForm = function ApplicationForm() {
         selectedTime: time
       });
     });
-    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success('Time slot selected successfully');
+    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success("Time slot selected successfully");
   };
-  var handleSubmit = function handleSubmit() {
-    var fullName = formData.fullName,
-      gmail = formData.gmail,
-      courses = formData.courses,
-      selectedDate = formData.selectedDate,
-      selectedTime = formData.selectedTime;
-    if (!fullName.trim()) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Full Name is required');
+  var handleConfirmAppointment = function handleConfirmAppointment() {
+    if (!formData.selectedTime) {
+      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please select a time slot");
       return;
     }
-    if (!gmail.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Please enter a valid Gmail address');
-      return;
-    }
-    if (courses.length === 0) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Please select at least one course');
-      return;
-    }
-    if (!selectedDate || !selectedTime) {
-      antd__WEBPACK_IMPORTED_MODULE_4__["default"].error('Please select a date and time');
-      return;
-    }
-    console.log('Form submitted:', formData);
-    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success('Application submitted successfully');
     setIsModalOpen(false);
+    antd__WEBPACK_IMPORTED_MODULE_4__["default"].success("Appointment confirmed. Please click Submit to complete your application.");
   };
-  var tileClassName = function tileClassName(_ref) {
-    var date = _ref.date,
-      view = _ref.view;
-    if (view === 'month') {
-      var dateStr = moment__WEBPACK_IMPORTED_MODULE_10___default()(date).format('YYYY-MM-DD');
-      var dateInfo = availableDates.find(function (item) {
-        return moment__WEBPACK_IMPORTED_MODULE_10___default()(item.date).format('YYYY-MM-DD') === dateStr;
-      });
-      if (dateInfo) {
-        return dateInfo.available ? 'available' : 'unavailable';
-      }
+  var handleSubmit = /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
+      var fullName, gmail, courses, selectedDate, selectedTime, response, _error$response3, _error$response4, errorMessage, _t2;
+      return _regenerator().w(function (_context2) {
+        while (1) switch (_context2.p = _context2.n) {
+          case 0:
+            fullName = formData.fullName, gmail = formData.gmail, courses = formData.courses, selectedDate = formData.selectedDate, selectedTime = formData.selectedTime;
+            if (fullName.trim()) {
+              _context2.n = 1;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Full Name is required");
+            return _context2.a(2);
+          case 1:
+            if (gmail.match(/^[^\s@]+@gmail\.com$/)) {
+              _context2.n = 2;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please enter a valid Gmail address (e.g., user@gmail.com)");
+            return _context2.a(2);
+          case 2:
+            if (!(courses.length === 0)) {
+              _context2.n = 3;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please select at least one course");
+            return _context2.a(2);
+          case 3:
+            if (!(!selectedDate || !selectedTime)) {
+              _context2.n = 4;
+              break;
+            }
+            antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Please select a date and time");
+            return _context2.a(2);
+          case 4:
+            _context2.p = 4;
+            _context2.n = 5;
+            return _axiosInstance__WEBPACK_IMPORTED_MODULE_12__["default"].post("/api/admin/proctors/apply-examinee", {
+              name: fullName,
+              email: gmail,
+              courses: courses,
+              exam_date: selectedDate,
+              exam_time: selectedTime
+            });
+          case 5:
+            response = _context2.v;
+            setExamLink(response.data.examinee.examLink);
+            setIsLinkModalOpen(true);
+            antd__WEBPACK_IMPORTED_MODULE_4__["default"].success("Application submitted successfully. Check your Gmail inbox (or spam folder) for the exam link.");
+            setFormData({
+              fullName: "",
+              gmail: "",
+              courses: [],
+              selectedDate: null,
+              selectedTime: null
+            });
+            _context2.n = 7;
+            break;
+          case 6:
+            _context2.p = 6;
+            _t2 = _context2.v;
+            errorMessage = (_error$response3 = _t2.response) !== null && _error$response3 !== void 0 && (_error$response3 = _error$response3.data) !== null && _error$response3 !== void 0 && _error$response3.errors ? Object.values(_t2.response.data.errors).flat().join(", ") : ((_error$response4 = _t2.response) === null || _error$response4 === void 0 || (_error$response4 = _error$response4.data) === null || _error$response4 === void 0 ? void 0 : _error$response4.message) || _t2.message;
+            antd__WEBPACK_IMPORTED_MODULE_4__["default"].error("Failed to submit application: ".concat(errorMessage));
+            if (errorMessage.includes("Failed to send exam link email")) {
+              antd__WEBPACK_IMPORTED_MODULE_4__["default"].info("Please check your Gmail address or contact support at noreply@fsuu.edu.");
+            }
+          case 7:
+            return _context2.a(2);
+        }
+      }, _callee2, null, [[4, 6]]);
+    }));
+    return function handleSubmit() {
+      return _ref2.apply(this, arguments);
+    };
+  }();
+  var tileClassName = function tileClassName(_ref3) {
+    var date = _ref3.date,
+      view = _ref3.view;
+    if (view === "month") {
+      var dateStr = moment__WEBPACK_IMPORTED_MODULE_10___default()(date).format("YYYY-MM-DD");
+      var timeSlots = getAvailableTimeSlots(dateStr);
+      return timeSlots.some(function (slot) {
+        return slot.available;
+      }) ? "available" : "unavailable";
     }
     return null;
   };
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
     className: "application-form-container",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
       className: "header-container",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("img", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)("img", {
         src: "/logo.svg",
         alt: "FSUU Logo",
         className: "logo"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Title, {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Title, {
         level: 1,
         className: "centered-title",
         children: "FATHER SATURNINO URIOS UNIVERSITY"
       })]
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_2__["default"], {
       title: "Application Form",
       className: "form-card",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
         direction: "vertical",
         size: "middle",
         style: {
-          width: '100%'
+          width: "100%"
         },
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Text, {
             children: "Full Name (Please provide your complete legal name as per official records)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
             placeholder: "Enter your full name",
             value: formData.fullName,
             onChange: function onChange(e) {
-              return handleFormChange('fullName', e.target.value);
+              return handleFormChange("fullName", e.target.value);
             },
             size: "large"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Text, {
             children: "Gmail Address (Please enter your active Gmail address for official correspondence)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_3__["default"], {
             placeholder: "Enter your Gmail address",
             value: formData.gmail,
             onChange: function onChange(e) {
-              return handleFormChange('gmail', e.target.value);
+              return handleFormChange("gmail", e.target.value);
             },
             size: "large"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Text, {
             children: "Top 3 Courses (Select up to three preferred courses of study)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_7__["default"], {
             mode: "multiple",
             placeholder: "Select up to 3 courses",
             value: formData.courses,
             onChange: function onChange(value) {
-              return handleFormChange('courses', value);
+              return handleFormChange("courses", value);
             },
             maxTagCount: 3,
             style: {
-              width: '100%'
+              width: "100%"
             },
             size: "large",
             children: courses.map(function (course) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Option, {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Option, {
                 value: course,
                 disabled: formData.courses.length >= 3 && !formData.courses.includes(course),
                 children: course
               }, course);
             })
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
           className: "form-item",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Text, {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Text, {
             children: "Preferred Exam Date (Select your preferred examination date)"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(react_calendar__WEBPACK_IMPORTED_MODULE_11__["default"], {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(react_calendar__WEBPACK_IMPORTED_MODULE_11__["default"], {
             onClickDay: handleDateSelect,
             tileClassName: tileClassName,
-            defaultValue: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-02').toDate(),
-            minDate: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-01').toDate(),
-            maxDate: moment__WEBPACK_IMPORTED_MODULE_10___default()('2025-08-31').toDate(),
+            defaultValue: moment__WEBPACK_IMPORTED_MODULE_10___default()("2025-08-01").toDate(),
+            minDate: moment__WEBPACK_IMPORTED_MODULE_10___default()("2025-08-01").toDate(),
+            maxDate: moment__WEBPACK_IMPORTED_MODULE_10___default()("2025-08-31").toDate(),
             className: "custom-calendar"
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)("div", {
             className: "availability-legend",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(Text, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)("span", {
                 className: "legend-indicator available"
-              }), " Available - green (clickable)"]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(Text, {
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+              }), " ", "Available - Green (clickable)"]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(Text, {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)("span", {
                 className: "legend-indicator unavailable"
-              }), " Slot Full - Red (not clickable)"]
+              }), " ", "Slot Full - Red (not clickable)"]
             })]
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
           type: "primary",
           onClick: handleSubmit,
           className: "submit-button",
           style: {
-            margin: '0 auto',
-            display: 'block'
+            margin: "0 auto",
+            display: "block"
           },
           children: "Submit"
         })]
       })
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
-      title: "Available Time Slots for ".concat(modalDate ? moment__WEBPACK_IMPORTED_MODULE_10___default()(modalDate).format('MMM D, YYYY') : ''),
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+      title: "Available Time Slots for ".concat(modalDate ? moment__WEBPACK_IMPORTED_MODULE_10___default()(modalDate).format("MMM D, YYYY") : ""),
       open: isModalOpen,
       onCancel: function onCancel() {
         return setIsModalOpen(false);
       },
       footer: null,
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_8__["default"], {
         direction: "vertical",
         size: "middle",
         style: {
-          width: '100%'
+          width: "100%"
         },
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"].Group, {
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_6__["default"].Group, {
           onChange: handleTimeSelect,
           value: formData.selectedTime,
-          children: timeSlots.map(function (slot) {
-            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
+          children: getAvailableTimeSlots(modalDate).map(function (slot) {
+            return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_6__["default"], {
               value: slot.time,
               disabled: !slot.available,
               style: {
-                display: 'block',
-                marginBottom: '10px',
-                color: slot.available ? '#52c41a' : '#ff4d4f'
+                display: "block",
+                marginBottom: "10px",
+                color: slot.available ? "#52c41a" : "#ff4d4f"
               },
-              children: [slot.time, " ", slot.available ? '' : '(Full Slot)']
+              children: [slot.time, " ", slot.available ? "" : "(Full Slot)"]
             }, slot.time);
           })
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
         type: "primary",
-        onClick: handleSubmit,
+        onClick: handleConfirmAppointment,
         style: {
-          marginTop: '20px',
-          marginLeft: 'auto',
-          marginRight: 'auto',
-          display: 'block'
+          marginTop: "20px",
+          marginLeft: "auto",
+          marginRight: "auto",
+          display: "block"
         },
         children: "Confirm Appointment"
+      })]
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsxs)(antd__WEBPACK_IMPORTED_MODULE_5__["default"], {
+      title: "Application Successful",
+      open: isLinkModalOpen,
+      onCancel: function onCancel() {
+        return setIsLinkModalOpen(false);
+      },
+      footer: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(antd__WEBPACK_IMPORTED_MODULE_1__["default"], {
+        onClick: function onClick() {
+          return setIsLinkModalOpen(false);
+        },
+        children: "Close"
+      }, "close")],
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)(Text, {
+        children: "Your application has been submitted successfully. A one-time exam link has been sent to your Gmail inbox (please check your spam folder if not found). If you do not receive the email, contact support at noreply@fsuu.edu."
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_14__.jsx)("a", {
+        href: examLink,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        className: "exam-link",
+        children: examLink
       })]
     })]
   });
